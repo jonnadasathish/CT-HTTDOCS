@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Vue.js Employee CRUD</title>
+    <script src="https://cdn.jsdelivr.net/npm/vue@3.4.15/dist/vue.global.prod.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+    
+<div id="app" class="container">
+    
+    <div v-if="message" class="alert alert-info">{{ message }}</div>
+    <div class="container">
+        <div class="d-flex gap-5">
+            <h2>Employee Details</h2>
+            <button><input type="file"  @change="uploadFile" accept=".csv"></button>
+            <button class="btn btn-primary" @click="download">Download Users</button>
+            <button class="btn btn-primary" @click="showModal = true">Add Employee</button>
+        </div>
+    
+        <div>
+            <table>
+                <thead>
+                    <tr>
+                        <th>User ID</th><th>Name</th><th>Email</th><th>Mobile</th><th>Address</th>
+                        <th>Password</th><th>Status</th><th>Created</th><th>Modified</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr v-for="user in users" :key="user.id">
+                        <td>{{ user.id }}</td>
+                        <td>{{ user.name }}</td>
+                        <td>{{ user.email }}</td>
+                        <td>{{ user.mobile }}</td>
+                        <td>{{ user.address }}</td>
+                        <td>{{ user.password }}</td>
+                        <td>{{ user.status }}</td>
+                        <td>{{ user.created_date }}</td>
+                        <td>{{ user.modifie_date }}</td>
+                        <td><button class="btn btn-sm btn-warning" @click="openEditModal(user)">Edit</button></td>
+                        <!-- <td><button class="btn btn-sm btn-danger" @click="deleteUser(user.id)">Delete</button></td> -->
+                        <td> <button class="btn btn-sm btn-danger" @click="confirmDelete(user.id)">Delete</button> </td>
+
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+
+
+ <div class="modal" tabindex="-1" :class="{show: showModal}" style="display:block" v-if="showModal">
+        <div class="modal-dialog">
+            <form @submit.prevent="saveUser" class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Add Employee</h5>
+                    <button type="button" class="btn-close" @click=" closeModal()"></button>
+                </div>
+                <div class="modal-body">
+                    <input v-model="form.name" class="form-control mb-2" placeholder="Name" required>
+                    <input v-model="form.email" class="form-control mb-2" placeholder="Email" type="email" required>
+                    <input v-model="form.number" class="form-control mb-2" placeholder="Mobile" required>
+                    <input v-model="form.address" class="form-control mb-2" placeholder="Address" required>
+                    <input v-model="form.password" class="form-control mb-2" placeholder="Password" type="password" required>
+                    <input v-model="form.status" class="form-control mb-2" placeholder="Status" type="number" required>
+                    <input v-model="form.create_date" class="form-control mb-2" type="date" required>
+                    <input v-model="form.modify_date" class="form-control mb-2" type="date" required>
+                </div>
+                <div class="modal-footer">
+                    <button class="btn btn-secondary" @click="closeModal()">Close</button>
+                    <button class="btn btn-primary">Save</button>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+
+</div>
+<script>
+
+    const app=Vue.createApp({
+        data:function(){
+            return{
+                users:[],
+                form:{
+                    message: '',
+                    name: '',
+                    email: '',
+                    number: '',
+                    address: '',
+                    password: '',
+                    status: '',
+                    create_date: '',
+                    modify_date: '',
+                    action: 'add'
+                },
+                showModal:false,
+                inp: null,
+            }
+        },
+        mounted(){
+            this.fetchUsers()
+        },
+        methods:{
+            confirmDelete(id) {
+                if (confirm("Are you sure you want to delete this employee?")) {
+                    this.deleteUser(id);
+                }
+            },
+            uploadFile(event){
+                 const file = event.target.files[0];
+                if (!file) return;
+                const formData = new FormData();
+                formData.append('file', file); 
+
+                axios.post('test.php', formData, {
+                    headers: {
+                    'Content-Type': 'multipart/form-data'
+                    }
+                })
+                .then(response => {
+                    console.log(response.data);
+                    alert('Upload complete');
+                })
+                .catch(error => {
+                    console.error('Upload error:', error);
+                });
+                // axios.post('test.php',file);
+            },
+            download(){
+                window.location.href = 'get_data.php';
+            },
+
+            fetchUsers(){
+                axios.get("owncrud.php",{
+                    params:{action:'list'}
+                }).then(res=>{
+                    // console.log(res.data);
+                    
+                    this.users=res.data.users;
+                });
+            },
+            saveUser(){
+            const formData = new FormData();
+                for(let key in this.form){
+
+                    formData.append(key,this.form[key]);
+                }
+                if(this.form["action"]=="edit")
+                formData.append("id",this.form["id"]);
+                
+            axios.post("owncrud.php",formData)
+                .then(res=>{
+                    console.log(res);
+                    this.showModal=false;
+                    this.fetchUsers();
+                    this.resetForm();
+                    
+                });
+                
+
+            },
+            openEditModal(user){
+                this.showModal=true;
+                this.form = {
+                    id:user.id,
+                    name: user.name,
+                    email: user.email,
+                    mobile: user.mobile,
+                    address: user.address,
+                    password: user.password,
+                    status: user.status,
+                    create_date: user.created_date,
+                    modify_date: user.modified_date,
+                    action: "edit"
+            };
+            },
+            closeModal(){
+                this.showModal = false;
+                this.resetForm();
+            },
+            resetForm(){
+               this.form = {
+                    name: '',
+                    email: '',
+                    number: '',
+                    address: '',
+                    password: '',
+                    status: '',
+                    create_date:'',
+                    modify_date:'',
+                    action: 'add'
+            };
+            },
+           deleteUser(uid) {
+    axios.post("owncrud.php", {
+        id: uid,
+        action: "delete"
+    }).then(res => {
+        if (res.data.success) {
+            this.message = "User deleted successfully.";
+            this.fetchUsers();
+        } else {
+            this.message = "Failed to delete user.";
+        }
+    }).catch(() => {
+        this.message = "Error deleting user.";
+    });
+}
+
+
+
+
+        }
+    }).mount('#app');
+</script>

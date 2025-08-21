@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://cdn.jsdelivr.net/npm/vue@3.4.15/dist/vue.global.prod.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+<div id="app" class="container">
+    <!-- <h1>employee details</h1> -->
+    <!-- <div v-if="message" class="alert alert-info">{{ message }}</div> -->
+    <div class="container">
+        <div class="d-flex gap-5">
+            <h2>Employee Details</h2>
+            <button><input type="file"  @change="uploadFile" accept=".csv"></button>
+            <button class="btn btn-primary" @click="download">Download Users</button>
+        </div>
+    
+        <div>
+            <table>
+                <thead>
+                    <tr>
+                        <th>User ID</th><th>Name</th><th>Email</th><th>Mobile</th><th>Address</th>
+                        <th>Password</th><th>Status</th><th>Created</th><th>Modified</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr v-for="user in users" :key="user.id">
+                        <td>{{ user.id }}</td>
+                        <td>{{ user.name }}</td>
+                        <td>{{ user.email }}</td>
+                        <td>{{ user.mobile }}</td>
+                        <td>{{ user.address }}</td>
+                        <td>{{ user.password }}</td>
+                        <td>{{ user.status }}</td>
+                        <td>{{ user.created_date }}</td>
+                        <td>{{ user.modifie_date }}</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+</div>
+<script>
+      const app=Vue.createApp({
+        data:function(){
+            return{
+                users:[],
+            }
+        },
+        mounted(){
+            this.fetchUsers();
+        },
+        fetchUsers(){
+            axios.get("list.php",{
+                params:{action:'list'}
+            }).then(res=>{
+                console.log(res.data);
+                
+                this.users=res.data.users;
+            });
+        },
+        download(){
+            window.location.href = 'get_data.php';
+        },
+        uploadFile(event){
+            const file = event.target.files[0];
+            if (!file) return;
+            const formData = new FormData();
+            formData.append('file', file); 
+
+            axios.post('test.php', formData, {
+                headers: {
+                'Content-Type': 'multipart/form-data'
+                }
+            })
+            .then(response => {
+                console.log(response.data);
+                alert('Upload complete');
+            })
+            .catch(error => {
+                console.error('Upload error:', error);
+            });
+            // axios.post('test.php',file);
+        },
+    }).mount('#app');
+</script>
+</body>
+</html>
