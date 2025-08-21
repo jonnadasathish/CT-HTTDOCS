@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
+</head>
+<body>
+    <div id="app">
+        <table>
+                    <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>State Name</th>
+                        <th>Capital</th>
+                        <th>CM</th>
+                    </tr>
+                    </thead>
+                    <tbody>
+                    <tr v-for="state in states" :key="state.id">
+                        <td>{{ state.id }}</td>
+                        <td>{{ state.state_name }}</td>
+                        <td>{{ state.capital }}</td>
+                        <td>{{ state.cm }}</td>
+                    </tr>
+                    </tbody>
+                </table>
+    </div>
+    <script>
+        var app = Vue.createApp({
+            data() {
+                return {
+                states: []
+                };
+            },
+            mounted() {
+                axios.get('data.php')  // your PHP endpoint URL
+                .then(response => {
+                    this.states = response.data;  // Axios automatically parses JSON
+                })
+                .catch(error => {
+                    console.error('Error fetching data:', error);
+                });
+            },
+        }).mount('#app');
+    </script>
+</body>
+</html>
