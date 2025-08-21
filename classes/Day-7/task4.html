@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Regex Search Table</title>
+    <style>
+        * {
+            padding: 0;
+            margin: 0;
+            background-color: rgba(207, 220, 243, 0.102);
+        }
+        textarea {
+            width: 90%;
+            margin: 10px 0;
+            padding: 5px;
+        }
+        input[type="button"] {
+            padding: 8px 15px;
+            margin: 5px 0;
+            cursor: pointer;
+            border: none;
+            border-radius: 5px;
+        }
+        #reg_res {
+            margin-top: 15px;
+            padding: 5px;
+        }
+        table {
+            border-collapse: collapse;
+            width: 100%;
+            text-align: left;
+            margin-top: 10px;
+        }
+        th, td {
+            border: 1px solid #333;
+            padding: 6px;
+        }
+        th {
+            background-color: #d0e6ff;
+        }
+    </style>
+</head>
+<body>
+ 
+<div>
+    <textarea id="one"> Want to sell your used car?
+Over 2.5 million used car buyers visit our site every month looking for a used car!
+Largest number of genuine buyersYour used car stays listed till the car is soldSpeedy and easy car selling processGet buyers detail via SMS and Email
+Sell your car</textarea>
+</div>
+ 
+<div>
+     <p>Fetch the Word</p>
+    <textarea id="regex"></textarea>
+</div><br>
+ 
+<div><input type="button" value="Search" onclick="searchnow()" style="background-color: rgb(108, 227, 253);"></div><br>
+<div><input type="button" value="Find Links" onclick="searchAnchors()"></div><br>
+<div><input type="button" value="Find Cities" onclick="searchCities()"></div><br>
+ 
+<div id="reg_res"></div>
+<div id="reg_res2"></div>
+ 
+<script>
+function searchnow() {
+    var txt = document.getElementById("one").value;
+    var reg = document.getElementById("regex").value;
+ 
+    var vre = new RegExp(reg, "g");
+    var res = txt.match(vre);
+ 
+    if (!res || res.length === 0) {
+        document.getElementById("reg_res").innerHTML = "<b>No matches found</b>";
+        return;
+    }
+ 
+    var table = "<table><tr><th>Index</th><th>Match</th></tr>";
+    for (var i = 0; i < res.length; i++) {
+        table += "<tr><td>" + (i + 1) + "</td><td>" + res[i] + "</td></tr>";
+    }
+    table += "</table>";
+    document.getElementById("reg_res").innerHTML = table;
+}
+ 
+function searchAnchors() {
+    var txt = document.getElementById("one").value;
+    var vre = /\<a(.*?)href\=\"(.*?)\"(.*?)\>/gms;
+    var res = txt.match(vre);
+ 
+    if (!res || res.length === 0) {
+        document.getElementById("reg_res").innerHTML = "<b>No links found</b>";
+        return;
+    }
+ 
+    var links = [];
+    for (var i = 0; i < res.length; i++) {
+        var link = "";
+        var title = "";
+ 
+        var hrefMatch = res[i].match(/href=\"(.*?)\"/);
+        if (hrefMatch) link = hrefMatch[1];
+ 
+        var titleMatch = res[i].match(/title=\"(.*?)\"/);
+        if (titleMatch) title = titleMatch[1];
+ 
+        links.push({ "link": link, "title": title });
+    }
+ 
+    var table = "<table><tr><th>Index</th><th>Title</th><th>Link</th></tr>";
+    for (var i = 0; i < links.length; i++) {
+        table += "<tr><td>" + (i + 1) + "</td><td>" + links[i].title + "</td><td>" + links[i].link + "</td></tr>";
+    }
+    table += "</table>";
+    document.getElementById("reg_res").innerHTML = table;
+}
+ 
+function searchCities() {
+    var txt = document.getElementById("one").value;
+    var re = /\<select class\=\"inp ver_slct\" name\=\"ucity\" id\=\"ucity\"(.*?)\<\/select\>/ism;
+    var res = txt.match(re);
+ 
+    if (res == null) {
+        alert("No match found");
+        return;
+    }
+ 
+    txt = res[0];
+    var ref = /\<option(.*?)\>(.*?)\<\/option\>/gms;
+    res = txt.match(ref);
+ 
+    var cities = [];
+    for (var i = 0; i < res.length; i++) {
+        var res1 = res[i].match(/value=\"(.*?)\"/);
+        var res2 = res[i].match(/\>(.*?)\</);
+ 
+        if (res1 != null && res2 != null) {
+            cities.push({
+                "id": res1[1],
+                "city": res2[1]
+            });
+        }
+    }
+ 
+    var table = "<table><tr><th>ID</th><th>City</th></tr>";
+    for (var i = 0; i < cities.length; i++) {
+        table += "<tr><td>" + cities[i].id + "</td><td>" + cities[i].city + "</td></tr>";
+    }
+    table += "</table>";
+    document.getElementById("reg_res").innerHTML = table;
+}
+</script>
+ 
+</body>
+</html>

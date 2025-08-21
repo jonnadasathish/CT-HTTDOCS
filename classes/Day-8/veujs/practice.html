@@ -1,0 +1,102 @@
+<html>
+    <head>
+        <title></title>
+    </head>
+    <body>
+        <script src="vue.global.prod.js"></script>
+        <div id="app" >
+            <div :class="container" style="width: 150x;">
+           <h3>{{name}}</h3>
+           </div>             
+
+            <ul>
+                <li v-for="company,companyi in comapnies" style="display: flex;">
+                    <div>
+                        <div style="width:150px;">{{ company['name'] }}</div>
+                        <!-- <div style="width:150px;">{{ type['name'] }}</div> -->
+                        <ul>
+                            <li v-for="car,cari in company['cars']" style="display: flex;" >
+                                <div style="width:150px;">{{ cari }} : {{ car }}</div>
+                                <div><input type="button" value="X" v-on:click="delete_car_in_company(companyi,cari)"></div>
+                            </li><br>
+                        </ul>
+                        <div><input type="text" v-model="company['new_car']" placeholder="New car"><input type="button" v-on:click="add_car_in_company(companyi)" value="Addcar" ></div>  
+                    </div>    
+                </li>
+            </ul>
+            <ul>
+                <li v-for="state,statei in states" style="display: flex;">
+                    <div>
+                       <div style="width:150px;">{{ state['name'] }}</div>
+                       
+                    </div>    
+                </li>
+            </ul>
+        </div>
+        <script>
+ 
+            var app = Vue.createApp({
+                data: function(){
+                    return {
+                        name: "cars list",
+                        comapnies: [
+                            {
+                                "name": "Tata",
+                                "cars": {
+                                    "Ev cars":
+                                    ["Alto", "Swift"," Dzire"],
+                                    "petrol":
+                                    ["Baleno", "Brezza", "Ertiga"],
+                                },
+                                
+                            },
+                            {
+                                "name": "toyato",
+                                "cars": {
+                                    "Ev cars":
+                                    ["Innova", "Fortuner", "Glanza"],
+                                    "petrol":
+                                    [ "Urban", "Cruiser", "Hyryder"],
+                                },      
+                            },]
+                        
+                    }
+                },
+               
+           
+                methods: {
+                   
+                    add_car: function(){
+                        this.cars.push( this.new_car );
+                        this.new_car = '';
+                    },
+                    delete_car: function(ind){
+                        this.cars.splice(ind,1);
+                    },
+ 
+                    add_company: function(){
+                        this.comapnies.push({
+                            "name": this.new_company,
+                            "cars": [],
+                            "new_car":"",
+                        });
+                        this.new_company = '';
+                    },
+                    delete_company: function(i){
+                        this.comapnies.splice(i,1);
+                    },
+                    add_car_in_company: function(companyi){
+                        this.comapnies[ companyi ]['cars'].push( this.comapnies[ companyi ]['new_car'] );
+                        this.comapnies[ companyi ]['new_car'] = '';
+                    },
+                   
+                    delete_car_in_company: function(si,ci){
+                        this.comapnies[ si ]['cars'].splice(ci,1);
+                    }
+                }
+            }).mount("#app");
+           
+        </script>
+ 
+    </body>
+</html>

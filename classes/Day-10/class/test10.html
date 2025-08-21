@@ -1,0 +1,475 @@
+<html>
+    <head>
+        <style></style>
+    </head>
+<body>
+    <script src="./vue.global.prod (1).js" ></script>
+    <div id="app">
+        <comp></comp>
+        <comp></comp>
+        <comp></comp>
+        <comp></comp>
+        <parsetree v-bind:level="level" v-bind:data="jsondata"></parsetree>
+    </div>
+    <script>
+        var jsondata = {
+            "data": {
+                "id": "1500536624",
+                "revision": 34,
+                "has_phone_param": false,
+                "created_at": "2023-08-23T11:00:42+05:30",
+                "created_at_first": "2023-08-18T13:44:57+05:30",
+                "republish_date": null,
+                "valid_to": "2023-09-22T11:00:42+05:30",
+                "title": "Audi R8, 2015, CNG & Hybrids",
+                "location_source": "",
+                "description": "ADDITIONAL VEHICLE INFORMATION:\n\nColor: Black\nInsurance Type: Comprehensive\nMake Month: September\nRegistration Place: AN",
+                "category_id": "84",
+                "favorites": {
+                    "count": 2,
+                    "count_label": "2",
+                    "count_label_next": "3",
+                    "count_label_prev": "1"
+                },
+                "status": {
+                    "status": "outdated",
+                    "link": null,
+                    "message": "this ad has expired",
+                    "allow_edit": false,
+                    "display": "outdated",
+                    "translated_display": "Expired",
+                    "flags": {
+                        "new": false,
+                        "hot": false
+                    },
+                    "ban_reason_id": null
+                },
+                "locations": [
+                    {
+                        "city_id": "4400445",
+                        "district_id": "5407805",
+                        "lat": 28.79939,
+                        "lon": 95.90685,
+                        "region_id": "2001146",
+                        "subregion_id": ""
+                    }
+                ],
+                "images": [
+                    {
+                        "externalId": "",
+                        "height": 1920,
+                        "id": "402235070",
+                        "url": "https://apollo-stg.olx.in/v1/files/9smxqlpwukei2-PANAMERASANDBOX/image",
+                        "small": {
+                            "height": 160,
+                            "url": "https://apollo-stg.olx.in/v1/files/9smxqlpwukei2-PANAMERASANDBOX/image;s=120x160",
+                            "width": 120
+                        },
+                        "background": {
+                            "height": 0,
+                            "url": "",
+                            "width": 0
+                        },
+                        "medium": {
+                            "height": 160,
+                            "url": "https://apollo-stg.olx.in/v1/files/9smxqlpwukei2-PANAMERASANDBOX/image;s=120x160",
+                            "width": 120
+                        },
+                        "big": {
+                            "height": 673,
+                            "url": "https://apollo-stg.olx.in/v1/files/9smxqlpwukei2-PANAMERASANDBOX/image;s=505x673",
+                            "width": 505
+                        }
+                    }
+                ],
+                "user_id": "400806820",
+                "price": {
+                    "key": "price",
+                    "key_name": "Price",
+                    "value": {
+                        "raw": 555555,
+                        "display": "₹ 5,55,555",
+                        "currency": {
+                            "pre": "₹",
+                            "post": "",
+                            "iso_4217": "INR",
+                            "locale": "hi_IN"
+                        }
+                    }
+                },
+                "parameters": [
+                    {
+                        "type": "single",
+                        "key": "make",
+                        "key_name": "Brand",
+                        "value": "audi-1",
+                        "value_name": "Audi",
+                        "formatted_value": "Audi"
+                    },
+                    {
+                        "type": "single",
+                        "key": "model",
+                        "key_name": "Model",
+                        "value": "audi-1-r8",
+                        "value_name": "R8",
+                        "formatted_value": "R8"
+                    },
+                    {
+                        "type": "single",
+                        "key": "year",
+                        "key_name": "Year",
+                        "value": "2015",
+                        "value_name": "2015",
+                        "formatted_value": "2015"
+                    },
+                    {
+                        "type": "single",
+                        "key": "petrol",
+                        "key_name": "Fuel",
+                        "value": "cng",
+                        "value_name": "CNG & Hybrids",
+                        "formatted_value": "CNG & Hybrids"
+                    },
+                    {
+                        "type": "single",
+                        "key": "transmission",
+                        "key_name": "Transmission",
+                        "value": "1",
+                        "value_name": "Automatic",
+                        "formatted_value": "Automatic"
+                    },
+                    {
+                        "type": "single",
+                        "key": "mileage",
+                        "key_name": "KM driven",
+                        "value": "222",
+                        "value_name": "222",
+                        "formatted_value": "222 km"
+                    },
+                    {
+                        "type": "single",
+                        "key": "first_owner",
+                        "key_name": "No. of Owners",
+                        "value": "1",
+                        "value_name": "1st",
+                        "formatted_value": "1st"
+                    }
+                ],
+                "views": 12,
+                "replies": 0,
+                "calls": 0,
+                "monetizationInfo": {
+                    "adId": 0,
+                    "categoryId": 0,
+                    "currentProduct": {
+                        "duration": 0,
+                        "expirationDate": "",
+                        "packageId": 0,
+                        "packageName": ""
+                    },
+                    "autoBoostAtAdApplied": false
+                },
+                "inspection_info": null,
+                "main_info": "2015 - 222 km",
+                "partner_id": null,
+                "partner_code": null,
+                "display_date": "2024-08-17T10:46:04+05:30",
+                "inspectionDetails": null
+            },
+            "metadata": {
+                "users": {
+                    "400806820": {
+                        "about": "",
+                        "address": [
+                            {
+                                "type": "car_dealer"
+                            }
+                        ],
+                        "anonymous": false,
+                        "avatar_id": "1",
+                        "badges": [
+                            {
+                                "name": "Facebook",
+                                "status": false,
+                                "type": "facebook"
+                            },
+                            {
+                                "name": "G+",
+                                "status": false,
+                                "type": "gplus"
+                            },
+                            {
+                                "name": "Apple",
+                                "status": false,
+                                "type": "apple"
+                            },
+                            {
+                                "name": "Phone number",
+                                "status": true,
+                                "type": "phone"
+                            },
+                            {
+                                "name": "Email",
+                                "status": true,
+                                "type": "email"
+                            }
+                        ],
+                        "business_categories": [
+                            84,
+                            198
+                        ],
+                        "contacts": {
+                            "email": "testdealerin421@olx.com",
+                            "isPhoneVisible": true,
+                            "isValidEmail": true,
+                            "phones": [
+                                "+919901449715"
+                            ]
+                        },
+                        "created_at": "2023-08-17T12:28:08+05:30",
+                        "data_request": [],
+                        "dealer": {
+                            "car": {
+                                "metadata": {
+                                    "status": "active"
+                                }
+                            }
+                        },
+                        "email": "testdealerin421@olx.com",
+                        "email_verification_source": "NONE",
+                        "first_name": "testdealerin41",
+                        "has_phone": true,
+                        "id": "400806820",
+                        "images": [],
+                        "is_banned": false,
+                        "is_business": true,
+                        "is_phone_visible": true,
+                        "lang": "en",
+                        "last_login_at": "2025-01-03T07:32:58+05:30",
+                        "last_name": "testdealerin41",
+                        "locations": [
+                            {
+                                "city_id": "",
+                                "district_id": "",
+                                "lat": 28.66412,
+                                "lon": 77.42472,
+                                "region_id": "",
+                                "subregion_id": ""
+                            }
+                        ],
+                        "name": "OLX User",
+                        "name_provided": false,
+                        "phone": "+919901449715",
+                        "phone_verification_source": "NONE",
+                        "premium_user": false,
+                        "public_phone": "+919901000000",
+                        "require_password": false,
+                        "showroom_enabled": false,
+                        "status": "confirmed",
+                        "verification_status": "verified"
+                    }
+                },
+                "locations": [
+                    {
+                        "lat": 28.79939,
+                        "lon": 95.90685,
+                        "tree": [
+                            {
+                                "id": 5407805,
+                                "name": "Amuli",
+                                "type": "NEIGHBOURHOOD",
+                                "longitude": 95.90685,
+                                "latitude": 28.79939,
+                                "parentId": 4400445,
+                                "addressComponents": [
+                                    {
+                                        "id": 1000001,
+                                        "type": "COUNTRY",
+                                        "name": "India",
+                                        "latitude": 20.5937,
+                                        "longitude": 78.9629,
+                                        "order": 100
+                                    },
+                                    {
+                                        "id": 2001146,
+                                        "type": "STATE",
+                                        "name": "Arunachal Pradesh",
+                                        "latitude": 27.1004,
+                                        "longitude": 93.6166,
+                                        "order": 200
+                                    },
+                                    {
+                                        "id": 4400445,
+                                        "type": "CITY",
+                                        "name": "Anin I",
+                                        "latitude": 28.79723,
+                                        "longitude": 95.90391,
+                                        "order": 300
+                                    },
+                                    {
+                                        "id": 5407805,
+                                        "type": "NEIGHBOURHOOD",
+                                        "name": "Amuli",
+                                        "latitude": 28.79939,
+                                        "longitude": 95.90685,
+                                        "order": 400
+                                    }
+                                ]
+                            },
+                            {
+                                "id": 4400445,
+                                "name": "Anin I",
+                                "type": "CITY",
+                                "longitude": 95.90391,
+                                "latitude": 28.79723,
+                                "parentId": 2001146,
+                                "addressComponents": [
+                                    {
+                                        "id": 1000001,
+                                        "type": "COUNTRY",
+                                        "name": "India",
+                                        "latitude": 20.5937,
+                                        "longitude": 78.9629,
+                                        "order": 100
+                                    },
+                                    {
+                                        "id": 2001146,
+                                        "type": "STATE",
+                                        "name": "Arunachal Pradesh",
+                                        "latitude": 27.1004,
+                                        "longitude": 93.6166,
+                                        "order": 200
+                                    },
+                                    {
+                                        "id": 4400445,
+                                        "type": "CITY",
+                                        "name": "Anin I",
+                                        "latitude": 28.79723,
+                                        "longitude": 95.90391,
+                                        "order": 300
+                                    }
+                                ]
+                            },
+                            {
+                                "id": 2001146,
+                                "name": "Arunachal Pradesh",
+                                "type": "STATE",
+                                "longitude": 93.6166,
+                                "latitude": 27.1004,
+                                "parentId": 1000001,
+                                "addressComponents": [
+                                    {
+                                        "id": 1000001,
+                                        "type": "COUNTRY",
+                                        "name": "India",
+                                        "latitude": 20.5937,
+                                        "longitude": 78.9629,
+                                        "order": 100
+                                    },
+                                    {
+                                        "id": 2001146,
+                                        "type": "STATE",
+                                        "name": "Arunachal Pradesh",
+                                        "latitude": 27.1004,
+                                        "longitude": 93.6166,
+                                        "order": 200
+                                    }
+                                ]
+                            },
+                            {
+                                "id": 1000001,
+                                "name": "India",
+                                "type": "COUNTRY",
+                                "longitude": 78.9629,
+                                "latitude": 20.5937,
+                                "parentId": null,
+                                "addressComponents": [
+                                    {
+                                        "id": 1000001,
+                                        "type": "COUNTRY",
+                                        "name": "India",
+                                        "latitude": 20.5937,
+                                        "longitude": 78.9629,
+                                        "order": 100
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                ],
+                "category": {
+                    "panels": [
+                        "attributes",
+                        "inspection_report",
+                        "technical_report",
+                        "features",
+                        "description",
+                        "seller",
+                        "map"
+                    ],
+                    "main_parameters": []
+                },
+                "update": null,
+                "dentMap": null
+            }
+        };
+
+        var comp = {
+            data: function(){return{
+                cnt: 0,
+            }},
+            methods: {
+                add: function(){
+                    this.cnt++;
+                }
+            },
+            template: `<div>{{ cnt }}<input type="button" value="+" v-on:click="add" ></div>`
+        };
+
+        var parseTree = {
+            data: function(){return{
+                cnt: 0,
+            }},
+            props: ["data", "level"],
+            methods: {
+                add: function(){
+                    this.cnt++;
+                }
+            },
+            template: `<div>
+                <!-- <div>xxx</div>
+                <pre>{{ data }}</pre> -->
+                <div>Level: {{ level }}</div>
+                <ul>
+                    <li v-for="v, k in data" >
+                        <div v-if="typeof(v)=='object'" >
+                            <div>{{ k }}: </div>
+                            <parsetree v-bind:level="level+1" v-bind:data="v" ></parsetree>
+                        </div>
+                        <div v-else >{{ k }}: {{ v }}</div>
+                    </li>
+                </ul>
+            </div>`
+        };
+
+
+        var app = Vue.createApp({
+            data: function(){return{
+                "jsondata": jsondata,
+                "level": 1
+            }},
+            mounted: function(){
+                console.log("loading");
+                
+            },
+            methods: {
+
+            }
+        });
+        app.component("comp", comp);
+        app.component("parsetree", parseTree);
+        app.mount("#app");
+        console.log(jsondata);
+    </script>
+</body>
+</html>

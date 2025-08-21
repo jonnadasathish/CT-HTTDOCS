@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vue State-City-Colleges</title>
+       <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+        <!-- <script src="https://unpkg.com/vue@3/dist/vue.global.prod.js"></script> -->
+        <script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
+        <script src="evaluation.js"></script>
+</head>
+<body>
+    <div id="app">
+        <div>
+            <h3>Total RF Cost:{{categories.total}}</h3>
+        </div>
+        <ul><div >
+                <li v-for="category,i in template">
+                   
+                    <div class="d-flex justify-content-between">
+                       
+                        <h4 class="fs-5 text-primary">{{category.group}}</h4>
+                        <!-- <div v-if="i" >
+ 
+                        </div> -->
+                        <h4 class="fs-5 text-primary">cost:{{category_list_values.exterior_sum}}</h4>
+                       
+                        <!-- {{categories.items.rf_cost}} -->
+                    </div>
+                    <ul>
+                        <!-- <li v-for="cat,i in category.categories">{{cat.name}}</li> -->
+                        <div v-for="cat,cat_i in category.categories" class="accordion" :id="'accordionExample' + cat.id">
+                            <div class="accordion-item">
+                                <h2 class="accordion-header" :id="'heading' + i">
+                                <button class="accordion-button" type="button" data-bs-toggle="collapse" :data-bs-target="'#collapse' + cat.id" aria-expanded="false" :aria-controls="'collapse'+cat.id">
+                                {{cat.name}}
+                                </button>
+                                </h2>
+                                <div :id="'collapse' + cat.id" class="accordion-collapse collapse" :data-bs-parent="'#accordionExample' + cat.id">
+                                    <div class="accordion-body">
+ 
+                                        <div class="card-body p-0">
+                                            <div class="row no-gutters">
+                                                <div class="col-1 p-2">&nbsp;</div>
+                                                <div class="col-2 "><b>Part</b></div>
+                                                <div class="col-1 p-2">&nbsp;</div>
+                                                <div class="col-3 p-2"><b>Options</b></div>
+                                                <div class="col-1 p-2">&nbsp;</div>
+                                                <div class="col-2 p-2 text-left"><b style="margin-left: 0px;">RF cost</b></div>
+                                                <div class="col-2 p-2 text-left"><b style="margin-left: 0px;">Remarks</b></div>
+                                            </div>
+                                            <div>
+                                                <div class="row no-gutters" v-for="item,items_i in cat.items">
+                                                    <!-- {{item}} -->
+                                                    <div class="col-1 p-2">{{items_i + 1}}</div>
+                                                    <div class="col-2 p-2"><b>{{item.name}}</b></div>
+                                                    <div class="col-1 p-2">&nbsp;</div>
+                                                    <div class="col-2  d-flex">
+                                                        <div class="col-12 p-2">
+                                                            <input type="radio" value="ok" v-model="item.selected">Ok
+                                                            <input type="radio" value="notok" v-model="item.selected">Not Ok
+                                                        </div>
+                                                    </div>
+                                                    <div class="col-2 d-flex">
+                                                        <div class="col-6 p-2">                                                                                                            
+                                                            <div v-if="item.selected == 'notok'">                                                            
+                                                                <div v-for="option,optk in  item.notok"><input type="checkbox" name="" id="">{{option.name}}</div>
+                                                            </div>
+                                                            <div v-if="item.selected == 'ok'">                                                            
+                                                                <div v-for="okoption,optk2 in  item.ok"><input type="checkbox" name="" id="">{{okoption.name}}</div>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                    <div class="col-2 p-2 text-left">
+                                                        <input v-if="item.selected == 'notok' " v-model="item.rf_cost" type="number" placeholder="RF Cost" v-on:change="rf_cost_output(item.rf_cost,items_i,category.group_id)">
+                                                        <!-- {{item[i].rf_cost}} -->
+                                                    </div>                                                                                          
+                                                    <div class="col-2 p-2 text-left">
+                                                        <textarea v-model="item.remarks"></textarea>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                       
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </ul>
+                </li>
+               
+            </div>  
+        </ul>
+       
+        </ul>
+       
+        <!-- <div v-if="for_sum()" ></div> -->
+    </div>
+   
+    <script>
+        console.log(template)
+        const app = Vue.createApp({
+                data: function() {
+                    return {
+                       template:template ,
+                       radio_btn_value: "",
+                       sum:0,
+                       total_sum:0,
+                       category_list_values: {
+                        exterior_sum:0,
+                        interior_sum:0,
+                        function_sum:0,
+                        tyres_sum:0
+                       }
+                    }
+                },
+                methods: {
+                    rf_cost_output: function(rf,i_i,cg){
+                        // console.log(this.category_list_values)
+                        if(cg=='exterior'){
+                            this.category_list_values.exterior_sum += Number(rf);
+                            this.template.categories[0].items[i_i].rf_cost+=this.category_list_values.exterior_sum
+                            // for(x=0;)
+                            this.categories[0].total+=this.category_list_values.exterior_sum
+                            
+                        }
+                        if(cg=='interior'){
+                            this.category_list_values.interior_sum += Number(rf);
+                            this.template.categories[1].items[i_i].rf_cost+=this.category_list_values.interior_sum
+                            // for(x=1;)
+                            this.categories[1].total+=this.category_list_values.interior_sum
+                        }
+                        if(cg=='function'){
+                            this.category_list_values.function_sum += Number(rf);
+                            this.template.categories[2].items[i_i].rf_cost+=this.category_list_values.function_sum
+                            // for(x=2;)
+                            this.categories[2].total+=this.category_list_values.function_sum
+                        }
+                        if(cg=='tyres'){
+                            this.category_list_values.tyres_sum += Number(rf);
+                            this.template.categories[3].items[i_i].rf_cost+=this.category_list_values.tyres_sum
+                            // for(x=3;)
+                            this.categories[3].total+=this.category_list_values.tyres_sum
+                        }
+
+                        // this.total_sum= this.total_sum + (this.category_list_values.exterior_sum+this.category_list_values.interior_sum+this.category_list_values.function_sum+this.category_list_values.tyres_sum)
+                        
+                       console.log(this.total_sum)
+                        console.log(this.category_list_values);
+                       
+                        // return this.rf_cost;
+                    },
+                    // for_sum: function(){
+                    //     this.sum=0;
+                    // }
+                }
+            }).mount("#app");
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+        crossorigin="anonymous"></script>
+</body>
+</html>

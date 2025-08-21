@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <table>
+        <tr>
+            <td>
+                <h2>enter rows</h2>
+            </td>
+            <td>
+                <h2>:</h2>
+            </td>
+            <td>
+                <input type="number" id="rows">
+            </td>
+        </tr>
+        <!-- <tr>
+            <td>
+                <h2>enter columns</h2>
+            </td>
+            <td>
+                <h2>:</h2>
+            </td>
+            <td>
+                <input type="number" id="cols">
+            </td>
+        </tr> -->
+    </table>
+    <button onclick="print()"><h2>print</h2></button>
+    <div id="print"></div>
+    <script>
+        function print(){
+            rows=document.getElementById("rows").value;
+            // col=document.getElementById("cols").value;
+            pattern=""
+            for(i=0;i<rows;i++){
+                for(j=0;j<=i;j++){
+                    pattern+="*"
+                }
+                pattern = pattern+'\n'+"<br>";
+            }
+            store=document.getElementById("print");
+            store.innerHTML=pattern;
+        }
+        
+
+    </script>
+</body>
+</html>

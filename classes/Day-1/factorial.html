@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Factorial of number</h1>
+    <table>
+        <tr>
+            <td>
+            <h3>enter input:</h3>
+            </td>
+            <td>
+                <input type="number" name="" id="user_input">
+            </td>
+        </tr>
+    </table>
+    <button onclick="fact()"><h3>print</h3></button>
+    <h1 id="print"></h1>
+    <script>
+        
+        function fact(){
+            num=document.getElementById("user_input").value;
+            factorial=1;
+            for(i=1;i<=num;i++){
+                factorial=factorial*i;
+            }
+            document.getElementById("print").innerHTML= `Factorial is ${factorial}`;
+        }
+    </script>
+</body>
+</html>

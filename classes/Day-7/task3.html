@@ -1,0 +1,64 @@
+<div>
+  <textarea id="one" rows="10" cols="60">
+<table>
+  <tr><td>ID</td><td>Name</td><td>Dept</td></tr>
+  <tr><td>1</td><td>Satish</td><td>HR</td></tr>
+  <tr><td>2</td><td>Neha</td><td>IT</td></tr>
+  <tr><td>3</td><td>Rahul</td><td>Finance</td></tr>
+</table>
+  </textarea>
+</div>
+
+<div>
+  <textarea id="regex" rows="1" cols="60"><tr>(.*?)<\/tr></textarea>
+</div>
+
+<div>
+  <input type="button" value="Find Tables" onclick="searchTables()">
+</div>
+
+<pre id="reg_res"></pre>
+<pre id="reg_res2"></pre>
+
+<script>
+function searchTables() {
+    var txt = document.getElementById("one").value;
+    var reg = document.getElementById("regex").value;
+
+    var exp = new RegExp(reg, "gms");
+    var res = txt.match(exp);
+
+    console.log("TRs:", res);
+
+    const tdExp = /<td>(.*?)<\/td>/gms;
+    let arr = [];
+
+    if (!res) {
+        console.log("No <tr> found.");
+        return;
+    }
+
+    // Start from i = 1 to skip header row
+    for (let i = 1; i < res.length; i++) {
+        let rowMatches = res[i].match(tdExp); // array like ["<td>1</td>", "<td>Satish</td>", ...]
+        let row = [];
+
+        if (rowMatches) {
+            for (let j = 0; j < rowMatches.length; j++) {
+                let match = tdExp.exec(rowMatches[j]);
+                if (match) {
+                    row.push(match[1].trim()); // value inside <td>...</td>
+                }
+            }
+            tdExp.lastIndex = 0; // reset regex state
+        }
+
+        arr.push(row);
+    }
+
+    console.log("Final array:", arr);
+
+    document.getElementById("reg_res").innerText = JSON.stringify(res, null, 4);
+    document.getElementById("reg_res2").innerText = JSON.stringify(arr, null, 4);
+}
+</script>

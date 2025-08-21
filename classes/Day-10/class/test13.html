@@ -1,0 +1,144 @@
+<html>
+<body>
+    <script src="./vue.global.prod (1).js" ></script>
+    <div id="app">
+        <div><input type="text" v-model="keyword" placeholder="Keyword Search" ><input type="button" value="Search"></div>
+        <input type="button" value="Next" v-on:click="next" >
+        <table style="border: 3px;">
+            <tr>
+                <td>Dept</td>
+                <td>empid</td>
+                <td>name</td>
+                <td>role</td>
+                <td>rank</td>
+                <td>usage</td>
+            </tr>
+            <template v-for="v,i in jsondata" >
+                <tr v-if="okToDisplay(i)" >
+                    <td>{{ v['dept'] }}</td>
+                    <td>{{ v['empid'] }}</td>
+                    <td v-html="hl(v['name'])"></td>
+                    <td>{{ v['role'] }}</td>
+                    <td>{{ v['rank'] }}</td>
+                    <td>{{ v['usage'] }}</td>
+                </tr>
+            </template>
+        </table>
+    </div>
+    <script>
+        var jsondata = [
+{"_id":"65c3f4b9d74d6b59d200d415","dept":"AbSure","empid":"AE4296","name":"Gadilli Lahari","role":"WEB","rank":"1","usage":"100 "},
+{"_id":"65c3f4b9d74d6b59d200d416","dept":"AbSure","empid":"AE4297","name":"Ganapathiraju Divya Sri Devi","role":"WEB","rank":"2","usage":"100 "},
+{"_id":"65c3f4b9d74d6b59d200d417","dept":"AbSure","empid":"AE4295","name":"Nandikolla Vijaya Sankar","role":"WEB","rank":"3","usage":"100 "},
+{"_id":"65c3f4b9d74d6b59d200d418","dept":"Auctions","empid":"MXCC01","name":"Satish Kalepu","role":"TL","rank":"4","usage":"50 "},
+{"_id":"65c3f4b9d74d6b59d200d419","dept":"Auctions","empid":"MXCC011","name":"Venkata Kishore Varanasi","role":"TL","rank":"5","usage":"100 "},
+{"_id":"65c3f4b9d74d6b59d200d41a","dept":"Auctions","empid":"MXCR1128","name":"Tirunagari Lalit Srikar","role":"WEB","rank":"6","usage":"100 "},
+{"_id":"65c3f4b9d74d6b59d200d41b","dept":"Auctions","empid":"MXCR3139","name":"Tatavarthy Rajesh","role":"Design","rank":"7","usage":"50 "},
+{"_id":"65c3f4b9d74d6b59d200d41c","dept":"Auctions","empid":"MXCR921","name":"A. Vikramarka Reddy","role":"IOS","rank":"8","usage":"50 "},
+{"_id":"65c3f4b9d74d6b59d200d41d","dept":"Auctions","empid":"MXCR2786","name":"Medida Eswara Suman","role":"QA","rank":"9","usage":"100 "},
+{"_id":"65c3f4b9d74d6b59d200d41e","dept":"Adroit","empid":"MXCR234","name":"Shaik Akbar Ali","role":"TL","rank":"10","usage":"100 "},
+{"_id":"65c3f4b9d74d6b59d200d41f","dept":"Adroit","empid":"MXCR3140","name":"Majji Hemanjali","role":"WEB","rank":"11","usage":"100 "},
+{"_id":"65c3f4b9d74d6b59d200d420","dept":"Adroit","empid":"MXCR3139","name":"Tatavarthy Rajesh","role":"Design","rank":"12","usage":"50 "},
+{"_id":"65c3f4b9d74d6b59d200d421","dept":"Adroit","empid":"MXCR866","name":"Karnam Butchi Raju","role":"Android","rank":"13","usage":"100 "},
+{"_id":"65c3f4b9d74d6b59d200d422","dept":"Adroit","empid":"MXCR921","name":"A. Vikramarka Reddy","role":"IOS","rank":"14","usage":"50 "},
+{"_id":"65c3f4b9d74d6b59d200d423","dept":"Adroit","empid":"MXCR3146","name":"Challa Hari Kiran","role":"QA","rank":"15","usage":"100 "},
+{"_id":"65c3f4b9d74d6b59d200d424","dept":"UsedCars","empid":"MXCR684","name":"Manikanta Pathirathi","role":"TL","rank":"16","usage":"100 "},
+{"_id":"65c3f4b9d74d6b59d200d425","dept":"UsedCars","empid":"MXCC01","name":"Satish Kalepu","role":"TL","rank":"17","usage":"50 "},
+{"_id":"65c3f4b9d74d6b59d200d426","dept":"UsedCars","empid":"MXCR3243","name":"D Suryanarayana","role":"WEB","rank":"18","usage":"100 "},
+{"_id":"65c3f4b9d74d6b59d200d427","dept":"UsedCars","empid":"MXCR3245","name":"Doddi Divya","role":"WEB","rank":"19","usage":"100 "},
+{"_id":"65c3f4b9d74d6b59d200d428","dept":"UsedCars","empid":"MXCR3231","name":"Doddi Pawan Kumar","role":"WEB","rank":"20","usage":"100 "},
+{"_id":"65c3f4b9d74d6b59d200d429","dept":"UsedCars","empid":"MXCR3237","name":"Jeevan Sai","role":"WEB","rank":"21","usage":"100 "},
+{"_id":"65c3f4b9d74d6b59d200d42a","dept":"UsedCars","empid":"MXCR2886","name":"Narayana Rao Boyina","role":"WEB","rank":"22","usage":"100 "},
+{"_id":"65c3f4b9d74d6b59d200d42b","dept":"UsedCars","empid":"MXCR549","name":"Sivaprasad Yagati","role":"WEB","rank":"23","usage":"100 "},
+{"_id":"65c3f4b9d74d6b59d200d42c","dept":"UsedCars","empid":"MXCR3240","name":"Vundamati Renuka","role":"WEB","rank":"24","usage":"100 "},
+{"_id":"65c3f4b9d74d6b59d200d42d","dept":"UsedCars","empid":"MXCR3126","name":"Deyyala Daiva Prasad","role":"Design","rank":"25","usage":"50 "},
+{"_id":"65c3f4b9d74d6b59d200d42e","dept":"UsedCars","empid":"MXCR151","name":"Guttula Srinivas","role":"Design","rank":"26","usage":"50 "},
+{"_id":"65c3f4b9d74d6b59d200d42f","dept":"UsedCars","empid":"MXCR683","name":"Pilla Naga Raju","role":"Android","rank":"27","usage":"100 "},
+{"_id":"65c3f4b9d74d6b59d200d430","dept":"UsedCars","empid":"MXCR3170","name":"Siva Koti Guttula","role":"IOS","rank":"28","usage":"100 "},
+{"_id":"65c3f4b9d74d6b59d200d431","dept":"UsedCars","empid":"MXCR3249","name":"Inumarthi Suneetha","role":"QA","rank":"29","usage":"100 "},
+{"_id":"65c3f4b9d74d6b59d200d432","dept":"UsedCars","empid":"MXCR3261","name":"Guntu Naga Purna Sai","role":"Server","rank":"30","usage":"50 "},
+{"_id":"65c3f4b9d74d6b59d200d433","dept":"UsedCars","empid":"MXCR3266","name":"Marri Venkata Sai Krishna","role":"Server","rank":"31","usage":"50 "},
+{"_id":"65c3f4b9d74d6b59d200d434","dept":"UsedCars","empid":"MXCR3274","name":"ATN Ganapati","role":"Admin","rank":"32","usage":"50 "},
+{"_id":"65c3f4b9d74d6b59d200d435","dept":"UsedCars","empid":"MXCR3048","name":"Y Seshagiri Rao","role":"Admin","rank":"33","usage":"50 "},
+{"_id":"65c3f4b9d74d6b59d200d436","dept":"BMW","empid":"MXCR260","name":"Harshit Prakash Chand Jain","role":"TL","rank":"34","usage":"100 "},
+{"_id":"65c3f4b9d74d6b59d200d437","dept":"BMW","empid":"MXCR3208","name":"Bezawada Veera Prasad","role":"WEB","rank":"35","usage":"100 "},
+{"_id":"65c3f4b9d74d6b59d200d438","dept":"BMW","empid":"MXCR3203","name":"Geddam Venkata Datta Chari","role":"WEB","rank":"36","usage":"100 "},
+{"_id":"65c3f4b9d74d6b59d200d439","dept":"BMW","empid":"MXCR3232","name":"Nagarjuna Gulla","role":"WEB","rank":"37","usage":"100 "},
+{"_id":"65c3f4b9d74d6b59d200d43a","dept":"BMW","empid":"MXCR3234","name":"Sailesh Katuri","role":"WEB","rank":"38","usage":"100 "},
+{"_id":"65c3f4b9d74d6b59d200d43b","dept":"BMW","empid":"MXCR3126","name":"Deyyala Daiva Prasad","role":"Design","rank":"39","usage":"25 "},
+{"_id":"65c3f4b9d74d6b59d200d43c","dept":"BMW","empid":"MXCR3220","name":"Rambabu Tekumudi","role":"Android","rank":"40","usage":"50 "},
+{"_id":"65c3f4b9d74d6b59d200d43d","dept":"BMW","empid":"MXCR3224","name":"Vikas Kedarasetty","role":"QA","rank":"41","usage":"100 "},
+{"_id":"65c3f4b9d74d6b59d200d43e","dept":"BMW","empid":"MXCR2742","name":"Yadagani Srinivas","role":"QA","rank":"42","usage":"100 "},
+{"_id":"65c3f4b9d74d6b59d200d43f","dept":"MG","empid":"MXCR725","name":"Muralidhar Jampa","role":"TL","rank":"43","usage":"100 "},
+{"_id":"65c3f4b9d74d6b59d200d440","dept":"MG","empid":"MXCR3212","name":"Sheik Lathif Sha","role":"WEB","rank":"44","usage":"100 "},
+{"_id":"65c3f4b9d74d6b59d200d441","dept":"MG","empid":"MXCR3126","name":"Deyyala Daiva Prasad","role":"Design","rank":"45","usage":"25 "},
+{"_id":"65c3f4b9d74d6b59d200d442","dept":"MG","empid":"MXCR3220","name":"Rambabu Tekumudi","role":"Android","rank":"46","usage":"50 "},
+{"_id":"65c3f4b9d74d6b59d200d443","dept":"MG","empid":"MXCR3272","name":"Gottipalli Ravi Teja","role":"Server","rank":"47","usage":"100 "},
+{"_id":"65c3f4b9d74d6b59d200d444","dept":"Finance","empid":"MXCC010","name":"Chandra Sekhar Kasireddy","role":"TL","rank":"48","usage":"100 "},
+{"_id":"65c3f4b9d74d6b59d200d445","dept":"Finance","empid":"MXCR3227","name":"Bangaru Komali Kumari","role":"WEB","rank":"49","usage":"100 "},
+{"_id":"65c3f4b9d74d6b59d200d446","dept":"Finance","empid":"MXCR3267","name":"Chintala Anil (Resigned)","role":"WEB","rank":"50","usage":"100 "},
+{"_id":"65c3f4b9d74d6b59d200d447","dept":"Finance","empid":"MXCR1014","name":"Chokka Rani","role":"WEB","rank":"51","usage":"100 "},
+{"_id":"65c3f4b9d74d6b59d200d448","dept":"Finance","empid":"MXCR3238","name":"DSS Rama Chandra Raju (Resigned)","role":"WEB","rank":"52","usage":"100 "},
+{"_id":"65c3f4b9d74d6b59d200d449","dept":"Finance","empid":"MXCR2785","name":"Dhangeti Satyanarayana (Resigned)","role":"WEB","rank":"53","usage":"100 "},
+{"_id":"65c3f4b9d74d6b59d200d44a","dept":"Finance","empid":"MXCR3229","name":"Diwili Chandrakala","role":"WEB","rank":"54","usage":"100 "},
+{"_id":"65c3f4b9d74d6b59d200d44b","dept":"Finance","empid":"MXCR3242","name":"Gandham Dinesh","role":"WEB","rank":"55","usage":"100 "},
+{"_id":"65c3f4b9d74d6b59d200d44c","dept":"Finance","empid":"MXCR3269","name":"Gopalapurapu Bhargav Sanjay","role":"WEB","rank":"56","usage":"100 "},
+{"_id":"65c3f4b9d74d6b59d200d44d","dept":"Finance","empid":"MXCR924","name":"Lalitha Devi Pentapati","role":"WEB","rank":"57","usage":"100 "},
+{"_id":"65c3f4b9d74d6b59d200d44e","dept":"Finance","empid":"MXCR3228","name":"Malladi Sai Kiran","role":"WEB","rank":"58","usage":"100 "},
+{"_id":"65c3f4b9d74d6b59d200d44f","dept":"Finance","empid":"MXCR3270","name":"Saladi Venkata Durga Santosh (Leaving)","role":"WEB","rank":"59","usage":"100 "},
+{"_id":"65c3f4b9d74d6b59d200d450","dept":"Finance","empid":"MXCR151","name":"Guttula Srinivas","role":"Design","rank":"60","usage":"50 "},
+{"_id":"65c3f4b9d74d6b59d200d451","dept":"Finance","empid":"MXCR3214","name":"Rambabu Vasamsetti","role":"Design","rank":"61","usage":"100 "},
+{"_id":"65c3f4b9d74d6b59d200d452","dept":"Finance","empid":"MXCR3268","name":"Bandi Sai Hemanth","role":"QA","rank":"62","usage":"100 "},
+{"_id":"65c3f4b9d74d6b59d200d453","dept":"Finance","empid":"MXCR1393","name":"Jagadeesh Allada","role":"QA","rank":"63","usage":"100 "},
+{"_id":"65c3f4b9d74d6b59d200d454","dept":"Finance","empid":"MXCR3271","name":"Naramamidi Pavani Vasudha","role":"QA","rank":"64","usage":"100 "},
+{"_id":"65c3f4b9d74d6b59d200d455","dept":"Finance","empid":"MXCR3273","name":"Pichika Lakshmi Priyanka","role":"QA","rank":"65","usage":"100 "},
+{"_id":"65c3f4b9d74d6b59d200d456","dept":"Finance","empid":"MXCR3261","name":"Guntu Naga Purna Sai","role":"Server","rank":"66","usage":"50 "},
+{"_id":"65c3f4b9d74d6b59d200d457","dept":"Finance","empid":"MXCR3266","name":"Marri Venkata Sai Krishna","role":"Server","rank":"67","usage":"50 "},
+{"_id":"65c3f4b9d74d6b59d200d458","dept":"Finance","empid":"MXCR3274","name":"ATN Ganapati","role":"Admin","rank":"68","usage":"50 "},
+{"_id":"65c3f4b9d74d6b59d200d459","dept":"Finance","empid":"MXCR3048","name":"Y Seshagiri Rao","role":"Admin","rank":"69","usage":"50 "},
+{"_id":"65c3f4b9d74d6b59d200d45a","dept":"DasDwW","empid":"MXCC036","name":"Sreenivas Mudragada","role":"TL","rank":"70","usage":"100 "},
+{"_id":"65c3f4b9d74d6b59d200d45b","dept":"DasDwW","empid":"MXCR3259","name":"Nalla Srini Vasu","role":"WEB","rank":"71","usage":"100 "},
+{"_id":"65c3f4b9d74d6b59d200d45c","dept":"DasDwW","empid":"MXCR3260","name":"Polimeru LVS Siva Ram","role":"WEB","rank":"72","usage":"100 "},
+{"_id":"65c3f4b9d74d6b59d200d45d","dept":"DasDwW","empid":"MXCR3262","name":"Inavolu Sai Gopinath","role":"QA","rank":"73","usage":"100 "},
+{"_id":"65c3f4b9d74d6b59d200d45e","dept":"DasDwW","empid":"MXCR3263","name":"Kandepalli Rohit","role":"QA","rank":"74","usage":"100 "},
+        ];
+
+        var app = Vue.createApp({
+            data: function(){return{
+                "jsondata": jsondata,
+                "level": 1,
+                "start": 0, "end": 10,
+                "keyword": "",
+            }},
+            mounted: function(){
+                console.log("loading");
+            },
+            methods: {
+                next(){
+                    this.start = this.start + 10;
+                    this.end = this.end + 10;
+                },
+                okToDisplay: function(i){
+                    //i>=start&&i<=end
+                    var reg = new RegExp(this.keyword, "i");
+                    if( this.jsondata[i]['name'].match( reg ) ){
+                        return true;
+                    }else{
+                        return false;
+                    }
+                },
+                hl: function(n){
+                    console.log( n );
+                    var reg = new RegExp(this.keyword, "i");
+                    var m = n.match( reg );
+                    console.log( m );
+                    n = n.replace( m[0], "<strong style='color:red;'>" + m[0] + "</strong>" );
+                    return n;
+                }
+            }
+        });
+
+        app.mount("#app");
+    </script>
+</body>
+</html>

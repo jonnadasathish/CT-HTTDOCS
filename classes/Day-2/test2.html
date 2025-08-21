@@ -1,0 +1,51 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div id="ex"></div>
+    <script>
+    a = [{"a":"ss", "b":[5,6,383,66,33,22,{"tt":{"ss":{"tt":{"HH":[4,5,{"a":"B"},3,2]}}}}]},"satish",["a","b"]];
+ 
+//    a[0]["b"][6]["tt"]["ss"]["tt"]["HH"][2]["a"]
+ 
+function print_tree(a){
+    if( typeof(a) == "object" ){
+        document.write("<UL>");
+        if( 'length' in a ){
+            for(var i=0;i<a.length;i++){
+                document.write("<li>");
+                    if( typeof(a[i]) == "object"){
+                        document.write("<div>"+i+":</div>");
+                        print_tree(a[i]);
+                    }else{
+                        document.write("<div>"+i+":"+a[i]+"</div>");
+                    }
+                document.write("</li>");
+            }
+        }else{
+            for(var key in a){
+                document.write("<li>");
+                    if( typeof(a[key]) == "object"){
+                        document.write("<div>"+key+":</div>");
+                        print_tree(a[key]);
+                    }else{
+                        document.write("<div>"+key+":"+a[key]+"</div>");
+                    }
+                document.write("</li>");
+            }
+        }
+        document.write("</UL>");
+    }else{
+        document.write("Not object");
+    }
+}
+ 
+print_tree(a);
+</script>
+</body>
+</html>

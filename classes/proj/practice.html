@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <button id="box1" onclick="print_box">fw</button>
+    <button id="box2">fw</button>
+    <button id="box3">fw</button>
+    <button id="box4">fw</button>
+    <button id="box5">fw</button>
+    <button id="box6">fw</button>
+    <button id="box7">fw</button>
+    <button id="box8">fw</button>
+    <button id="box9">fw</button>
+    <script>
+        function print_box(){
+            
+            document.getElementById("box1").addEventListener("click", function() {
+                var count=1
+                if(count%2==0){
+               document.write="o"
+               count++
+            }
+            });
+            // if(count%2==0){
+            //    document.getElementById(`box${}`).innerHTML="o"
+            //    count++
+            // }
+
+        }
+    </script>
+</body>
+</html>

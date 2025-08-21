@@ -1,0 +1,3 @@
+hello 
+this is an Ajax demo <br>
+<b>thank you</b>

@@ -1,0 +1,114 @@
+<div><textarea id="one" > </textarea></div>
+ 
+<div><textarea id="regex" ></textarea></div>
+ 
+<div><input type="button" value="search" onclick="searchnow()" ></div>
+<div><input type="button" value="Find Links" onclick="searchAnchors()" ></div>
+<div><input type="button" value="Find Cities" onclick="searchCities()" ></div>
+ 
+<pre id="reg_res"></pre>
+<pre id="reg_res2"></pre>
+ 
+<script>
+ 
+function searchnow(){
+ 
+    var txt = document.getElementById("one").value;
+    var reg = document.getElementById("regex").value;
+ 
+    var vre = new RegExp( reg, "g" );
+    var res = txt.match( vre );
+ 
+    console.log( res );
+ 
+    document.getElementById("reg_res").innerText = JSON.stringify(res,null,4);
+ 
+}
+ 
+function searchCities(){
+    var txt = document.getElementById("one").value;
+ 
+    var re = /\<select class\=\"inp ver_slct\" name\=\"ucity\" id\=\"ucity\"(.*?)\<\/select\>/ism;
+    res = txt.match(re);
+    if( res == null ){
+        alert("no match found");
+        return;
+    }
+    console.log( res );
+    txt = res[0];
+ 
+    var ref = /\<option(.*?)\>(.*?)\<\/option\>/gms;
+    res = txt.match(ref);
+    var cities = [];
+    for(var i=0;i<res.length;i++){
+        console.log( res[i] );
+        var ref = /value=\"(.*?)\"/ms;
+        var res1 = res[i].match( ref );
+        //console.log( res1 );
+        var ref = /\>(.*?)\</ms;
+        var res2 = res[i].match( ref );
+        //console.log( res2 );
+        if( res1 != null && res2 != null ){
+            cities.push({
+                "id": res1[1],
+                "city": res2[1]
+            });
+        }
+    }
+ 
+    console.log( cities );
+ 
+}
+ 
+function searchAnchors(){
+ 
+    var txt = document.getElementById("one").value;
+    var reg = document.getElementById("regex").value;
+ 
+    var vre = new RegExp( reg, "g" );
+    vre = /\<a(.*?)href\=\"(.*?)\"(.*?)\>/gms;
+    var res = txt.match( vre );
+ 
+    console.log( res );
+ 
+    var links = [];
+    var newcarlinks = [];
+ 
+    for(var i=0;i<res.length;i++){
+        console.log(i);
+        console.log(res[i]);
+        var re = /href=\"(.*?)\"/;
+        var res1 = res[i].match(re);
+        console.log(res1);
+        var link = ""; var title = "";
+        if( res1 != null ){
+            link= res1[1];
+        }
+        var re = /title=\"(.*?)\"/;
+        var res1 = res[i].match(re);
+        console.log(res1);
+        if( res1 != null ){
+            title= res1[1];
+        }
+ 
+        var re = /ncpalink2/;
+        var res1 = res[i].match(re);
+        console.log(res1);
+        if( res1 != null ){
+            newcarlinks.push({
+                "link": link, "title": title
+            })
+        }
+ 
+ 
+        links.push({
+            "link": link, "title": title
+        })
+    }
+ 
+    document.getElementById("reg_res").innerText = JSON.stringify(links,null,4)   ;
+    document.getElementById("reg_res2").innerText = JSON.stringify(newcarlinks,null,4)   ;
+ 
+}
+ 
+</script>

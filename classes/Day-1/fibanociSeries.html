@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Fibanoci series</h1>
+    <table>
+        <tr>
+            <td>
+            <h3>enter input:</h3>
+            </td>
+            <td>
+                <input type="number" name="" id="user_input">
+            </td>
+        </tr>
+    </table>
+    <button onclick="fibanoci()"><h3>print</h3></button>
+    <h3 id="print"></h3>
+    <script>
+        function fibanoci(){
+            num=document.getElementById("user_input").value;
+            n1=0;
+            n2=1;
+            document.getElementById("print").innerHTML ="   ";
+            for(i=0;i<num;i++){
+                document.getElementById("print").innerHTML+= n1 + "   ";
+                n3=n1+n2;
+                n1=n2;
+                n2=n3;
+            }
+        }
+        
+    </script>
+</body>
+</html>

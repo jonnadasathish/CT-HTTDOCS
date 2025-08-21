@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        n=prompt('enter a value')
+        if(n<2){
+            alert("not prime");
+        }
+        else if(n==2){
+            alert("prime");
+
+        }
+        else{
+            isprime=true;
+            for(i=2;i<n;i++){
+                
+                if(n%i==0){
+                    isprime=false;
+                }
+            }
+            if(isprime){
+                alert("prime");
+            }
+            else{
+                alert("not prime");
+            }
+        }
+    </script>
+</body>
+</html>

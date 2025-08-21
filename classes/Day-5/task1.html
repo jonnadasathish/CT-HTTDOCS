@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        /* #p_tag_id {
+            display: inline;
+        } */
+
+         /* #main_div{
+            color: purple;
+         }  */
+         #display_div{
+            background-color: rgb(212, 220, 223);
+            color: purple;
+         }
+    </style>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+</head>
+
+<body>
+    <div class="container">
+        
+    <div class="row">
+        <div class="col-9">
+            <h1>Employee details</h1>
+        </div>  
+        <!-- <div class="col-9"></div> -->
+        <div class="col-3">
+            <button type="button" class="btn btn-sm btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModal" style="width: 100%;  height: 80%; border-radius: 52px;">Add</button>
+        </div>      
+    </div>
+
+    <div class="row">
+        
+    </div>
+    
+    <!-- Button trigger modal -->
+    
+
+    <div id="display_div" class="fs-5">
+    </div>
+
+    <!-- Modal -->
+    <div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title fs-2" id="exampleModalLabel">Add details</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="mb-3">
+                        <label for="name_id" class="form-label fs-5">Enter name</label>
+                        <input id="name_id" type="text" class="form-control">
+
+
+                        <!-- <div id="emailHelp" class="form-text">We'll never share your email with anyone else.</div> -->
+                    </div>
+                    <div class="mb-3">
+                        <label for="age_id" class="form-label fs-5">Enter age</label>
+                        <input id="age_id" type="number" class="form-control">
+                    </div>
+                    <div class="mb-3">
+                        <label for="email_id" class="form-label fs-5">Email address</label>
+                        <input id="email_id" type="email" class="form-control">
+                    </div>
+                    <div class="mb-3">
+                        <label for="college_id" class="form-label fs-5">Enter College name</label>
+                        <input id="college_id" type="text" class="form-control">
+                    </div>
+                    <div class="mb-3">
+                        <label for="gender_id" class="form-label fs-5 me-3">Select gender:</label>
+                        Male <input id="gender_male_id" name="gender_id" type="radio" value="Male" class="fs-5 me-2">
+                        Female <input id="gender_male_id" name="gender_id" type="radio" value="Female" class="fs-5 me-2">
+                    </div>
+                    <div class="mb-3">
+                        <label for="cities" class="fs-5">Select City</label>
+                        <select name="cities" id="city_id">
+                            <option value="kakinada" class="fs-5">kakinada</option>
+                            <option value="mumbai" class="fs-5">mumbai</option>
+                            <option value="hyderabad" class="fs-5">hyderabad</option>
+                        </select>
+                    </div>
+                    <div class="mb-3">
+                        <label for="skills" class="checkbox fs-5">Select skills:</label>
+                        HTML<input class="checkbox fs-4" type="checkbox" name="skills" value="HTML">
+                        CSS<input class="checkbox fs-4" type="checkbox" name="skills" value="CSS">
+                        JS<input class="checkbox fs-4" type="checkbox" name="skills" value="JS">
+                        PHP<input class="checkbox fs-4" type="checkbox" name="skills" value="PHP">
+                    </div>
+                    <button class="btn btn-primary" onclick="add_details()">Add Details</button>
+                
+                    <!-- <button class="btn btn-primary" onclick="edit_details()">edit</button> -->
+                
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal -->
+    <div class="modal fade" id="exampleModal1" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title fs-2" id="exampleModalLabel">Edit details</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="mb-3">
+                        <label for="edit_name_id" class="form-label fs-5">Enter Edit Name:</label>
+                        <input id="edit_name_id" type="text" class="form-control">
+
+
+                        <!-- <div id="emailHelp" class="form-text">We'll never share your email with anyone else.</div> -->
+                    </div>
+                    <div class="mb-3">
+                        <label for="edit_age_id" class="form-label fs-5">Enter Age:</label>
+                        <input id="edit_age_id" type="number" class="form-control">
+                    </div>
+                    <div class="mb-3">
+                        <label for="edit_email_id" class="form-label fs-5">Email address</label>
+                        <input id="edit_email_id" type="email" class="form-control">
+                    </div>
+                    <div class="mb-3">
+                        <label for="edit_college_id" class="form-label fs-5">Enter College name</label>
+                        <input id="edit_college_id" type="text" class="form-control">
+                    </div>
+                    <div class="mb-3">
+                        <label for="edit_gender_id" class="form-label fs-5 me-3">Select gender:</label>
+                        Male <input id="edit_gender_male_id" name="edit_gender_id" type="radio" value="male" class="fs-5 me-2" >
+                        Female <input id="edit_gender_female_id" name="edit_gender_id" type="radio" value="female" class="fs-5 me-2">
+                    </div>
+                    <div class="mb-3">
+                        <label for="cities" class="fs-5">Select City</label>
+                        <select name="cities" id="edit_city_id">
+                            <option value="kakinada">kakinada</option>
+                            <option value="mumbai">mumbai</option>
+                            <option value="hyderabad">hyderabad</option>
+                        </select>
+                    </div>
+                    <div class="mb-3">
+                        <label for="edit_skills" class="checkbox fs-5">Select edit_skills:</label>
+                        HTML<input class="checkbox fs-3" type="checkbox" name="edit_skills" value="HTML">
+                        CSS<input class="checkbox fs-3" type="checkbox" name="edit_skills" value="CSS">
+                        JS<input class="checkbox fs-3" type="checkbox" name="edit_skills" value="JS">
+                        PHP<input class="checkbox fs-3" type="checkbox" name="edit_skills" value="PHP">
+                    </div>
+                    <button class="btn btn-primary"  onclick="edit_details()">Edit</button>
+                
+                    <!-- <button class="btn btn-primary" onclick="edit_details()">edit</button> -->
+                
+                </div>
+            </div>
+        </div>
+    </div>
+    </div>
+    <script>
+        data = [{
+            name: "satish",
+            age: 23,
+            email: "jonnadasatish444@gmail.com",
+            college: "pragati",
+            gender:"male",
+            city:"kakinada",
+            skills:["HTML","CSS","JS","PHP"],
+        }, {
+            name: "vishnu",
+            age: 23,
+            email: "jonnadavishnu444@gmail.com",
+            college: "kiet",
+            gender:"male",
+            city:"kakinada",
+            skills:["HTML","CSS","JS","PHP"],
+        }, {
+            name: "likith",
+            age: 22,
+            email: "likith444@gmail.com",
+            college: "aditya",
+            gender:"male",
+            city:"hyderabad",
+            skills:["HTML","CSS","JS","PHP"],
+        }, {
+            name: "satya",
+            age: 21,
+            email: "satya444@gmail.com",
+            college: "ideal",
+            gender:"female",
+            city:"kakinada",
+            skills:["HTML","CSS","JS","PHP"],
+        },]
+        // var display = document.getElementById("display_div");
+        var dummy = true;
+        function print_json(dummy) {
+            if(dummy){
+                for(i=0;i<data.length;i++){
+                        var el = document.createElement("div");
+                        el.style.display = 'flex ';
+                        el.style.gap = '2%';
+                        el.style.margin="1%"
+                        // el.style.width='100%';
+                        el.style.alignItems = 'center';
+                        el1=document.createElement('div');
+                        el1.innerHTML=data[i]["name"];
+                        el1.style.width="100px"
+                        el1.id="main_div";
+                        el2=document.createElement('div');
+                        el2.innerHTML=data[i]["age"];
+                        el2.style.width="100px"
+                        el3=document.createElement('div');
+                        el3.innerHTML=data[i]["email"];
+                        el3.style.width="300px"
+                        el4=document.createElement('div');
+                        el4.innerHTML=data[i]["college"];
+                        el4.style.width="100px"
+                        el7=document.createElement('div');
+                        el7.innerHTML=data[i]["gender"];
+                        el7.style.width="100px"
+                        el8=document.createElement('div');
+                        el8.innerHTML=data[i]["city"];
+                        el8.style.width="100px"
+                        el9=document.createElement('div');
+                        el9.innerHTML=data[i]["skills"];
+                        el9.style.width="150px"
+                        el5=document.createElement('div');
+                        el5.innerHTML="<button type='button' class='btn btn-sm btn-warning' data-bs-toggle='modal' data-bs-target='#exampleModal1' onClick='get_values("+i+")'>" + "edit" + "</button>"
+                        el5.style.width="100px"
+                        el6=document.createElement('div');
+                        el6.innerHTML="<button class='btn btn-sm btn-danger' onClick='delete_details("+i+")'>" + "delete" + "</button>"
+                        el6.style.width="100px"
+                        el.appendChild(el1);
+                        el.appendChild(el2);
+                        el.appendChild(el3);
+                        el.appendChild(el4);
+                        el.appendChild(el7);
+                        el.appendChild(el8);
+                        el.appendChild(el9);
+                        el.appendChild(el5);
+                        el.appendChild(el6);
+                        document.getElementById("display_div").appendChild( el );
+                    }
+            }
+            else{
+                    document.getElementById("display_div").innerHTML=" "
+                    for(i=0;i<data.length;i++){
+                        var el = document.createElement('div');
+                        el.style.display = 'flex ';
+                        el.style.gap = '2%';
+                        el.style.margin="1%"
+                        el.style.width='100%';
+                        el.style.alignItems = 'center';
+                        el1=document.createElement('div');
+                        el1.innerHTML=data[i]["name"];
+                        el1.style.width="10%"
+                        el2=document.createElement('div');
+                        el2.innerHTML=data[i]["age"];
+                        el2.style.width="10%"
+                        el3=document.createElement('div');
+                        el3.innerHTML=data[i]["email"];
+                        el3.style.width="40%"
+                        el4=document.createElement('div');
+                        el4.innerHTML=data[i]["college"];
+                        el4.style.width="20%"
+                        el7=document.createElement('div');
+                        el7.innerHTML=data[i]["gender"];
+                        el7.style.width="10%";
+                        el8=document.createElement('div');
+                        el8.innerHTML=data[i]["city"];
+                        el8.style.width="10%"
+                        el9=document.createElement('div');
+                        el9.innerHTML=data[i]["skills"];
+                        el9.style.width="30%"
+                        el5=document.createElement('div');
+                        el5.innerHTML="<button type='button' class='btn btn-warning' data-bs-toggle='modal' data-bs-target='#exampleModal1' onClick='get_values("+i+")'>" + "edit" + "</button>"
+                        el5.style.width="10%"
+                        el6=document.createElement('div');
+                        el6.innerHTML="<button class='btn btn-danger' onClick='delete_details("+i+")'>" + "delete" + "</button>"
+                        el6.style.width="10%"
+                        el.appendChild(el1);
+                        el.appendChild(el2);
+                        el.appendChild(el3);
+                        el.appendChild(el4);
+                        el.appendChild(el7);
+                        el.appendChild(el8);
+                        el.appendChild(el9);
+                        el.appendChild(el5);
+                        el.appendChild(el6);
+                        document.getElementById("display_div").appendChild( el );
+                    }
+            }
+        }
+
+        function add_details() {
+            console.log("bqw")
+            var name,age,email,college,gender,city;
+            name = document.getElementById("name_id").value;
+            age = document.getElementById("age_id").value;
+            email = document.getElementById("email_id").value;
+            if(email.match(/^[A-Za-z0-9\-\_\.]{4,50}\@[A-Za-z0-9\-\_\.]{1,50}.(com|co.in|in|info|org)$/)){
+                email=email;
+            }
+            else{
+                alert("enter valid email id");
+                return modalInstance.show(); 
+            }
+            college = document.getElementById("college_id").value;
+            gender=document.getElementsByName("gender_id");
+            let gender_value;
+            for(i=0;i<gender.length;i++){
+                if(gender[i].checked==true){
+                    gender_value=gender[i].value;
+                }
+            }
+            city=document.getElementById("city_id").value;
+            skills_list=document.getElementsByName("skills");
+            console.log(skills_list);
+            let skills_list_value=[];
+            for(i=0;i<skills_list.length;i++){
+                if(skills_list[i].checked==true){
+                    skills_list_value.push(skills_list[i].value);
+                }
+            }
+            console.log(city)
+            sample_object = {
+                name: name,
+                age: age,
+                email: email,
+                college: college,
+                gender: gender_value,
+                city:city,
+                skills: skills_list_value,
+            } 
+            if(name && age && email && college && gender && city && skills_list_value){
+                // console.log(sample_object);
+                data.push(sample_object);
+                var dummy = false;
+                print_json(dummy);
+                // console.log(data.push(sample_object));
+            }
+            else{
+                alert("enter all fields")
+                return false;
+            }
+            const myModalEl = document.getElementById('exampleModal');
+            const modalInstance = bootstrap.Modal.getInstance(myModalEl);
+            if (modalInstance) {
+                modalInstance.hide();
+            }
+            document.getElementById("name_id").value='';
+            document.getElementById("age_id").value='';
+            document.getElementById("email_id").value='';
+            document.getElementById("college_id").value='';
+            gender_value=null;
+            document.getElementById("city_id").value='';
+            skills_list_value=null;
+        }
+        function delete_details(index){
+            data.splice(index,1);
+            dummy=false;
+            print_json(dummy);
+        }
+        function get_values(index){
+                sample_index=index;
+                document.getElementById("edit_name_id").value=data[index]["name"];
+                document.getElementById("edit_age_id").value=data[index]["age"];
+                document.getElementById("edit_email_id").value=data[index]["email"];
+                document.getElementById("edit_college_id").value=data[index]["college"];
+                if(data[index]["gender"]=="male"){
+                        document.getElementById("edit_gender_male_id").checked=true;                    
+                }
+                else{
+                    document.getElementById("edit_gender_female_id").checked=true;  
+                }
+                document.getElementById("edit_city_id").value=data[index]["city"];
+
+        }
+       
+
+        function edit_details(){
+            // const details=data[index];
+               
+            //  get_values(index);
+            const new_name=document.getElementById("edit_name_id").value;
+            const new_age=document.getElementById("edit_age_id").value;
+            let new_email=document.getElementById("edit_email_id").value;
+            if(new_email.match(/^[A-Za-z0-9\-\_\.]{4,50}\@[A-Za-z0-9\-\_\.]{1,50}.(com|co.in|in|info|org)$/)){
+                new_email=new_email;
+            }
+            else{
+                alert("enter valid email id");
+                return modalInstance1.show(); 
+            }
+            const new_college=document.getElementById("edit_college_id").value;
+
+            edit_gender=document.getElementsByName("edit_gender_id");
+            let new_gender;
+            for(i=0;i<edit_gender.length;i++){
+                if(edit_gender[i].checked==true){
+                     new_gender=edit_gender[i].value;                        
+                }
+            }
+            const new_city=document.getElementById("edit_city_id").value;
+            new_skills_list=document.getElementsByName("edit_skills");
+            let new_skills_list_value=[];
+            for(i=0;i<new_skills_list.length;i++){
+                if(new_skills_list[i].checked==true){
+                    new_skills_list_value.push(new_skills_list[i].value);
+                }
+            }
+
+            if(new_name && new_age && new_email && new_college && new_skills_list_value){
+            data[sample_index]={
+                name: new_name,
+                age: new_age,
+                email: new_email,
+                college: new_college,
+                gender: new_gender,
+                city: new_city,
+                skills: new_skills_list_value,
+
+            };
+            let dummy=false;
+            print_json(dummy)
+            console.log(data);
+            const myModalE2 = document.getElementById('exampleModal1');
+            const modalInstance1 = bootstrap.Modal.getInstance(myModalE2);
+            if (modalInstance1) {
+                modalInstance1.hide();
+            }
+
+            }
+            else{
+                alert("enter all fields");
+            }
+        }
+        print_json(dummy);
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>

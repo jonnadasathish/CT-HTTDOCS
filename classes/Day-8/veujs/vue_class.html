@@ -1,0 +1,102 @@
+<html>
+    <head>
+        <title></title>
+    </head>
+    <body>
+        <script src="vue.global.prod.js"></script>
+ 
+        <div id="app" >
+            <div>{{ name }}</div>
+            <div>{{ age }}</div>
+            <div><input type="text" v-model="name" ></div>
+            <div><input type="number" v-model="age"  ></div>
+            <div><input type="button" v-on:click="increment" value="increment" ></div>
+            <ul>
+                <li v-for="city,cityi in cities" style="display: flex;" >
+                    <div style="width:150px;">{{ cityi }}: {{ city }}</div>
+                    <div><input type="button" value="X" v-on:click="delete_city(cityi)" ></div>
+                </li>
+            </ul>
+            <div><input type="text" v-model="new_city" placeholder="New City"  ><input type="button" v-on:click="add_city" value="AddCity" ></div>      
+ 
+            <ul>
+                <li v-for="state,statei in states" style="display: flex;"  >
+                    <div><input type="button" value="X" v-on:click="delete_state(statei)" ></div>
+                    <div>
+                        <div style="width:150px;">{{ state['name'] }}</div>
+                        <ul>
+                            <li v-for="city,cityi in state['cities']" style="display: flex;" >
+                                <div style="width:150px;">{{ cityi }}: {{ city }}</div>
+                                <div><input type="button" value="X" v-on:click="delete_city_in_state(statei,cityi)" ></div>
+                            </li>
+                        </ul>
+                        <div><input type="text" v-model="state['new_city']" placeholder="New City"  ><input type="button" v-on:click="add_city_in_state(statei)" value="AddCity" ></div>      
+                    </div>    
+                </li>
+            </ul>
+            <div><input type="text" v-model="new_state" placeholder="New State"  ><input type="button" v-on:click="add_state" value="AddState" ></div>      
+ 
+        </div>
+        <script>
+            var app = Vue.createApp({
+                data: function(){
+                    return {
+                        name: "Satish",
+                        age: 40,
+                        cities: ["Kakinada", "Rajahmundry", "Visakapatnam"],
+                        new_city: "",
+                        states: [
+                            {
+                                "name": "Andhra",
+                                "cities": [
+                                    "Kakinada", "RjY"
+                                ],
+                                "new_city":"",
+                            },
+                            {
+                                "name": "Tamil",
+                                "cities": [
+                                    "Chennai", "Rameswaram"
+                                ],
+                                "new_city":"",
+                            }
+                        ],
+                        new_state: "",
+                    }
+                },
+                methods: {
+                    increment: function(){
+                        this.age = this.age + 1;
+                    },
+                    add_city: function(){
+                        this.cities.push( this.new_city );
+                        this.new_city = '';
+                    },
+                    delete_city: function(ind){
+                        this.cities.splice(ind,1);
+                    },
+                    add_state: function(){
+                        this.states.push({
+                            "name": this.new_state,
+                            "cities": [],
+                            "new_city":"",
+                        });
+                        this.new_state = '';
+                    },
+                    delete_state: function(i){
+                        this.states.splice(i,1);
+                    },
+                    add_city_in_state: function(statei){
+                        this.states[ statei ]['cities'].push( this.states[ statei ]['new_city'] );
+                        this.states[ statei ]['new_city'] = '';
+                    },
+                    delete_city_in_state: function(si,ci){
+                        this.states[ si ]['cities'].splice(ci,1);
+                    }
+                }
+            }).mount("#app");
+           
+        </script>
+ 
+    </body>
+</html>

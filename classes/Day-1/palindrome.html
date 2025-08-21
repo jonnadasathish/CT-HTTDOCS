@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>checking palindrome</h1>
+    <table>
+        <tr>
+            <td>
+            <h3>enter input:</h3>
+            </td>
+            <td>
+                <input type="text" name="" id="user_input">
+            </td>
+        </tr>
+    </table>
+    <button onclick="palindrome()"><h3>Check palindrome or Not</h3></button>
+    <h3 id="print"></h3>
+    <script>
+        function palindrome(){
+            str=document.getElementById("user_input").value;
+            new_str=str.split('').reverse().join('');
+            if(str==new_str){
+                document.getElementById("print").innerHTML="yes,It's palindrome"
+            }
+            else{
+                document.getElementById("print").innerHTML="no!,It's not a palindrome"
+
+            }
+        }
+        
+    </script>
+</body>
+</html>

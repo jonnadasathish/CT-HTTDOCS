@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="../vue.global.prod (1).js"></script>
+</head>
+<body>
+    <div id="app">
+        <parse_emp  v-bind:data="jsondata" v-bind:parent_id="false" ></parse_emp>
+    </div>
+    <script>
+        var jsondata = [
+            {"_id":"65c3f4b9d74d6b59d200d415","parent_id":false,"dept":"AbSure","empid":"AE4296","name":"Gadilli Lahari","role":"WEB","rank":"1","usage":"100 "},
+            {"_id":"65c3f4b9d74d6b59d200d416","parent_id":"65c3f4b9d74d6b59d200d415","dept":"AbSure","empid":"AE4297","name":"Ganapathiraju Divya Sri Devi","role":"WEB","rank":"2","usage":"100 "},
+            {"_id":"65c3f4b9d74d6b59d200d417","parent_id":"65c3f4b9d74d6b59d200d415","dept":"AbSure","empid":"AE4295","name":"Nandikolla Vijaya Sankar","role":"WEB","rank":"3","usage":"100 "},
+            {"_id":"65c3f4b9d74d6b59d200d418","parent_id":"65c3f4b9d74d6b59d200d415","dept":"Auctions","empid":"MXCC01","name":"Satish Kalepu","role":"TL","rank":"4","usage":"50 "},
+            {"_id":"65c3f4b9d74d6b59d200d419","parent_id":"65c3f4b9d74d6b59d200d415","dept":"Auctions","empid":"MXCC011","name":"Venkata Kishore Varanasi","role":"TL","rank":"5","usage":"100 "},
+            {"_id":"65c3f4b9d74d6b59d200d41a","parent_id":"65c3f4b9d74d6b59d200d415","dept":"Auctions","empid":"MXCR1128","name":"Tirunagari Lalit Srikar","role":"WEB","rank":"6","usage":"100 "},
+            {"_id":"65c3f4b9d74d6b59d200d41b","parent_id":"65c3f4b9d74d6b59d200d415","dept":"Auctions","empid":"MXCR3139","name":"Tatavarthy Rajesh","role":"Design","rank":"7","usage":"50 "},
+            {"_id":"65c3f4b9d74d6b59d200d41c","parent_id":"65c3f4b9d74d6b59d200d415","dept":"Auctions","empid":"MXCR921","name":"A. Vikramarka Reddy","role":"IOS","rank":"8","usage":"50 "},
+            {"_id":"65c3f4b9d74d6b59d200d41d","parent_id":"65c3f4b9d74d6b59d200d416","dept":"Auctions","empid":"MXCR2786","name":"Medida Eswara Suman","role":"QA","rank":"9","usage":"100 "},
+            {"_id":"65c3f4b9d74d6b59d200d41e","parent_id":"65c3f4b9d74d6b59d200d416","dept":"Adroit","empid":"MXCR234","name":"Shaik Akbar Ali","role":"TL","rank":"10","usage":"100 "},
+            {"_id":"65c3f4b9d74d6b59d200d41f","parent_id":"65c3f4b9d74d6b59d200d416","dept":"Adroit","empid":"MXCR3140","name":"Majji Hemanjali","role":"WEB","rank":"11","usage":"100 "},
+            {"_id":"65c3f4b9d74d6b59d200d420","parent_id":"65c3f4b9d74d6b59d200d416","dept":"Adroit","empid":"MXCR3139","name":"Tatavarthy Rajesh","role":"Design","rank":"12","usage":"50 "},
+            {"_id":"65c3f4b9d74d6b59d200d421","parent_id":"65c3f4b9d74d6b59d200d416","dept":"Adroit","empid":"MXCR866","name":"Karnam Butchi Raju","role":"Android","rank":"13","usage":"100 "},
+            {"_id":"65c3f4b9d74d6b59d200d422","parent_id":"65c3f4b9d74d6b59d200d41a","dept":"Adroit","empid":"MXCR921","name":"A. Vikramarka Reddy","role":"IOS","rank":"14","usage":"50 "},
+            {"_id":"65c3f4b9d74d6b59d200d423","parent_id":"65c3f4b9d74d6b59d200d41a","dept":"Adroit","empid":"MXCR3146","name":"Challa Hari Kiran","role":"QA","rank":"15","usage":"100 "},
+            {"_id":"65c3f4b9d74d6b59d200d424","parent_id":"65c3f4b9d74d6b59d200d41a","dept":"UsedCars","empid":"MXCR684","name":"Manikanta Pathirathi","role":"TL","rank":"16","usage":"100 "},
+            {"_id":"65c3f4b9d74d6b59d200d425","parent_id":"65c3f4b9d74d6b59d200d41a","dept":"UsedCars","empid":"MXCC01","name":"Satish Kalepu","role":"TL","rank":"17","usage":"50 "},
+            {"_id":"65c3f4b9d74d6b59d200d426","parent_id":"65c3f4b9d74d6b59d200d41a","dept":"UsedCars","empid":"MXCR3243","name":"D Suryanarayana","role":"WEB","rank":"18","usage":"100 "},
+            {"_id":"65c3f4b9d74d6b59d200d427","parent_id":"65c3f4b9d74d6b59d200d41a","dept":"UsedCars","empid":"MXCR3245","name":"Doddi Divya","role":"WEB","rank":"19","usage":"100 "},
+            {"_id":"65c3f4b9d74d6b59d200d428","parent_id":"65c3f4b9d74d6b59d200d41a","dept":"UsedCars","empid":"MXCR3231","name":"Doddi Pawan Kumar","role":"WEB","rank":"20","usage":"100 "},
+            {"_id":"65c3f4b9d74d6b59d200d429","parent_id":"65c3f4b9d74d6b59d200d41a","parent_id":"65c3f4b9d74d6b59d200d41a","dept":"UsedCars","empid":"MXCR3237","name":"Jeevan Sai","role":"WEB","rank":"21","usage":"100 "},
+            {"_id":"65c3f4b9d74d6b59d200d42a","parent_id":"65c3f4b9d74d6b59d200d41a","dept":"UsedCars","empid":"MXCR2886","name":"Narayana Rao Boyina","role":"WEB","rank":"22","usage":"100 "},
+            {"_id":"65c3f4b9d74d6b59d200d42b","parent_id":"65c3f4b9d74d6b59d200d41a","dept":"UsedCars","empid":"MXCR549","name":"Sivaprasad Yagati","role":"WEB","rank":"23","usage":"100 "},
+            {"_id":"65c3f4b9d74d6b59d200d42c","parent_id":"65c3f4b9d74d6b59d200d428","dept":"UsedCars","empid":"MXCR3240","name":"Vundamati Renuka","role":"WEB","rank":"24","usage":"100 "},
+            {"_id":"65c3f4b9d74d6b59d200d42d","parent_id":"65c3f4b9d74d6b59d200d428","dept":"UsedCars","empid":"MXCR3126","name":"Deyyala Daiva Prasad","role":"Design","rank":"25","usage":"50 "},
+            {"_id":"65c3f4b9d74d6b59d200d42e","parent_id":"65c3f4b9d74d6b59d200d428","dept":"UsedCars","empid":"MXCR151","name":"Guttula Srinivas","role":"Design","rank":"26","usage":"50 "},
+            {"_id":"65c3f4b9d74d6b59d200d42f","parent_id":"65c3f4b9d74d6b59d200d428","dept":"UsedCars","empid":"MXCR683","name":"Pilla Naga Raju","role":"Android","rank":"27","usage":"100 "},
+            {"_id":"65c3f4b9d74d6b59d200d430","parent_id":"65c3f4b9d74d6b59d200d428","dept":"UsedCars","empid":"MXCR3170","name":"Siva Koti Guttula","role":"IOS","rank":"28","usage":"100 "},
+            {"_id":"65c3f4b9d74d6b59d200d431","parent_id":"65c3f4b9d74d6b59d200d428","dept":"UsedCars","empid":"MXCR3249","name":"Inumarthi Suneetha","role":"QA","rank":"29","usage":"100 "},
+            {"_id":"65c3f4b9d74d6b59d200d432","parent_id":"65c3f4b9d74d6b59d200d428","dept":"UsedCars","empid":"MXCR3261","name":"Guntu Naga Purna Sai","role":"Server","rank":"30","usage":"50 "},
+            {"_id":"65c3f4b9d74d6b59d200d433","parent_id":"65c3f4b9d74d6b59d200d428","dept":"UsedCars","empid":"MXCR3266","name":"Marri Venkata Sai Krishna","role":"Server","rank":"31","usage":"50 "},
+            {"_id":"65c3f4b9d74d6b59d200d434","parent_id":"65c3f4b9d74d6b59d200d428","dept":"UsedCars","empid":"MXCR3274","name":"ATN Ganapati","role":"Admin","rank":"32","usage":"50 "},
+            {"_id":"65c3f4b9d74d6b59d200d435","parent_id":"65c3f4b9d74d6b59d200d428","dept":"UsedCars","empid":"MXCR3048","name":"Y Seshagiri Rao","role":"Admin","rank":"33","usage":"50 "},
+            {"_id":"65c3f4b9d74d6b59d200d436","parent_id":"65c3f4b9d74d6b59d200d428","dept":"BMW","empid":"MXCR260","name":"Harshit Prakash Chand Jain","role":"TL","rank":"34","usage":"100 "},
+        ];
+        var parse_emp={
+            props:["data","parent_id"],
+            template:`
+                <div>
+                    <ul>
+                        <template v-for="v in data">
+                            <template v-if="v['parent_id']==parent_id">
+                                <div >{{ v['empid'] }}: {{ v['name'] }}</div>
+                                <parse_emp  v-bind:data="data" v-bind:parent_id="v['_id']" ></parse_emp>
+                            </template> 
+                        </template>
+                    </ul>
+                </div>  
+                `
+        }
+        
+
+        var app= Vue.createApp({
+            data(){
+                return{
+                    "jsondata": jsondata,
+                }
+            }
+        });
+        app.component("parse_emp",parse_emp);
+        app.mount("#app")
+    </script>
+</body>
+</html>

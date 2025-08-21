@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+    
+    var employees = [
+        {
+            "id": "001",
+            "name": "Satish",
+            "des": "Manager",
+            "manager_id": -1
+        },
+        {
+            "id": "002",
+            "name": "Sagar",
+            "des": "Accountant",
+            "manager_id": "001"
+        },
+        {
+            "id": "003",
+            "name": "Satya",
+            "des": "Programmer",
+            "manager_id": "001"
+        },
+        {
+            "id": "004",
+            "name": "J Satish",
+            "des": "Tester",
+            "manager_id": "003"
+        },
+        {
+            "id": "005",
+            "name": "Likhit",
+            "des": "Mobile Developer",
+            "manager_id": "003"
+        }
+    ];
+    
+    function print_tree( manager_id ){
+        document.write("<ul>");
+        for( var i=0;i<employees.length;i++){
+            if( employees[i]['manager_id'] == manager_id ){
+                document.write("<li>" + employees[i]['name'] + ": " + employees[i]['des'] + "</li>");
+                print_tree( employees[i]['id'] );
+            }
+        }
+        document.write("</ul>");
+    }
+    
+    print_tree("001");
+    </script>
+</body>
+</html>

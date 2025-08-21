@@ -1,0 +1,820 @@
+{"_id":"610fba183aaf3b5d357fdfeb","state":"Andaman and Nicobar Islands","city":"Port Blair","area":"Port Blair","am_location_id":"HGY","state_id":"","city_id":"1"}
+{"_id":"610fba183aaf3b5d357fdfec","state":"Andhra Pradesh","city":"Guntur","area":"Guntur","am_location_id":"GNT","state_id":2,"city_id":"2"}
+{"_id":"610fba183aaf3b5d357fdfed","state":"Andhra Pradesh","city":"Chittoor","area":"Chittoor","am_location_id":"TPA","state_id":2,"city_id":"3"}
+{"_id":"610fba183aaf3b5d357fdfee","state":"Telangana","city":"Warangal","area":"Warangal","am_location_id":"AWY","state_id":32,"city_id":"4"}
+{"_id":"610fba183aaf3b5d357fdfef","state":"Andhra Pradesh","city":"Srikakulam","area":"Srikakulam","am_location_id":"VZG","state_id":2,"city_id":"5"}
+{"_id":"610fba183aaf3b5d357fdff0","state":"Andhra Pradesh","city":"Puttaparthi","area":"Puttaparthi","am_location_id":"KDA","state_id":2,"city_id":"6"}
+{"_id":"610fba183aaf3b5d357fdff1","state":"Andhra Pradesh","city":"Nellore","area":"Nellore","am_location_id":"NEL","state_id":"","city_id":"7"}
+{"_id":"610fba183aaf3b5d357fdff2","state":"Telangana","city":"Mahbubnagar","area":"Mahbubnagar","am_location_id":"MHB","state_id":32,"city_id":"8"}
+{"_id":"610fba183aaf3b5d357fdff3","state":"Telangana","city":"Khammam","area":"Khammam","am_location_id":"KMM","state_id":32,"city_id":"9"}
+{"_id":"610fba183aaf3b5d357fdff4","state":"Telangana","city":"Hyderabad","area":"Old City","am_location_id":"AWN","state_id":32,"city_id":"10"}
+{"_id":"610fba183aaf3b5d357fdff5","state":"Telangana","city":"Hyderabad","area":"Secunderabad","am_location_id":"AWN","state_id":32,"city_id":"10"}
+{"_id":"610fba183aaf3b5d357fdff6","state":"Telangana","city":"Hyderabad","area":"Hyderabad","am_location_id":"AWN","state_id":32,"city_id":"10"}
+{"_id":"610fba183aaf3b5d357fdff7","state":"Andhra Pradesh","city":"Cuddapah","area":"Cuddapah","am_location_id":"KDA","state_id":2,"city_id":"11"}
+{"_id":"610fba183aaf3b5d357fdff8","state":"Telangana","city":"Adilabad","area":"Adilabad","am_location_id":"NZA","state_id":32,"city_id":"12"}
+{"_id":"610fba183aaf3b5d357fdff9","state":"Andhra Pradesh","city":"West Godavari","area":"West Godavari","am_location_id":"RJM","state_id":2,"city_id":"13"}
+{"_id":"610fba183aaf3b5d357fdffa","state":"Andhra Pradesh","city":"Visakhapatnam","area":"Visakhapatnam","am_location_id":"VZG","state_id":2,"city_id":"14"}
+{"_id":"610fba183aaf3b5d357fdffb","state":"Telangana","city":"Rangareddi","area":"Rangareddi","am_location_id":"MHB","state_id":32,"city_id":"15"}
+{"_id":"610fba183aaf3b5d357fdffc","state":"Telangana","city":"Nizamabad","area":"Nizamabad","am_location_id":"NZA","state_id":32,"city_id":"16"}
+{"_id":"610fba183aaf3b5d357fdffd","state":"Telangana","city":"Medak","area":"Medak","am_location_id":"PAL","state_id":32,"city_id":"17"}
+{"_id":"610fba183aaf3b5d357fdffe","state":"Andhra Pradesh","city":"Krishna","area":"Krishna","am_location_id":"VIY","state_id":2,"city_id":"18"}
+{"_id":"610fba183aaf3b5d357fdfff","state":"Andhra Pradesh","city":"Kakinada","area":"Kakinada","am_location_id":"RJM","state_id":2,"city_id":"19"}
+{"_id":"610fba183aaf3b5d357fe000","state":"Andhra Pradesh","city":"East Godavari","area":"East Godavari","am_location_id":"RJM","state_id":2,"city_id":"20"}
+{"_id":"610fba183aaf3b5d357fe001","state":"Andhra Pradesh","city":"Anantapur","area":"Anantapur","am_location_id":"ANT","state_id":2,"city_id":"21"}
+{"_id":"610fba183aaf3b5d357fe002","state":"Andhra Pradesh","city":"Vizianagaram","area":"Vizianagaram","am_location_id":"VZG","state_id":2,"city_id":"22"}
+{"_id":"610fba183aaf3b5d357fe003","state":"Andhra Pradesh","city":"Prakasam","area":"Prakasam","am_location_id":"ONL","state_id":2,"city_id":"24"}
+{"_id":"610fba183aaf3b5d357fe004","state":"Telangana","city":"Nalgonda","area":"Nalgonda","am_location_id":"AWN","state_id":32,"city_id":"25"}
+{"_id":"610fba183aaf3b5d357fe005","state":"Andhra Pradesh","city":"Kurnool","area":"Kurnool","am_location_id":"KAM","state_id":2,"city_id":"26"}
+{"_id":"610fba183aaf3b5d357fe006","state":"Telangana","city":"Karimnagar","area":"Karimnagar","am_location_id":"AWY","state_id":32,"city_id":"27"}
+{"_id":"610fba183aaf3b5d357fe007","state":"Arunachal Pradesh","city":"Itanagar","area":"Itanagar","am_location_id":"HGY","state_id":3,"city_id":"28"}
+{"_id":"610fba183aaf3b5d357fe008","state":"Arunachal Pradesh","city":"Bhalukpong","area":"Bhalukpong","am_location_id":"HGY","state_id":3,"city_id":"29"}
+{"_id":"610fba183aaf3b5d357fe009","state":"Arunachal Pradesh","city":"Malinithan","area":"Malinithan","am_location_id":"HGY","state_id":3,"city_id":"30"}
+{"_id":"610fba183aaf3b5d357fe00a","state":"Arunachal Pradesh","city":"Bhismaknagar","area":"Bhismaknagar","am_location_id":"HGY","state_id":3,"city_id":"31"}
+{"_id":"610fba183aaf3b5d357fe00b","state":"Arunachal Pradesh","city":"Bomdila","area":"Bomdila","am_location_id":"HGY","state_id":3,"city_id":"32"}
+{"_id":"610fba183aaf3b5d357fe00c","state":"Arunachal Pradesh","city":"Akashiganga","area":"Akashiganga","am_location_id":"HGY","state_id":3,"city_id":"33"}
+{"_id":"610fba183aaf3b5d357fe00d","state":"Assam","city":"Silchar","area":"Silchar","am_location_id":"GAL","state_id":4,"city_id":"34"}
+{"_id":"610fba183aaf3b5d357fe00e","state":"Assam","city":"Hajo","area":"Hajo","am_location_id":"GAL","state_id":4,"city_id":"35"}
+{"_id":"610fba183aaf3b5d357fe00f","state":"Assam","city":"Dispur","area":"Dispur","am_location_id":"GAL","state_id":4,"city_id":"36"}
+{"_id":"610fba183aaf3b5d357fe010","state":"Assam","city":"Tezpur","area":"Tezpur","am_location_id":"GAL","state_id":4,"city_id":"37"}
+{"_id":"610fba183aaf3b5d357fe011","state":"Assam","city":"Majuli","area":"Majuli","am_location_id":"GAL","state_id":4,"city_id":"38"}
+{"_id":"610fba183aaf3b5d357fe012","state":"Assam","city":"Guwahati","area":"Guwahati","am_location_id":"GAL","state_id":4,"city_id":"39"}
+{"_id":"610fba183aaf3b5d357fe013","state":"Assam","city":"Sibsagar","area":"Sibsagar","am_location_id":"GAL","state_id":4,"city_id":"40"}
+{"_id":"610fba183aaf3b5d357fe014","state":"Assam","city":"Haflong","area":"Haflong","am_location_id":"GAL","state_id":4,"city_id":"41"}
+{"_id":"610fba183aaf3b5d357fe015","state":"Assam","city":"Digboi","area":"Digboi","am_location_id":"GAL","state_id":4,"city_id":"42"}
+{"_id":"610fba183aaf3b5d357fe016","state":"Bihar","city":"Gaya","area":"Gaya","am_location_id":"BGS","state_id":5,"city_id":"43"}
+{"_id":"610fba183aaf3b5d357fe017","state":"Bihar","city":"Patna","area":"Patna","am_location_id":"BGS","state_id":5,"city_id":"44"}
+{"_id":"610fba183aaf3b5d357fe018","state":"Bihar","city":"Bhagalpur","area":"Bhagalpur","am_location_id":"BGS","state_id":5,"city_id":"45"}
+{"_id":"610fba183aaf3b5d357fe019","state":"Chandigarh","city":"Chandigarh","area":"Chandigarh","am_location_id":"BIL","state_id":6,"city_id":"46"}
+{"_id":"610fba183aaf3b5d357fe01a","state":"Chhattisgarh","city":"Bhilai","area":"Bhilai","am_location_id":"RAP","state_id":7,"city_id":"47"}
+{"_id":"610fba183aaf3b5d357fe01b","state":"Chhattisgarh","city":"Bilaspur","area":"Bilaspur","am_location_id":"BIL","state_id":7,"city_id":"48"}
+{"_id":"610fba183aaf3b5d357fe01c","state":"Chhattisgarh","city":"Raipur","area":"Raipur","am_location_id":"RAP","state_id":7,"city_id":"49"}
+{"_id":"610fba183aaf3b5d357fe01d","state":"Dadra and Nagar Haveli","city":"Dadra and Nagar Haveli","area":"Dadra and Nagar Haveli","am_location_id":"AHD","state_id":8,"city_id":"50"}
+{"_id":"610fba183aaf3b5d357fe01e","state":"Daman and Diu","city":"Daman","area":"Daman","am_location_id":"AHD","state_id":9,"city_id":"51"}
+{"_id":"610fba183aaf3b5d357fe01f","state":"Daman and Diu","city":"Diu","area":"Diu","am_location_id":"AHD","state_id":9,"city_id":"52"}
+{"_id":"610fba183aaf3b5d357fe020","state":"Delhi","city":"New Delhi","area":"Central Delhi","am_location_id":"ANY","state_id":10,"city_id":"53"}
+{"_id":"610fba183aaf3b5d357fe021","state":"Delhi","city":"New Delhi","area":"East Delhi","am_location_id":"ANY","state_id":10,"city_id":"53"}
+{"_id":"610fba183aaf3b5d357fe022","state":"Delhi","city":"New Delhi","area":"North Delhi","am_location_id":"ANY","state_id":10,"city_id":"53"}
+{"_id":"610fba183aaf3b5d357fe023","state":"Delhi","city":"New Delhi","area":"South Delhi","am_location_id":"ANY","state_id":10,"city_id":"53"}
+{"_id":"610fba183aaf3b5d357fe024","state":"Delhi","city":"New Delhi","area":"West Delhi","am_location_id":"ANY","state_id":10,"city_id":"53"}
+{"_id":"610fba183aaf3b5d357fe025","state":"Goa","city":"Goa","area":"Goa","am_location_id":"RTA","state_id":11,"city_id":"54"}
+{"_id":"610fba183aaf3b5d357fe026","state":"Gujarat","city":"Surendranagar","area":"Surendranagar","am_location_id":"AHD","state_id":12,"city_id":"55"}
+{"_id":"610fba183aaf3b5d357fe027","state":"Gujarat","city":"Rajkot","area":"Rajkot","am_location_id":"AHD","state_id":12,"city_id":"56"}
+{"_id":"610fba183aaf3b5d357fe028","state":"Gujarat","city":"Nadiad","area":"Nadiad","am_location_id":"SBR","state_id":12,"city_id":"57"}
+{"_id":"610fba183aaf3b5d357fe029","state":"Gujarat","city":"Jamnagar","area":"Jamnagar","am_location_id":"AHD","state_id":12,"city_id":"58"}
+{"_id":"610fba183aaf3b5d357fe02a","state":"Gujarat","city":"Bhavnagar","area":"Bhavnagar","am_location_id":"AHD","state_id":12,"city_id":"59"}
+{"_id":"610fba183aaf3b5d357fe02b","state":"Gujarat","city":"Anand","area":"Anand","am_location_id":"SBR","state_id":12,"city_id":"60"}
+{"_id":"610fba183aaf3b5d357fe02c","state":"Gujarat","city":"Vadodara","area":"Vadodara","am_location_id":"SBR","state_id":12,"city_id":"61"}
+{"_id":"610fba183aaf3b5d357fe02d","state":"Gujarat","city":"Rajpipla","area":"Rajpipla","am_location_id":"SBR","state_id":12,"city_id":"62"}
+{"_id":"610fba183aaf3b5d357fe02e","state":"Gujarat","city":"Navsari","area":"Navsari","am_location_id":"SBR","state_id":12,"city_id":"63"}
+{"_id":"610fba183aaf3b5d357fe02f","state":"Gujarat","city":"Kapadvanj","area":"Kapadvanj","am_location_id":"SBR","state_id":12,"city_id":"64"}
+{"_id":"610fba183aaf3b5d357fe030","state":"Gujarat","city":"Bhuj-Rudramata","area":"Bhuj-Rudramata","am_location_id":"AHD","state_id":12,"city_id":"65"}
+{"_id":"610fba183aaf3b5d357fe031","state":"Gujarat","city":"Ankleshwar","area":"Ankleshwar","am_location_id":"SBR","state_id":12,"city_id":"66"}
+{"_id":"610fba183aaf3b5d357fe032","state":"Gujarat","city":"Valsad","area":"Valsad","am_location_id":"SBR","state_id":12,"city_id":"67"}
+{"_id":"610fba183aaf3b5d357fe033","state":"Gujarat","city":"Surat","area":"Surat","am_location_id":"SBR","state_id":12,"city_id":"68"}
+{"_id":"610fba183aaf3b5d357fe034","state":"Gujarat","city":"Porbandar","area":"Porbandar","am_location_id":"AHD","state_id":12,"city_id":"69"}
+{"_id":"610fba183aaf3b5d357fe035","state":"Gujarat","city":"Morbi","area":"Morbi","am_location_id":"AHD","state_id":12,"city_id":"70"}
+{"_id":"610fba183aaf3b5d357fe036","state":"Gujarat","city":"Gandhinagar","area":"Gandhinagar","am_location_id":"AHD","state_id":12,"city_id":"71"}
+{"_id":"610fba183aaf3b5d357fe037","state":"Gujarat","city":"Bharuch","area":"Bharuch","am_location_id":"SBR","state_id":12,"city_id":"72"}
+{"_id":"610fba183aaf3b5d357fe038","state":"Gujarat","city":"Ahmedabad","area":"West","am_location_id":"AHD","state_id":12,"city_id":"73"}
+{"_id":"610fba183aaf3b5d357fe039","state":"Gujarat","city":"Vapi","area":"Vapi","am_location_id":"SBR","state_id":12,"city_id":"74"}
+{"_id":"610fba183aaf3b5d357fe03a","state":"Haryana","city":"Yamunanagar","area":"Yamunanagar","am_location_id":"KAY","state_id":13,"city_id":"75"}
+{"_id":"610fba183aaf3b5d357fe03b","state":"Haryana","city":"Rohtak","area":"Rohtak","am_location_id":"HIA","state_id":13,"city_id":"76"}
+{"_id":"610fba183aaf3b5d357fe03c","state":"Haryana","city":"Panchkula","area":"Panchkula","am_location_id":"BIL","state_id":13,"city_id":"77"}
+{"_id":"610fba183aaf3b5d357fe03d","state":"Haryana","city":"Karnal","area":"Karnal","am_location_id":"KAY","state_id":13,"city_id":"78"}
+{"_id":"610fba183aaf3b5d357fe03e","state":"Haryana","city":"Jhajjar","area":"Jhajjar","am_location_id":"DEL","state_id":13,"city_id":"79"}
+{"_id":"610fba183aaf3b5d357fe03f","state":"Haryana","city":"Fatehbad","area":"Fatehbad","am_location_id":"KAY","state_id":13,"city_id":"80"}
+{"_id":"610fba183aaf3b5d357fe040","state":"Haryana","city":"Ambala","area":"Ambala","am_location_id":"KAY","state_id":13,"city_id":"81"}
+{"_id":"610fba183aaf3b5d357fe041","state":"Haryana","city":"Sirsa","area":"Sirsa","am_location_id":"KAY","state_id":13,"city_id":"82"}
+{"_id":"610fba183aaf3b5d357fe042","state":"Haryana","city":"Panipat","area":"Panipat","am_location_id":"KAY","state_id":13,"city_id":"83"}
+{"_id":"610fba183aaf3b5d357fe043","state":"Haryana","city":"Kurukshetra","area":"Kurukshetra","am_location_id":"KAY","state_id":13,"city_id":"84"}
+{"_id":"610fba183aaf3b5d357fe044","state":"Haryana","city":"Jind","area":"Jind","am_location_id":"HIA","state_id":13,"city_id":"85"}
+{"_id":"610fba183aaf3b5d357fe045","state":"Haryana","city":"Gurgaon","area":"Gurgaon","am_location_id":"DEL","state_id":13,"city_id":"86"}
+{"_id":"610fba183aaf3b5d357fe046","state":"Haryana","city":"Bhiwani","area":"Bhiwani","am_location_id":"HIA","state_id":13,"city_id":"87"}
+{"_id":"610fba183aaf3b5d357fe047","state":"Haryana","city":"Sonipat","area":"Sonipat","am_location_id":"DEL","state_id":13,"city_id":"88"}
+{"_id":"610fba183aaf3b5d357fe048","state":"Haryana","city":"Rewari","area":"Rewari","am_location_id":"DEL","state_id":13,"city_id":"89"}
+{"_id":"610fba183aaf3b5d357fe049","state":"Haryana","city":"Mahendergarh","area":"Mahendergarh","am_location_id":"KAY","state_id":13,"city_id":"90"}
+{"_id":"610fba183aaf3b5d357fe04a","state":"Haryana","city":"Kaithal","area":"Kaithal","am_location_id":"HIA","state_id":13,"city_id":"91"}
+{"_id":"610fba183aaf3b5d357fe04b","state":"Haryana","city":"Hissar","area":"Hissar","am_location_id":"HIA","state_id":13,"city_id":"92"}
+{"_id":"610fba183aaf3b5d357fe04c","state":"Haryana","city":"Faridabad","area":"Faridabad","am_location_id":"FRD","state_id":13,"city_id":"93"}
+{"_id":"610fba183aaf3b5d357fe04d","state":"Himachal Pradesh","city":"Shimla","area":"Shimla","am_location_id":"SML","state_id":14,"city_id":"94"}
+{"_id":"610fba183aaf3b5d357fe04e","state":"Himachal Pradesh","city":"Solan","area":"Solan","am_location_id":"SML","state_id":14,"city_id":"95"}
+{"_id":"610fba183aaf3b5d357fe04f","state":"Himachal Pradesh","city":"Dalhousie","area":"Dalhousie","am_location_id":"BIL","state_id":14,"city_id":"96"}
+{"_id":"610fba183aaf3b5d357fe050","state":"Himachal Pradesh","city":"Kullu","area":"Kullu","am_location_id":"BIL","state_id":14,"city_id":"97"}
+{"_id":"610fba183aaf3b5d357fe051","state":"Jammu and Kashmir","city":"Pahalgam","area":"Pahalgam","am_location_id":"JMY","state_id":15,"city_id":"98"}
+{"_id":"610fba183aaf3b5d357fe052","state":"Jammu and Kashmir","city":"Jammu","area":"Jammu","am_location_id":"JMY","state_id":15,"city_id":"99"}
+{"_id":"610fba183aaf3b5d357fe053","state":"Jammu and Kashmir","city":"Srinagar","area":"Srinagar","am_location_id":"JMY","state_id":15,"city_id":"100"}
+{"_id":"610fba183aaf3b5d357fe054","state":"Jammu and Kashmir","city":"Ladakh","area":"Ladakh","am_location_id":"JMY","state_id":15,"city_id":"101"}
+{"_id":"610fba183aaf3b5d357fe055","state":"Jammu and Kashmir","city":"Leh","area":"Leh","am_location_id":"JMY","state_id":15,"city_id":"102"}
+{"_id":"610fba183aaf3b5d357fe056","state":"Jammu and Kashmir","city":"Gulmarg","area":"Gulmarg","am_location_id":"JMY","state_id":15,"city_id":"103"}
+{"_id":"610fba183aaf3b5d357fe057","state":"Jharkhand","city":"Jamshedpur","area":"Jamshedpur","am_location_id":"RAL","state_id":16,"city_id":"104"}
+{"_id":"610fba183aaf3b5d357fe058","state":"Jharkhand","city":"Bokaro","area":"Bokaro","am_location_id":"RAL","state_id":16,"city_id":"105"}
+{"_id":"610fba183aaf3b5d357fe059","state":"Jharkhand","city":"Ranchi","area":"Ranchi","am_location_id":"RAL","state_id":16,"city_id":"106"}
+{"_id":"610fba183aaf3b5d357fe05a","state":"Jharkhand","city":"Dhanbad","area":"Dhanbad","am_location_id":"RAL","state_id":16,"city_id":"107"}
+{"_id":"610fba183aaf3b5d357fe05b","state":"Jharkhand","city":"Hazaribagh","area":"Hazaribagh","am_location_id":"RAL","state_id":16,"city_id":"108"}
+{"_id":"610fba183aaf3b5d357fe05c","state":"Jharkhand","city":"Adityapur","area":"Adityapur","am_location_id":"RAL","state_id":16,"city_id":"109"}
+{"_id":"610fba183aaf3b5d357fe05d","state":"Karnataka","city":"Udupi","area":"Udupi","am_location_id":"MAN","state_id":17,"city_id":"110"}
+{"_id":"610fba183aaf3b5d357fe05e","state":"Karnataka","city":"Raichur","area":"Raichur","am_location_id":"RAI","state_id":17,"city_id":"111"}
+{"_id":"610fba183aaf3b5d357fe05f","state":"Karnataka","city":"Mandya","area":"Mandya","am_location_id":"MYR","state_id":17,"city_id":"112"}
+{"_id":"610fba183aaf3b5d357fe060","state":"Karnataka","city":"Haveri","area":"Haveri","am_location_id":"HBM","state_id":17,"city_id":"113"}
+{"_id":"610fba183aaf3b5d357fe061","state":"Karnataka","city":"Gadag","area":"Gadag","am_location_id":"HBM","state_id":17,"city_id":"114"}
+{"_id":"610fba183aaf3b5d357fe062","state":"Karnataka","city":"Dakshina Kannada","area":"Dakshina Kannada","am_location_id":"BGR","state_id":17,"city_id":"115"}
+{"_id":"610fba183aaf3b5d357fe063","state":"Karnataka","city":"Chikmagalur","area":"Chikmagalur","am_location_id":"BGR","state_id":17,"city_id":"658"}
+{"_id":"610fba183aaf3b5d357fe064","state":"Karnataka","city":"Bidar","area":"Bidar","am_location_id":"GUL","state_id":17,"city_id":"117"}
+{"_id":"610fba183aaf3b5d357fe065","state":"Maharashtra","city":"Thane","area":"Bhiwandi and Beyond","am_location_id":"RTA","state_id":21,"city_id":"200"}
+{"_id":"610fba183aaf3b5d357fe066","state":"Karnataka","city":"Uttara Kannada","area":"Uttara Kannada","am_location_id":"MAN","state_id":17,"city_id":"119"}
+{"_id":"610fba183aaf3b5d357fe067","state":"Karnataka","city":"Shimoga","area":"Shimoga","am_location_id":"DVN","state_id":17,"city_id":"120"}
+{"_id":"610fba183aaf3b5d357fe068","state":"Karnataka","city":"Mangalore","area":"Mangalore","am_location_id":"MAN","state_id":17,"city_id":"121"}
+{"_id":"610fba183aaf3b5d357fe069","state":"Karnataka","city":"Kolar","area":"Kolar","am_location_id":"BGR","state_id":17,"city_id":"122"}
+{"_id":"610fba183aaf3b5d357fe06a","state":"Karnataka","city":"Gulbarga","area":"Gulbarga","am_location_id":"GUL","state_id":17,"city_id":"123"}
+{"_id":"610fba183aaf3b5d357fe06b","state":"Karnataka","city":"Davangere","area":"Davangere","am_location_id":"DVN","state_id":17,"city_id":"124"}
+{"_id":"610fba183aaf3b5d357fe06c","state":"Karnataka","city":"Chitradurga","area":"Chitradurga","am_location_id":"DVN","state_id":17,"city_id":"125"}
+{"_id":"610fba183aaf3b5d357fe06d","state":"Karnataka","city":"Bijapur","area":"Bijapur","am_location_id":"BAL","state_id":17,"city_id":"126"}
+{"_id":"610fba183aaf3b5d357fe06e","state":"Karnataka","city":"Belgaum","area":"Belgaum","am_location_id":"BAL","state_id":17,"city_id":"127"}
+{"_id":"610fba183aaf3b5d357fe06f","state":"Karnataka","city":"Tumkur","area":"Tumkur","am_location_id":"BGR","state_id":17,"city_id":"128"}
+{"_id":"610fba183aaf3b5d357fe070","state":"Karnataka","city":"Mysore","area":"Mysore","am_location_id":"MYR","state_id":17,"city_id":"129"}
+{"_id":"610fba183aaf3b5d357fe071","state":"Karnataka","city":"Koppal","area":"Koppal","am_location_id":"HOP","state_id":17,"city_id":"130"}
+{"_id":"610fba183aaf3b5d357fe072","state":"Karnataka","city":"Hassan","area":"Hassan","am_location_id":"HSY","state_id":17,"city_id":"565"}
+{"_id":"610fba183aaf3b5d357fe073","state":"Karnataka","city":"Dharwad","area":"Dharwad","am_location_id":"HBM","state_id":17,"city_id":"132"}
+{"_id":"610fba183aaf3b5d357fe074","state":"Karnataka","city":"Coorg","area":"Coorg","am_location_id":"BGR","state_id":17,"city_id":"133"}
+{"_id":"610fba183aaf3b5d357fe075","state":"Karnataka","city":"Chamrajnagar","area":"Chamrajnagar","am_location_id":"BGR","state_id":17,"city_id":"134"}
+{"_id":"610fba183aaf3b5d357fe076","state":"Karnataka","city":"Bellary","area":"Bellary","am_location_id":"HOP","state_id":17,"city_id":"135"}
+{"_id":"610fba183aaf3b5d357fe077","state":"Karnataka","city":"Bagalkot","area":"Bagalkot","am_location_id":"HBM","state_id":17,"city_id":"136"}
+{"_id":"610fba183aaf3b5d357fe078","state":"Kerala","city":"Trivandrum","area":"Trivandrum","am_location_id":"KLM","state_id":18,"city_id":"137"}
+{"_id":"610fba183aaf3b5d357fe079","state":"Kerala","city":"Palakkad","area":"Palakkad","am_location_id":"KLA","state_id":18,"city_id":"138"}
+{"_id":"610fba183aaf3b5d357fe07a","state":"Kerala","city":"Kottayam","area":"Kottayam","am_location_id":"KLM","state_id":18,"city_id":"139"}
+{"_id":"610fba183aaf3b5d357fe07b","state":"Kerala","city":"Kannur","area":"Kannur","am_location_id":"KLA","state_id":18,"city_id":"140"}
+{"_id":"610fba183aaf3b5d357fe07c","state":"Kerala","city":"Pathanamthitta","area":"Pathanamthitta","am_location_id":"KLM","state_id":18,"city_id":"142"}
+{"_id":"610fba183aaf3b5d357fe07d","state":"Kerala","city":"Kozhikode","area":"Kozhikode","am_location_id":"KLA","state_id":18,"city_id":"143"}
+{"_id":"610fba183aaf3b5d357fe07e","state":"Kerala","city":"Kasaragod","area":"Kasaragod","am_location_id":"KLA","state_id":18,"city_id":"144"}
+{"_id":"610fba183aaf3b5d357fe07f","state":"Kerala","city":"Idukki","area":"Idukki","am_location_id":"AGM","state_id":18,"city_id":"145"}
+{"_id":"610fba183aaf3b5d357fe080","state":"Kerala","city":"Alappuzha","area":"Alappuzha","am_location_id":"AGM","state_id":18,"city_id":"146"}
+{"_id":"610fba183aaf3b5d357fe081","state":"Kerala","city":"Thrissur","area":"Thrissur","am_location_id":"KLA","state_id":18,"city_id":"147"}
+{"_id":"610fba183aaf3b5d357fe082","state":"Kerala","city":"Malappuram","area":"Malappuram","am_location_id":"KLA","state_id":18,"city_id":"148"}
+{"_id":"610fba183aaf3b5d357fe083","state":"Kerala","city":"Kollam","area":"Kollam","am_location_id":"KLM","state_id":18,"city_id":"149"}
+{"_id":"610fba183aaf3b5d357fe084","state":"Kerala","city":"Kalpetta","area":"Kalpetta","am_location_id":"KLA","state_id":18,"city_id":"150"}
+{"_id":"610fba183aaf3b5d357fe085","state":"Kerala","city":"Cochin","area":"Cochin","am_location_id":"AGM","state_id":18,"city_id":"151"}
+{"_id":"610fba183aaf3b5d357fe086","state":"Lakshadweep","city":"Lakshadweep","area":"Lakshadweep","am_location_id":"HGY","state_id":19,"city_id":"152"}
+{"_id":"610fba183aaf3b5d357fe087","state":"Madhya Pradesh","city":"Vidisha","area":"Vidisha","am_location_id":"BHP","state_id":20,"city_id":"153"}
+{"_id":"610fba183aaf3b5d357fe088","state":"Madhya Pradesh","city":"Tikamgarh","area":"Tikamgarh","am_location_id":"BHP","state_id":20,"city_id":"154"}
+{"_id":"610fba183aaf3b5d357fe089","state":"Madhya Pradesh","city":"Sheopur","area":"Sheopur","am_location_id":"IAM","state_id":20,"city_id":"155"}
+{"_id":"610fba183aaf3b5d357fe08a","state":"Madhya Pradesh","city":"Seoni","area":"Seoni","am_location_id":"CHI","state_id":20,"city_id":"156"}
+{"_id":"610fba183aaf3b5d357fe08b","state":"Madhya Pradesh","city":"Sagar","area":"Sagar","am_location_id":"BHP","state_id":20,"city_id":"157"}
+{"_id":"610fba183aaf3b5d357fe08c","state":"Madhya Pradesh","city":"Rajgarh","area":"Rajgarh","am_location_id":"IAM","state_id":20,"city_id":"158"}
+{"_id":"610fba183aaf3b5d357fe08d","state":"Madhya Pradesh","city":"Neemuch","area":"Neemuch","am_location_id":"IAM","state_id":20,"city_id":"159"}
+{"_id":"610fba183aaf3b5d357fe08e","state":"Madhya Pradesh","city":"Mandsaur","area":"Mandsaur","am_location_id":"IAM","state_id":20,"city_id":"160"}
+{"_id":"610fba183aaf3b5d357fe08f","state":"Madhya Pradesh","city":"Khandwa","area":"Khandwa","am_location_id":"IAM","state_id":20,"city_id":"161"}
+{"_id":"610fba183aaf3b5d357fe090","state":"Madhya Pradesh","city":"Jabalpur","area":"Jabalpur","am_location_id":"CHI","state_id":20,"city_id":"162"}
+{"_id":"610fba183aaf3b5d357fe091","state":"Madhya Pradesh","city":"Harda","area":"Harda","am_location_id":"BHP","state_id":20,"city_id":"163"}
+{"_id":"610fba183aaf3b5d357fe092","state":"Madhya Pradesh","city":"Dhar","area":"Dhar","am_location_id":"BHP","state_id":20,"city_id":"164"}
+{"_id":"610fba183aaf3b5d357fe093","state":"Madhya Pradesh","city":"Damoh","area":"Damoh","am_location_id":"CHI","state_id":20,"city_id":"165"}
+{"_id":"610fba183aaf3b5d357fe094","state":"Madhya Pradesh","city":"Bhuranpur","area":"Bhuranpur","am_location_id":"IAM","state_id":20,"city_id":"166"}
+{"_id":"610fba183aaf3b5d357fe095","state":"Madhya Pradesh","city":"Betul","area":"Betul","am_location_id":"BHP","state_id":20,"city_id":"167"}
+{"_id":"610fba183aaf3b5d357fe096","state":"Madhya Pradesh","city":"Ashoknagar","area":"Ashoknagar","am_location_id":"IAM","state_id":20,"city_id":"168"}
+{"_id":"610fba183aaf3b5d357fe097","state":"Madhya Pradesh","city":"Ujjain","area":"Ujjain","am_location_id":"IAM","state_id":20,"city_id":"169"}
+{"_id":"610fba183aaf3b5d357fe098","state":"Madhya Pradesh","city":"Shivpuri","area":"Shivpuri","am_location_id":"BHP","state_id":20,"city_id":"170"}
+{"_id":"610fba183aaf3b5d357fe099","state":"Madhya Pradesh","city":"Shahdol","area":"Shahdol","am_location_id":"CHI","state_id":20,"city_id":"171"}
+{"_id":"610fba183aaf3b5d357fe09a","state":"Madhya Pradesh","city":"Satna","area":"Satna","am_location_id":"CHI","state_id":20,"city_id":"172"}
+{"_id":"610fba183aaf3b5d357fe09b","state":"Madhya Pradesh","city":"Ratlam","area":"Ratlam","am_location_id":"IAM","state_id":20,"city_id":"173"}
+{"_id":"610fba183aaf3b5d357fe09c","state":"Madhya Pradesh","city":"Panna","area":"Panna","am_location_id":"BHP","state_id":20,"city_id":"174"}
+{"_id":"610fba183aaf3b5d357fe09d","state":"Madhya Pradesh","city":"Morena","area":"Morena","am_location_id":"GAR","state_id":20,"city_id":"175"}
+{"_id":"610fba183aaf3b5d357fe09e","state":"Madhya Pradesh","city":"Khargone","area":"Khargone","am_location_id":"IAM","state_id":20,"city_id":"176"}
+{"_id":"610fba183aaf3b5d357fe09f","state":"Madhya Pradesh","city":"Jhabua","area":"Jhabua","am_location_id":"IAM","state_id":20,"city_id":"177"}
+{"_id":"610fba183aaf3b5d357fe0a0","state":"Madhya Pradesh","city":"Hoshangabad","area":"Hoshangabad","am_location_id":"BHP","state_id":20,"city_id":"178"}
+{"_id":"610fba183aaf3b5d357fe0a1","state":"Madhya Pradesh","city":"Dindori","area":"Dindori","am_location_id":"IAM","state_id":20,"city_id":"179"}
+{"_id":"610fba183aaf3b5d357fe0a2","state":"Madhya Pradesh","city":"Datia","area":"Datia","am_location_id":"GAR","state_id":20,"city_id":"180"}
+{"_id":"610fba183aaf3b5d357fe0a3","state":"Madhya Pradesh","city":"Chhatarpur","area":"Chhatarpur","am_location_id":"CHI","state_id":20,"city_id":"181"}
+{"_id":"610fba183aaf3b5d357fe0a4","state":"Madhya Pradesh","city":"Bhind","area":"Bhind","am_location_id":"GAR","state_id":20,"city_id":"182"}
+{"_id":"610fba183aaf3b5d357fe0a5","state":"Madhya Pradesh","city":"Balaghat","area":"Balaghat","am_location_id":"IAM","state_id":20,"city_id":"183"}
+{"_id":"610fba183aaf3b5d357fe0a6","state":"Madhya Pradesh","city":"Umaria","area":"Umaria","am_location_id":"BHP","state_id":20,"city_id":"184"}
+{"_id":"610fba183aaf3b5d357fe0a7","state":"Madhya Pradesh","city":"Sidhi","area":"Sidhi","am_location_id":"CHI","state_id":20,"city_id":"185"}
+{"_id":"610fba183aaf3b5d357fe0a8","state":"Madhya Pradesh","city":"Shajapur","area":"Shajapur","am_location_id":"BHP","state_id":20,"city_id":"186"}
+{"_id":"610fba183aaf3b5d357fe0a9","state":"Madhya Pradesh","city":"Sehore","area":"Sehore","am_location_id":"BHP","state_id":20,"city_id":"187"}
+{"_id":"610fba183aaf3b5d357fe0aa","state":"Madhya Pradesh","city":"Rewa","area":"Rewa","am_location_id":"CHI","state_id":20,"city_id":"188"}
+{"_id":"610fba183aaf3b5d357fe0ab","state":"Madhya Pradesh","city":"Raisen","area":"Raisen","am_location_id":"BHP","state_id":20,"city_id":"189"}
+{"_id":"610fba183aaf3b5d357fe0ac","state":"Madhya Pradesh","city":"Narsinghpur","area":"Narsinghpur","am_location_id":"CHI","state_id":20,"city_id":"190"}
+{"_id":"610fba183aaf3b5d357fe0ad","state":"Madhya Pradesh","city":"Mandla","area":"Mandla","am_location_id":"CHI","state_id":20,"city_id":"191"}
+{"_id":"610fba183aaf3b5d357fe0ae","state":"Madhya Pradesh","city":"Katni","area":"Katni","am_location_id":"CHI","state_id":20,"city_id":"192"}
+{"_id":"610fba183aaf3b5d357fe0af","state":"Madhya Pradesh","city":"Indore","area":"Indore","am_location_id":"IAM","state_id":20,"city_id":"193"}
+{"_id":"610fba183aaf3b5d357fe0b0","state":"Madhya Pradesh","city":"Gwalior","area":"Gwalior","am_location_id":"GAR","state_id":20,"city_id":"194"}
+{"_id":"610fba183aaf3b5d357fe0b1","state":"Madhya Pradesh","city":"Dewas","area":"Dewas","am_location_id":"IAM","state_id":20,"city_id":"195"}
+{"_id":"610fba183aaf3b5d357fe0b2","state":"Madhya Pradesh","city":"Chhindwara","area":"Chhindwara","am_location_id":"CHI","state_id":20,"city_id":"196"}
+{"_id":"610fba183aaf3b5d357fe0b3","state":"Madhya Pradesh","city":"Bhopal","area":"Bhopal","am_location_id":"BHP","state_id":20,"city_id":"197"}
+{"_id":"610fba183aaf3b5d357fe0b4","state":"Madhya Pradesh","city":"Barwani","area":"Barwani","am_location_id":"IAM","state_id":20,"city_id":"198"}
+{"_id":"610fba183aaf3b5d357fe0b5","state":"Madhya Pradesh","city":"Anuppur","area":"Anuppur","am_location_id":"CHI","state_id":20,"city_id":"199"}
+{"_id":"610fba183aaf3b5d357fe0b6","state":"Maharashtra","city":"Thane","area":"Thane","am_location_id":"RTA","state_id":21,"city_id":"200"}
+{"_id":"610fba183aaf3b5d357fe0b7","state":"Maharashtra","city":"Sangli","area":"Sangli","am_location_id":"KOL","state_id":21,"city_id":"201"}
+{"_id":"610fba183aaf3b5d357fe0b8","state":"Maharashtra","city":"Nashik","area":"Nashik","am_location_id":"NSH","state_id":21,"city_id":"202"}
+{"_id":"610fba183aaf3b5d357fe0b9","state":"Maharashtra","city":"Mumbai","area":"Central - Kurla to CST","am_location_id":"RTA","state_id":21,"city_id":"203"}
+{"_id":"610fba183aaf3b5d357fe0ba","state":"Maharashtra","city":"Mumbai","area":"Western - Jogeshwari to Kandivili","am_location_id":"RTA","state_id":21,"city_id":"203"}
+{"_id":"610fba183aaf3b5d357fe0bb","state":"Maharashtra","city":"Mumbai","area":"South - Mahalaxmi to Church Gate","am_location_id":"RTA","state_id":21,"city_id":"203"}
+{"_id":"610fba183aaf3b5d357fe0bc","state":"Maharashtra","city":"Mumbai","area":"Western - Andheri to Lower Parel","am_location_id":"RTA","state_id":21,"city_id":"203"}
+{"_id":"610fba183aaf3b5d357fe0bd","state":"Maharashtra","city":"Mumbai","area":"Central - Mulund to Vidhyavihar","am_location_id":"RTA","state_id":21,"city_id":"203"}
+{"_id":"610fba183aaf3b5d357fe0be","state":"Maharashtra","city":"Jalgaon","area":"Jalgaon","am_location_id":"ARB","state_id":21,"city_id":"204"}
+{"_id":"610fba183aaf3b5d357fe0bf","state":"Maharashtra","city":"Amravati","area":"Amravati","am_location_id":"CPR","state_id":21,"city_id":"205"}
+{"_id":"610fba183aaf3b5d357fe0c0","state":"Maharashtra","city":"Ahmednagar","area":"Ahmednagar","am_location_id":"ARB","state_id":21,"city_id":"206"}
+{"_id":"610fba183aaf3b5d357fe0c1","state":"Maharashtra","city":"Wardha","area":"Wardha","am_location_id":"CPR","state_id":21,"city_id":"207"}
+{"_id":"610fba183aaf3b5d357fe0c2","state":"Maharashtra","city":"Satara","area":"Satara","am_location_id":"PUL","state_id":21,"city_id":"208"}
+{"_id":"610fba183aaf3b5d357fe0c3","state":"Maharashtra","city":"Mumbai","area":"Harbour Line","am_location_id":"RTA","state_id":21,"city_id":"203"}
+{"_id":"610fba183aaf3b5d357fe0c4","state":"Maharashtra","city":"Nagpur","area":"Nagpur","am_location_id":"CPR","state_id":21,"city_id":"210"}
+{"_id":"610fba183aaf3b5d357fe0c5","state":"Maharashtra","city":"Kolhapur","area":"Kolhapur","am_location_id":"KOL","state_id":21,"city_id":"211"}
+{"_id":"610fba183aaf3b5d357fe0c6","state":"Maharashtra","city":"Aurangabad","area":"Aurangabad","am_location_id":"ARB","state_id":21,"city_id":"212"}
+{"_id":"610fba183aaf3b5d357fe0c7","state":"Maharashtra","city":"Akola","area":"Akola","am_location_id":"AKL","state_id":21,"city_id":"213"}
+{"_id":"610fba183aaf3b5d357fe0c8","state":"Maharashtra","city":"Raigad","area":"Raigad","am_location_id":"RTA","state_id":21,"city_id":"215"}
+{"_id":"610fba183aaf3b5d357fe0c9","state":"Maharashtra","city":"Nanded","area":"Nanded","am_location_id":"LAL","state_id":21,"city_id":"216"}
+{"_id":"610fba183aaf3b5d357fe0ca","state":"Maharashtra","city":"Mahabaleshwar","area":"Mahabaleshwar","am_location_id":"ARB","state_id":21,"city_id":"217"}
+{"_id":"610fba183aaf3b5d357fe0cb","state":"Maharashtra","city":"Dhule","area":"Dhule","am_location_id":"DUA","state_id":21,"city_id":"218"}
+{"_id":"610fba183aaf3b5d357fe0cc","state":"Maharashtra","city":"Alibag","area":"Alibag","am_location_id":"RTA","state_id":21,"city_id":"219"}
+{"_id":"610fba183aaf3b5d357fe0cd","state":"Manipur","city":"Ukhrul","area":"Ukhrul","am_location_id":"HGY","state_id":22,"city_id":"220"}
+{"_id":"610fba183aaf3b5d357fe0ce","state":"Manipur","city":"Manipur","area":"Manipur","am_location_id":"HGY","state_id":22,"city_id":"221"}
+{"_id":"610fba183aaf3b5d357fe0cf","state":"Manipur","city":"Chandel","area":"Chandel","am_location_id":"HGY","state_id":22,"city_id":"222"}
+{"_id":"610fba183aaf3b5d357fe0d0","state":"Manipur","city":"Senapati","area":"Senapati","am_location_id":"HGY","state_id":22,"city_id":"223"}
+{"_id":"610fba183aaf3b5d357fe0d1","state":"Manipur","city":"Churachandpur","area":"Churachandpur","am_location_id":"HGY","state_id":22,"city_id":"224"}
+{"_id":"610fba183aaf3b5d357fe0d2","state":"Manipur","city":"Tamenglong","area":"Tamenglong","am_location_id":"HGY","state_id":22,"city_id":"225"}
+{"_id":"610fba183aaf3b5d357fe0d3","state":"Manipur","city":"Imphal","area":"Imphal","am_location_id":"HGY","state_id":22,"city_id":"226"}
+{"_id":"610fba183aaf3b5d357fe0d4","state":"Manipur","city":"Bishnupur","area":"Bishnupur","am_location_id":"HGY","state_id":22,"city_id":"227"}
+{"_id":"610fba183aaf3b5d357fe0d5","state":"Meghalaya","city":"South Garo Hills","area":"South Garo Hills","am_location_id":"HGY","state_id":23,"city_id":"228"}
+{"_id":"610fba183aaf3b5d357fe0d6","state":"Meghalaya","city":"Jaintia Hills","area":"Jaintia Hills","am_location_id":"HGY","state_id":23,"city_id":"229"}
+{"_id":"610fba183aaf3b5d357fe0d7","state":"Meghalaya","city":"West Garo Hills","area":"West Garo Hills","am_location_id":"HGY","state_id":23,"city_id":"230"}
+{"_id":"610fba183aaf3b5d357fe0d8","state":"Meghalaya","city":"Ri Bhoi","area":"Ri Bhoi","am_location_id":"HGY","state_id":23,"city_id":"231"}
+{"_id":"610fba183aaf3b5d357fe0d9","state":"Meghalaya","city":"East Gara Hills","area":"East Gara Hills","am_location_id":"HGY","state_id":23,"city_id":"232"}
+{"_id":"610fba183aaf3b5d357fe0da","state":"Meghalaya","city":"West Khasi Hills","area":"West Khasi Hills","am_location_id":"HGY","state_id":23,"city_id":"233"}
+{"_id":"610fba183aaf3b5d357fe0db","state":"Meghalaya","city":"Shillong","area":"Shillong","am_location_id":"HGY","state_id":23,"city_id":"234"}
+{"_id":"610fba183aaf3b5d357fe0dc","state":"Meghalaya","city":"East Khasi Hills","area":"East Khasi Hills","am_location_id":"HGY","state_id":23,"city_id":"235"}
+{"_id":"610fba183aaf3b5d357fe0dd","state":"Mizoram","city":"Vairengte","area":"Vairengte","am_location_id":"HGY","state_id":24,"city_id":"236"}
+{"_id":"610fba183aaf3b5d357fe0de","state":"Mizoram","city":"Lunglei","area":"Lunglei","am_location_id":"HGY","state_id":24,"city_id":"237"}
+{"_id":"610fba183aaf3b5d357fe0df","state":"Mizoram","city":"Aizawl","area":"Aizawl","am_location_id":"HGY","state_id":24,"city_id":"238"}
+{"_id":"610fba183aaf3b5d357fe0e0","state":"Mizoram","city":"Mamit","area":"Mamit","am_location_id":"HGY","state_id":24,"city_id":"239"}
+{"_id":"610fba183aaf3b5d357fe0e1","state":"Mizoram","city":"Champai","area":"Champai","am_location_id":"HGY","state_id":24,"city_id":"240"}
+{"_id":"610fba183aaf3b5d357fe0e2","state":"Mizoram","city":"Mizoram","area":"Mizoram","am_location_id":"HGY","state_id":24,"city_id":"241"}
+{"_id":"610fba183aaf3b5d357fe0e3","state":"Mizoram","city":"Kolasib","area":"Kolasib","am_location_id":"HGY","state_id":24,"city_id":"242"}
+{"_id":"610fba183aaf3b5d357fe0e4","state":"Nagaland","city":"Tuensang","area":"Tuensang","am_location_id":"HGY","state_id":25,"city_id":"243"}
+{"_id":"610fba183aaf3b5d357fe0e5","state":"Nagaland","city":"Mokokchung","area":"Mokokchung","am_location_id":"HGY","state_id":25,"city_id":"244"}
+{"_id":"610fba183aaf3b5d357fe0e6","state":"Nagaland","city":"Wokha","area":"Wokha","am_location_id":"HGY","state_id":25,"city_id":"245"}
+{"_id":"610fba183aaf3b5d357fe0e7","state":"Nagaland","city":"Mon","area":"Mon","am_location_id":"HGY","state_id":25,"city_id":"246"}
+{"_id":"610fba183aaf3b5d357fe0e8","state":"Nagaland","city":"Dimapur","area":"Dimapur","am_location_id":"HGY","state_id":25,"city_id":"247"}
+{"_id":"610fba183aaf3b5d357fe0e9","state":"Nagaland","city":"Zunheboto","area":"Zunheboto","am_location_id":"HGY","state_id":25,"city_id":"248"}
+{"_id":"610fba183aaf3b5d357fe0ea","state":"Nagaland","city":"Phek","area":"Phek","am_location_id":"HGY","state_id":25,"city_id":"249"}
+{"_id":"610fba183aaf3b5d357fe0eb","state":"Nagaland","city":"Kohima","area":"Kohima","am_location_id":"HGY","state_id":25,"city_id":"250"}
+{"_id":"610fba183aaf3b5d357fe0ec","state":"Orissa","city":"Cuttack","area":"Cuttack","am_location_id":"CTK","state_id":26,"city_id":"251"}
+{"_id":"610fba183aaf3b5d357fe0ed","state":"Orissa","city":"Balasore","area":"Balasore","am_location_id":"CTK","state_id":26,"city_id":"252"}
+{"_id":"610fba183aaf3b5d357fe0ee","state":"Orissa","city":"Rourkela","area":"Rourkela","am_location_id":"CTK","state_id":26,"city_id":"253"}
+{"_id":"610fba183aaf3b5d357fe0ef","state":"Orissa","city":"Berhampur","area":"Berhampur","am_location_id":"CTK","state_id":26,"city_id":"254"}
+{"_id":"610fba183aaf3b5d357fe0f0","state":"Orissa","city":"Sambalpur","area":"Sambalpur","am_location_id":"CTK","state_id":26,"city_id":"255"}
+{"_id":"610fba183aaf3b5d357fe0f1","state":"Orissa","city":"Bhubaneswar","area":"Bhubaneswar","am_location_id":"CTK","state_id":26,"city_id":"256"}
+{"_id":"610fba183aaf3b5d357fe0f2","state":"Pondicherry","city":"Pondicherry","area":"Pondicherry","am_location_id":"PON","state_id":27,"city_id":"257"}
+{"_id":"610fba183aaf3b5d357fe0f3","state":"Punjab","city":"Gurdaspur","area":"Gurdaspur","am_location_id":"JMY","state_id":28,"city_id":"258"}
+{"_id":"610fba183aaf3b5d357fe0f4","state":"Punjab","city":"Bathinda","area":"Bathinda","am_location_id":"LDY","state_id":28,"city_id":"259"}
+{"_id":"610fba183aaf3b5d357fe0f5","state":"Punjab","city":"Sanghol","area":"Sanghol","am_location_id":"ASA","state_id":28,"city_id":"260"}
+{"_id":"610fba183aaf3b5d357fe0f6","state":"Punjab","city":"Pathankot","area":"Pathankot","am_location_id":"JMY","state_id":28,"city_id":"261"}
+{"_id":"610fba183aaf3b5d357fe0f7","state":"Punjab","city":"Ludhiana","area":"Ludhiana","am_location_id":"LDY","state_id":28,"city_id":"262"}
+{"_id":"610fba183aaf3b5d357fe0f8","state":"Punjab","city":"Hoshiarpur","area":"Hoshiarpur","am_location_id":"LDY","state_id":28,"city_id":"263"}
+{"_id":"610fba183aaf3b5d357fe0f9","state":"Punjab","city":"Faridkot","area":"Faridkot","am_location_id":"LDY","state_id":28,"city_id":"264"}
+{"_id":"610fba183aaf3b5d357fe0fa","state":"Punjab","city":"Amritsar","area":"Amritsar","am_location_id":"ASA","state_id":28,"city_id":"265"}
+{"_id":"610fba183aaf3b5d357fe0fb","state":"Punjab","city":"Sangrur","area":"Sangrur","am_location_id":"LDY","state_id":28,"city_id":"266"}
+{"_id":"610fba183aaf3b5d357fe0fc","state":"Punjab","city":"Patiala","area":"Patiala","am_location_id":"LDY","state_id":28,"city_id":"267"}
+{"_id":"610fba183aaf3b5d357fe0fd","state":"Punjab","city":"Moga","area":"Moga","am_location_id":"LDY","state_id":28,"city_id":"268"}
+{"_id":"610fba183aaf3b5d357fe0fe","state":"Punjab","city":"Jalandhar","area":"Jalandhar","am_location_id":"LDY","state_id":28,"city_id":"269"}
+{"_id":"610fba183aaf3b5d357fe0ff","state":"Punjab","city":"Ferozepur","area":"Ferozepur","am_location_id":"LDY","state_id":28,"city_id":"270"}
+{"_id":"610fba183aaf3b5d357fe100","state":"Punjab","city":"Anandpur Sahib","area":"Anandpur Sahib","am_location_id":"LDY","state_id":28,"city_id":"271"}
+{"_id":"610fba183aaf3b5d357fe101","state":"Punjab","city":"Ropar","area":"Ropar","am_location_id":"BIL","state_id":28,"city_id":"272"}
+{"_id":"610fba183aaf3b5d357fe102","state":"Punjab","city":"Nangal","area":"Nangal","am_location_id":"ASA","state_id":28,"city_id":"273"}
+{"_id":"610fba183aaf3b5d357fe103","state":"Punjab","city":"Kapurthala","area":"Kapurthala","am_location_id":"LDY","state_id":28,"city_id":"274"}
+{"_id":"610fba183aaf3b5d357fe104","state":"Rajasthan","city":"Udaipur","area":"Udaipur","am_location_id":"UDI","state_id":29,"city_id":"275"}
+{"_id":"610fba183aaf3b5d357fe105","state":"Rajasthan","city":"Jaipur","area":"Jaipur","am_location_id":"JPR","state_id":29,"city_id":"276"}
+{"_id":"610fba183aaf3b5d357fe106","state":"Rajasthan","city":"Alwar","area":"Alwar","am_location_id":"JPR","state_id":29,"city_id":"277"}
+{"_id":"610fba183aaf3b5d357fe107","state":"Rajasthan","city":"Jodhpur","area":"Jodhpur","am_location_id":"JAS","state_id":29,"city_id":"278"}
+{"_id":"610fba183aaf3b5d357fe108","state":"Rajasthan","city":"Bhilwara","area":"Bhilwara","am_location_id":"UDI","state_id":29,"city_id":"279"}
+{"_id":"610fba183aaf3b5d357fe109","state":"Rajasthan","city":"Kota","area":"Kota","am_location_id":"KTA","state_id":29,"city_id":"280"}
+{"_id":"610fba183aaf3b5d357fe10a","state":"Rajasthan","city":"Bikaner","area":"Bikaner","am_location_id":"BKY","state_id":29,"city_id":"281"}
+{"_id":"610fba183aaf3b5d357fe10b","state":"Rajasthan","city":"Ajmer","area":"Ajmer","am_location_id":"JPR","state_id":29,"city_id":"282"}
+{"_id":"610fba183aaf3b5d357fe10c","state":"Sikkim","city":"Singtam","area":"Singtam","am_location_id":"HGY","state_id":30,"city_id":"283"}
+{"_id":"610fba183aaf3b5d357fe10d","state":"Sikkim","city":"Jorethang","area":"Jorethang","am_location_id":"HGY","state_id":30,"city_id":"284"}
+{"_id":"610fba183aaf3b5d357fe10e","state":"Sikkim","city":"Yuksam","area":"Yuksam","am_location_id":"HGY","state_id":30,"city_id":"285"}
+{"_id":"610fba183aaf3b5d357fe10f","state":"Sikkim","city":"mangan","area":"mangan","am_location_id":"HGY","state_id":30,"city_id":"286"}
+{"_id":"610fba183aaf3b5d357fe110","state":"Sikkim","city":"Gangtok","area":"Gangtok","am_location_id":"HGY","state_id":30,"city_id":"287"}
+{"_id":"610fba183aaf3b5d357fe111","state":"Sikkim","city":"Pelling","area":"Pelling","am_location_id":"HGY","state_id":30,"city_id":"288"}
+{"_id":"610fba183aaf3b5d357fe112","state":"Sikkim","city":"Gezing","area":"Gezing","am_location_id":"HGY","state_id":30,"city_id":"289"}
+{"_id":"610fba183aaf3b5d357fe113","state":"Tamil Nadu","city":"Vellore","area":"Vellore","am_location_id":"VLL","state_id":31,"city_id":"290"}
+{"_id":"610fba183aaf3b5d357fe114","state":"Tamil Nadu","city":"Tirurvarur","area":"Tirurvarur","am_location_id":"PON","state_id":31,"city_id":"291"}
+{"_id":"610fba183aaf3b5d357fe115","state":"Tamil Nadu","city":"Tuticorin","area":"Tuticorin","am_location_id":"TUN","state_id":31,"city_id":"292"}
+{"_id":"610fba183aaf3b5d357fe116","state":"Tamil Nadu","city":"Thanjavur","area":"Thanjavur","am_location_id":"ATW","state_id":31,"city_id":"293"}
+{"_id":"610fba183aaf3b5d357fe117","state":"Tamil Nadu","city":"Ramanathapuram","area":"Ramanathapuram","am_location_id":"RAN","state_id":31,"city_id":"294"}
+{"_id":"610fba183aaf3b5d357fe118","state":"Tamil Nadu","city":"Neyveli","area":"Neyveli","am_location_id":"CBM","state_id":31,"city_id":"295"}
+{"_id":"610fba183aaf3b5d357fe119","state":"Tamil Nadu","city":"Madurai","area":"Madurai","am_location_id":"MDA","state_id":31,"city_id":"296"}
+{"_id":"610fba183aaf3b5d357fe11a","state":"Tamil Nadu","city":"Kanyakumari","area":"Kanyakumari","am_location_id":"TRN","state_id":31,"city_id":"297"}
+{"_id":"610fba183aaf3b5d357fe11b","state":"Tamil Nadu","city":"Dindigul","area":"Dindigul","am_location_id":"DGL","state_id":31,"city_id":"298"}
+{"_id":"610fba183aaf3b5d357fe11c","state":"Tamil Nadu","city":"Coimbatore","area":"Coimbatore","am_location_id":"SAC","state_id":31,"city_id":"299"}
+{"_id":"610fba183aaf3b5d357fe11d","state":"Tamil Nadu","city":"Viluppuram","area":"Viluppuram","am_location_id":"PON","state_id":31,"city_id":"300"}
+{"_id":"610fba183aaf3b5d357fe11e","state":"Tamil Nadu","city":"Tiruvallur","area":"Tiruvallur","am_location_id":"CNE","state_id":31,"city_id":"301"}
+{"_id":"610fba183aaf3b5d357fe11f","state":"Tamil Nadu","city":"The Nilgiris","area":"The Nilgiris","am_location_id":"PON","state_id":31,"city_id":"303"}
+{"_id":"610fba183aaf3b5d357fe120","state":"Tamil Nadu","city":"Salem","area":"Salem","am_location_id":"SEM","state_id":31,"city_id":"304"}
+{"_id":"610fba183aaf3b5d357fe121","state":"Tamil Nadu","city":"Perambalur","area":"Perambalur","am_location_id":"ATW","state_id":31,"city_id":"305"}
+{"_id":"610fba183aaf3b5d357fe122","state":"Tamil Nadu","city":"Nagapattinam","area":"Nagapattinam","am_location_id":"ATW","state_id":31,"city_id":"306"}
+{"_id":"610fba183aaf3b5d357fe123","state":"Tamil Nadu","city":"Karur","area":"Karur","am_location_id":"ATW","state_id":31,"city_id":"307"}
+{"_id":"610fba183aaf3b5d357fe124","state":"Tamil Nadu","city":"Erode","area":"Erode","am_location_id":"SAC","state_id":31,"city_id":"308"}
+{"_id":"610fba183aaf3b5d357fe125","state":"Tamil Nadu","city":"Cuddalore","area":"Cuddalore","am_location_id":"CBM","state_id":31,"city_id":"309"}
+{"_id":"610fba183aaf3b5d357fe126","state":"Tamil Nadu","city":"Virudhunagar","area":"Virudhunagar","am_location_id":"MDA","state_id":31,"city_id":"310"}
+{"_id":"610fba183aaf3b5d357fe127","state":"Tamil Nadu","city":"Tiruvannamalai","area":"Tiruvannamalai","am_location_id":"RAN","state_id":31,"city_id":"311"}
+{"_id":"610fba183aaf3b5d357fe128","state":"Tamil Nadu","city":"Tirunelveli","area":"Tirunelveli","am_location_id":"TRN","state_id":31,"city_id":"312"}
+{"_id":"610fba183aaf3b5d357fe129","state":"Tamil Nadu","city":"Theni","area":"Theni","am_location_id":"MDA","state_id":31,"city_id":"313"}
+{"_id":"610fba183aaf3b5d357fe12a","state":"Tamil Nadu","city":"Sivaganga","area":"Sivaganga","am_location_id":"MDA","state_id":31,"city_id":"314"}
+{"_id":"610fba183aaf3b5d357fe12b","state":"Tamil Nadu","city":"Pudukkottai","area":"Pudukkottai","am_location_id":"ATW","state_id":31,"city_id":"315"}
+{"_id":"610fba183aaf3b5d357fe12c","state":"Tamil Nadu","city":"Namakkal","area":"Namakkal","am_location_id":"SEM","state_id":31,"city_id":"316"}
+{"_id":"610fba183aaf3b5d357fe12d","state":"Tamil Nadu","city":"Krishnagiri","area":"Krishnagiri","am_location_id":"HOA","state_id":31,"city_id":"317"}
+{"_id":"610fba183aaf3b5d357fe12e","state":"Tamil Nadu","city":"Kanchipuram","area":"Kanchipuram","am_location_id":"CHN","state_id":31,"city_id":"318"}
+{"_id":"610fba183aaf3b5d357fe12f","state":"Tamil Nadu","city":"Dharmapuri","area":"Dharmapuri","am_location_id":"SEM","state_id":31,"city_id":"319"}
+{"_id":"610fba183aaf3b5d357fe130","state":"Tamil Nadu","city":"Chennai","area":"North Chennai","am_location_id":"CNE","state_id":31,"city_id":"320"}
+{"_id":"610fba183aaf3b5d357fe131","state":"Tamil Nadu","city":"Chennai","area":"Central Chennai","am_location_id":"CNE","state_id":31,"city_id":"320"}
+{"_id":"610fba183aaf3b5d357fe132","state":"Tamil Nadu","city":"Chennai","area":"South Chennai","am_location_id":"CNE","state_id":31,"city_id":"320"}
+{"_id":"610fba183aaf3b5d357fe133","state":"Tripura","city":"Agartala","area":"Agartala","am_location_id":"HGY","state_id":33,"city_id":"321"}
+{"_id":"610fba183aaf3b5d357fe134","state":"Uttar Pradesh","city":"Bareilly","area":"Bareilly","am_location_id":"HAP","state_id":34,"city_id":"322"}
+{"_id":"610fba183aaf3b5d357fe135","state":"Uttar Pradesh","city":"Allahabad","area":"Allahabad","am_location_id":"AKY","state_id":34,"city_id":"323"}
+{"_id":"610fba183aaf3b5d357fe136","state":"Uttar Pradesh","city":"Roorkee","area":"Roorkee","am_location_id":"SYM","state_id":34,"city_id":"324"}
+{"_id":"610fba183aaf3b5d357fe137","state":"Uttar Pradesh","city":"Moradabad","area":"Moradabad","am_location_id":"AGA","state_id":34,"city_id":"325"}
+{"_id":"610fba183aaf3b5d357fe138","state":"Uttar Pradesh","city":"Mathura","area":"Mathura","am_location_id":"AGA","state_id":34,"city_id":"326"}
+{"_id":"610fba183aaf3b5d357fe139","state":"Uttar Pradesh","city":"Kanpur","area":"Kanpur","am_location_id":"AKY","state_id":34,"city_id":"327"}
+{"_id":"610fba183aaf3b5d357fe13a","state":"Uttar Pradesh","city":"Ghaziabad","area":"Ghaziabad","am_location_id":"HAP","state_id":34,"city_id":"328"}
+{"_id":"610fba183aaf3b5d357fe13b","state":"Uttar Pradesh","city":"Benares","area":"Benares","am_location_id":"ALY","state_id":34,"city_id":"329"}
+{"_id":"610fba183aaf3b5d357fe13c","state":"Uttar Pradesh","city":"Amethi","area":"Amethi","am_location_id":"ALY","state_id":34,"city_id":"330"}
+{"_id":"610fba183aaf3b5d357fe13d","state":"Uttar Pradesh","city":"Agra","area":"Agra","am_location_id":"AGA","state_id":34,"city_id":"331"}
+{"_id":"610fba183aaf3b5d357fe13e","state":"Uttar Pradesh","city":"Saharanpur","area":"Saharanpur","am_location_id":"SYM","state_id":34,"city_id":"332"}
+{"_id":"610fba183aaf3b5d357fe13f","state":"Uttar Pradesh","city":"Noida","area":"Noida","am_location_id":"HAP","state_id":34,"city_id":"333"}
+{"_id":"610fba183aaf3b5d357fe140","state":"Uttar Pradesh","city":"Meerut","area":"Meerut","am_location_id":"AGA","state_id":34,"city_id":"334"}
+{"_id":"610fba183aaf3b5d357fe141","state":"Uttar Pradesh","city":"Kumaon","area":"Kumaon","am_location_id":"ALY","state_id":34,"city_id":"335"}
+{"_id":"610fba183aaf3b5d357fe142","state":"Uttar Pradesh","city":"Gorakhpur","area":"Gorakhpur","am_location_id":"ALY","state_id":34,"city_id":"336"}
+{"_id":"610fba183aaf3b5d357fe143","state":"Uttar Pradesh","city":"Deoband","area":"Deoband","am_location_id":"ALY","state_id":34,"city_id":"337"}
+{"_id":"610fba183aaf3b5d357fe144","state":"Uttar Pradesh","city":"Ayodhya","area":"Ayodhya","am_location_id":"AGA","state_id":34,"city_id":"338"}
+{"_id":"610fba183aaf3b5d357fe145","state":"Uttar Pradesh","city":"Aligarh","area":"Aligarh","am_location_id":"AGA","state_id":34,"city_id":"339"}
+{"_id":"610fba183aaf3b5d357fe146","state":"Uttar Pradesh","city":"Varanasi","area":"Varanasi","am_location_id":"ALY","state_id":34,"city_id":"340"}
+{"_id":"610fba183aaf3b5d357fe147","state":"Uttar Pradesh","city":"Pantnagar","area":"Pantnagar","am_location_id":"ALY","state_id":34,"city_id":"341"}
+{"_id":"610fba183aaf3b5d357fe148","state":"Uttar Pradesh","city":"Mirzapur","area":"Mirzapur","am_location_id":"AKY","state_id":34,"city_id":"342"}
+{"_id":"610fba183aaf3b5d357fe149","state":"Uttar Pradesh","city":"Lucknow","area":"Lucknow","am_location_id":"ALY","state_id":34,"city_id":"343"}
+{"_id":"610fba183aaf3b5d357fe14a","state":"Uttar Pradesh","city":"Jhansi","area":"Jhansi","am_location_id":"AKY","state_id":34,"city_id":"344"}
+{"_id":"610fba183aaf3b5d357fe14b","state":"Uttar Pradesh","city":"Etawah","area":"Etawah","am_location_id":"AGA","state_id":34,"city_id":"345"}
+{"_id":"610fba183aaf3b5d357fe14c","state":"Uttarakhand","city":"Uttarkashi","area":"Uttarkashi","am_location_id":"SYM","state_id":35,"city_id":"346"}
+{"_id":"610fba183aaf3b5d357fe14d","state":"Uttarakhand","city":"Rudraprayag","area":"Rudraprayag","am_location_id":"SYM","state_id":35,"city_id":"347"}
+{"_id":"610fba183aaf3b5d357fe14e","state":"Uttarakhand","city":"Nainital","area":"Nainital","am_location_id":"SYM","state_id":35,"city_id":"348"}
+{"_id":"610fba183aaf3b5d357fe14f","state":"Uttarakhand","city":"Champawat","area":"Champawat","am_location_id":"SYM","state_id":35,"city_id":"349"}
+{"_id":"610fba183aaf3b5d357fe150","state":"Uttarakhand","city":"Almora","area":"Almora","am_location_id":"SYM","state_id":35,"city_id":"350"}
+{"_id":"610fba183aaf3b5d357fe151","state":"Uttarakhand","city":"Tehri","area":"Tehri","am_location_id":"SYM","state_id":35,"city_id":"351"}
+{"_id":"610fba183aaf3b5d357fe152","state":"Uttarakhand","city":"Pauri","area":"Pauri","am_location_id":"SYM","state_id":35,"city_id":"352"}
+{"_id":"610fba183aaf3b5d357fe153","state":"Uttarakhand","city":"Dehradun","area":"Dehradun","am_location_id":"SYM","state_id":35,"city_id":"353"}
+{"_id":"610fba183aaf3b5d357fe154","state":"Uttarakhand","city":"Bageshwar","area":"Bageshwar","am_location_id":"SYM","state_id":35,"city_id":"354"}
+{"_id":"610fba183aaf3b5d357fe155","state":"Uttarakhand","city":"Udham Singh Nagar","area":"Udham Singh Nagar","am_location_id":"SYM","state_id":35,"city_id":"355"}
+{"_id":"610fba183aaf3b5d357fe156","state":"Uttarakhand","city":"Pithoragarh","area":"Pithoragarh","am_location_id":"SYM","state_id":35,"city_id":"356"}
+{"_id":"610fba183aaf3b5d357fe157","state":"Uttarakhand","city":"Haridwar","area":"Haridwar","am_location_id":"SYM","state_id":35,"city_id":"357"}
+{"_id":"610fba183aaf3b5d357fe158","state":"Uttarakhand","city":"Chamoli","area":"Chamoli","am_location_id":"SYM","state_id":35,"city_id":"358"}
+{"_id":"610fba183aaf3b5d357fe159","state":"West Bengal","city":"Kharagpur","area":"Kharagpur","am_location_id":"HGY","state_id":36,"city_id":"359"}
+{"_id":"610fba183aaf3b5d357fe15a","state":"West Bengal","city":"Darjeeling","area":"Darjeeling","am_location_id":"HGY","state_id":36,"city_id":"361"}
+{"_id":"610fba183aaf3b5d357fe15b","state":"West Bengal","city":"Siliguri","area":"Siliguri","am_location_id":"DUR","state_id":36,"city_id":"362"}
+{"_id":"610fba183aaf3b5d357fe15c","state":"West Bengal","city":"Durgapur","area":"Durgapur","am_location_id":"HGY","state_id":36,"city_id":"363"}
+{"_id":"610fba183aaf3b5d357fe15d","state":"Gujarat","city":"Ahmedabad","area":"East","am_location_id":"AHD","state_id":12,"city_id":"73"}
+{"_id":"610fba183aaf3b5d357fe15e","state":"Telangana","city":"Kothagudem","area":"Kothagudem","am_location_id":"KMM","state_id":32,"city_id":"364"}
+{"_id":"610fba183aaf3b5d357fe15f","state":"Andhra Pradesh","city":"Vijayawada","area":"Vijayawada","am_location_id":"VIY","state_id":2,"city_id":"365"}
+{"_id":"610fba183aaf3b5d357fe160","state":"Telangana","city":"Miriyalguda","area":"Miriyalguda","am_location_id":"MHB","state_id":32,"city_id":"377"}
+{"_id":"610fba183aaf3b5d357fe161","state":"Tamil Nadu","city":"Tirupur","area":"Tirupur","am_location_id":"SAC","state_id":31,"city_id":"585"}
+{"_id":"610fba183aaf3b5d357fe162","state":"Uttar Pradesh","city":"Pratapgarh","area":"Pratapgarh","am_location_id":"AKY","state_id":34,"city_id":"387"}
+{"_id":"610fba183aaf3b5d357fe163","state":"Andhra Pradesh","city":"Kadapa","area":"Kadapa","am_location_id":"KDA","state_id":2,"city_id":"11"}
+{"_id":"610fba183aaf3b5d357fe164","state":"Madhya Pradesh","city":"Singrauli","area":"Singrauli","am_location_id":"BHP","state_id":20,"city_id":"568"}
+{"_id":"610fba183aaf3b5d357fe165","state":"Uttar Pradesh","city":"Muzaffarnagar","area":"Muzaffarnagar","am_location_id":"HAP","state_id":34,"city_id":"366"}
+{"_id":"610fba183aaf3b5d357fe166","state":"Himachal Pradesh","city":"Mandi","area":"Mandi","am_location_id":"LDY","state_id":14,"city_id":"367"}
+{"_id":"610fba183aaf3b5d357fe167","state":"Gujarat","city":"Mehsana","area":"Mehsana","am_location_id":"AHD","state_id":12,"city_id":"368"}
+{"_id":"610fba183aaf3b5d357fe168","state":"Uttarakhand","city":"Khatima","area":"Khatima","am_location_id":"SYM","state_id":35,"city_id":"369"}
+{"_id":"610fba183aaf3b5d357fe169","state":"Maharashtra","city":"Baramati","area":"Baramati","am_location_id":"PUL","state_id":21,"city_id":"371"}
+{"_id":"610fba183aaf3b5d357fe16a","state":"Rajasthan","city":"Hanumangarh","area":"Hanumangarh","am_location_id":"JAS","state_id":29,"city_id":"372"}
+{"_id":"610fba183aaf3b5d357fe16b","state":"Assam","city":"Jorhat","area":"Jorhat","am_location_id":"GAL","state_id":4,"city_id":"373"}
+{"_id":"610fba183aaf3b5d357fe16c","state":"Goa","city":"Corlim","area":"Corlim","am_location_id":"RTA","state_id":11,"city_id":"374"}
+{"_id":"610fba183aaf3b5d357fe16d","state":"Maharashtra","city":"Navi Mumbai","area":"Navi Mumbai","am_location_id":"RTA","state_id":21,"city_id":"375"}
+{"_id":"610fba183aaf3b5d357fe16e","state":"Punjab","city":"Khanna","area":"Khanna","am_location_id":"LDY","state_id":28,"city_id":"378"}
+{"_id":"610fba183aaf3b5d357fe16f","state":"Punjab","city":"Zirakpur","area":"Zirakpur","am_location_id":"LDY","state_id":28,"city_id":"379"}
+{"_id":"610fba183aaf3b5d357fe170","state":"Rajasthan","city":"Bharatpur","area":"Bharatpur","am_location_id":"JPR","state_id":29,"city_id":"380"}
+{"_id":"610fba183aaf3b5d357fe171","state":"Uttar Pradesh","city":"Farukhabad","area":"Farukhabad","am_location_id":"AKY","state_id":34,"city_id":"381"}
+{"_id":"610fba183aaf3b5d357fe172","state":"Uttar Pradesh","city":"Hardoi","area":"Hardoi","am_location_id":"ALY","state_id":34,"city_id":"382"}
+{"_id":"610fba183aaf3b5d357fe173","state":"Uttar Pradesh","city":"Shahjahanpur","area":"Shahjahanpur","am_location_id":"ALY","state_id":34,"city_id":"383"}
+{"_id":"610fba183aaf3b5d357fe174","state":"Uttar Pradesh","city":"Robertganj","area":"Robertganj","am_location_id":"ALY","state_id":34,"city_id":"384"}
+{"_id":"610fba183aaf3b5d357fe175","state":"Uttar Pradesh","city":"Barabanki","area":"Barabanki","am_location_id":"ALY","state_id":34,"city_id":"385"}
+{"_id":"610fba183aaf3b5d357fe176","state":"Uttar Pradesh","city":"Etah","area":"Etah","am_location_id":"AGA","state_id":34,"city_id":"386"}
+{"_id":"610fba183aaf3b5d357fe177","state":"Maharashtra","city":"Navapur","area":"Navapur","am_location_id":"RTA","state_id":21,"city_id":"388"}
+{"_id":"610fba183aaf3b5d357fe178","state":"Himachal Pradesh","city":"Kangra","area":"Kangra","am_location_id":"BIL","state_id":14,"city_id":"389"}
+{"_id":"610fba183aaf3b5d357fe179","state":"Gujarat","city":"Gandhidham","area":"Gandhidham","am_location_id":"AHD","state_id":12,"city_id":"390"}
+{"_id":"610fba183aaf3b5d357fe17a","state":"Karnataka","city":"Hubli","area":"Hubli","am_location_id":"BAL","state_id":17,"city_id":"391"}
+{"_id":"610fba183aaf3b5d357fe17b","state":"Orissa","city":"Kendujhar","area":"Kendujhar","am_location_id":"CTK","state_id":26,"city_id":"392"}
+{"_id":"610fba183aaf3b5d357fe17c","state":"Uttar Pradesh","city":"Sonebhadra","area":"Sonebhadra","am_location_id":"ALY","state_id":34,"city_id":"393"}
+{"_id":"610fba183aaf3b5d357fe17d","state":"West Bengal","city":"Birbhum","area":"Birbhum","am_location_id":"HGY","state_id":36,"city_id":"394"}
+{"_id":"610fba183aaf3b5d357fe17e","state":"Tamil Nadu","city":"Rasipuram","area":"Rasipuram","am_location_id":"SAC","state_id":31,"city_id":"395"}
+{"_id":"610fba183aaf3b5d357fe17f","state":"Uttarakhand","city":"Chaktra","area":"Chaktra","am_location_id":"SYM","state_id":35,"city_id":"396"}
+{"_id":"610fba183aaf3b5d357fe180","state":"Uttarakhand","city":"Garhwal","area":"Garhwal","am_location_id":"SYM","state_id":35,"city_id":"397"}
+{"_id":"610fba183aaf3b5d357fe181","state":"Maharashtra","city":"Yavatmal","area":"Yavatmal","am_location_id":"AKL","state_id":21,"city_id":"398"}
+{"_id":"610fba183aaf3b5d357fe182","state":"Maharashtra","city":"Jalna","area":"Jalna","am_location_id":"ARB","state_id":21,"city_id":"399"}
+{"_id":"610fba183aaf3b5d357fe183","state":"Maharashtra","city":"Chandrapur","area":"Chandrapur","am_location_id":"CPR","state_id":21,"city_id":"400"}
+{"_id":"610fba183aaf3b5d357fe184","state":"Andhra Pradesh","city":"Adoni","area":"Adoni","am_location_id":"KAM","state_id":2,"city_id":"401"}
+{"_id":"610fba183aaf3b5d357fe185","state":"Andhra Pradesh","city":"Nandyal","area":"Nandyal","am_location_id":"NZA","state_id":2,"city_id":"402"}
+{"_id":"610fba183aaf3b5d357fe186","state":"Telangana","city":"Bhongir","area":"Bhongir","am_location_id":"MHB","state_id":32,"city_id":"403"}
+{"_id":"610fba183aaf3b5d357fe187","state":"Telangana","city":"Malakpet","area":"Malakpet","am_location_id":"MHB","state_id":32,"city_id":"404"}
+{"_id":"610fba183aaf3b5d357fe188","state":"Telangana","city":"Gadwal","area":"Gadwal","am_location_id":"MHB","state_id":32,"city_id":"405"}
+{"_id":"610fba183aaf3b5d357fe189","state":"Andhra Pradesh","city":"Guntakal","area":"Guntakal","am_location_id":"ANT","state_id":2,"city_id":"406"}
+{"_id":"610fba183aaf3b5d357fe18a","state":"Andhra Pradesh","city":"Kadiri","area":"Kadiri","am_location_id":"ANT","state_id":2,"city_id":"407"}
+{"_id":"610fba183aaf3b5d357fe18b","state":"Telangana","city":"Kalwakurthy","area":"Kalwakurthy","am_location_id":"MHB","state_id":32,"city_id":"408"}
+{"_id":"610fba183aaf3b5d357fe18c","state":"Telangana","city":"Mancherial","area":"Mancherial","am_location_id":"MCL","state_id":32,"city_id":"409"}
+{"_id":"610fba183aaf3b5d357fe18d","state":"Telangana","city":"Nirmal","area":"Nirmal","am_location_id":"NZA","state_id":32,"city_id":"410"}
+{"_id":"610fba183aaf3b5d357fe18e","state":"Andhra Pradesh","city":"Proddatur","area":"Proddatur","am_location_id":"KDA","state_id":2,"city_id":"411"}
+{"_id":"610fba183aaf3b5d357fe18f","state":"Andhra Pradesh","city":"Rajampet","area":"Rajampet","am_location_id":"KDA","state_id":2,"city_id":"412"}
+{"_id":"610fba183aaf3b5d357fe190","state":"Telangana","city":"Sangareddy","area":"Sangareddy","am_location_id":"PAL","state_id":32,"city_id":"413"}
+{"_id":"610fba183aaf3b5d357fe191","state":"Telangana","city":"Shadnagar","area":"Shadnagar","am_location_id":"MHB","state_id":32,"city_id":"414"}
+{"_id":"610fba183aaf3b5d357fe192","state":"Telangana","city":"Kamareddy","area":"Kamareddy","am_location_id":"NZA","state_id":32,"city_id":"415"}
+{"_id":"610fba183aaf3b5d357fe193","state":"Telangana","city":"Vikarabad","area":"Vikarabad","am_location_id":"MHB","state_id":32,"city_id":"416"}
+{"_id":"610fba183aaf3b5d357fe194","state":"Chhattisgarh","city":"Ambikapur","area":"Ambikapur","am_location_id":"RAP","state_id":7,"city_id":"417"}
+{"_id":"610fba183aaf3b5d357fe195","state":"Chhattisgarh","city":"Jagdalpur","area":"Jagdalpur","am_location_id":"RAP","state_id":7,"city_id":"418"}
+{"_id":"610fba183aaf3b5d357fe196","state":"Chhattisgarh","city":"Korba","area":"Korba","am_location_id":"RAP","state_id":7,"city_id":"419"}
+{"_id":"610fba183aaf3b5d357fe197","state":"Karnataka","city":"Hospet","area":"Hospet","am_location_id":"HOP","state_id":17,"city_id":"420"}
+{"_id":"610fba183aaf3b5d357fe198","state":"West Bengal","city":"Malda","area":"Malda","am_location_id":"HGY","state_id":36,"city_id":"422"}
+{"_id":"610fba183aaf3b5d357fe199","state":"West Bengal","city":"Bardhaman","area":"Bardhaman","am_location_id":"DUR","state_id":36,"city_id":"423"}
+{"_id":"610fba183aaf3b5d357fe19a","state":"West Bengal","city":"West Bengal","area":"West Bengal","am_location_id":"HGY","state_id":36,"city_id":"424"}
+{"_id":"610fba183aaf3b5d357fe19b","state":"Jammu and Kashmir","city":"Jammu and Kashmir","area":"Jammu and Kashmir","am_location_id":"JMY","state_id":15,"city_id":"425"}
+{"_id":"610fba183aaf3b5d357fe19c","state":"Rajasthan","city":"Sikar","area":"Sikar","am_location_id":"JPR","state_id":29,"city_id":"426"}
+{"_id":"610fba183aaf3b5d357fe19d","state":"Uttar Pradesh","city":"Jaunpur","area":"Jaunpur","am_location_id":"ALY","state_id":34,"city_id":"427"}
+{"_id":"610fba183aaf3b5d357fe19e","state":"Uttar Pradesh","city":"Lalkua","area":"Lalkua","am_location_id":"AGA","state_id":34,"city_id":"428"}
+{"_id":"610fba183aaf3b5d357fe19f","state":"Uttar Pradesh","city":"Faizabad","area":"Faizabad","am_location_id":"ALY","state_id":34,"city_id":"429"}
+{"_id":"610fba183aaf3b5d357fe1a0","state":"Uttar Pradesh","city":"Lakhimpur","area":"Lakhimpur","am_location_id":"GAL","state_id":34,"city_id":"430"}
+{"_id":"610fba183aaf3b5d357fe1a1","state":"Uttar Pradesh","city":"Azamgarh","area":"Azamgarh","am_location_id":"ALY","state_id":34,"city_id":"431"}
+{"_id":"610fba183aaf3b5d357fe1a2","state":"Uttar Pradesh","city":"Shyampur","area":"Shyampur","am_location_id":"ALY","state_id":34,"city_id":"432"}
+{"_id":"610fba183aaf3b5d357fe1a3","state":"Delhi","city":"Alipur","area":"Alipur","am_location_id":"DEL","state_id":10,"city_id":"433"}
+{"_id":"610fba183aaf3b5d357fe1a4","state":"Uttar Pradesh","city":"Bulandshahar","area":"Bulandshahar","am_location_id":"AGA","state_id":34,"city_id":"434"}
+{"_id":"610fba183aaf3b5d357fe1a5","state":"Rajasthan","city":"Chittorgarh","area":"Chittorgarh","am_location_id":"UDI","state_id":29,"city_id":"435"}
+{"_id":"610fba183aaf3b5d357fe1a6","state":"Rajasthan","city":"Dholpur","area":"Dholpur","am_location_id":"JPR","state_id":29,"city_id":"436"}
+{"_id":"610fba183aaf3b5d357fe1a7","state":"Rajasthan","city":"Shriganganagar","area":"Shriganganagar","am_location_id":"BKY","state_id":29,"city_id":"437"}
+{"_id":"610fba183aaf3b5d357fe1a8","state":"Tamil Nadu","city":"Ambattur","area":"Ambattur","am_location_id":"CNE","state_id":31,"city_id":"438"}
+{"_id":"610fba183aaf3b5d357fe1a9","state":"Assam","city":"Lakhimpur","area":"Lakhimpur","am_location_id":"GAL","state_id":4,"city_id":"439"}
+{"_id":"610fba183aaf3b5d357fe1aa","state":"Jharkhand","city":"Chaibasa","area":"Chaibasa","am_location_id":"HGY","state_id":16,"city_id":"440"}
+{"_id":"610fba183aaf3b5d357fe1ab","state":"Andhra Pradesh","city":"Rajahmundry","area":"Rajahmundry","am_location_id":"RJM","state_id":2,"city_id":"441"}
+{"_id":"610fba183aaf3b5d357fe1ac","state":"Orissa","city":"Mayurbhanj","area":"Mayurbhanj","am_location_id":"CTK","state_id":26,"city_id":"442"}
+{"_id":"610fba183aaf3b5d357fe1ad","state":"Orissa","city":"Baleshwar","area":"Baleshwar","am_location_id":"CTK","state_id":26,"city_id":"443"}
+{"_id":"610fba183aaf3b5d357fe1ae","state":"Maharashtra","city":"Latur","area":"Latur","am_location_id":"LAL","state_id":21,"city_id":"444"}
+{"_id":"610fba183aaf3b5d357fe1af","state":"Kerala","city":"Aluva","area":"Aluva","am_location_id":"KLA","state_id":18,"city_id":"445"}
+{"_id":"610fba183aaf3b5d357fe1b0","state":"Uttarakhand","city":"Haldwani","area":"Haldwani","am_location_id":"SYM","state_id":35,"city_id":"446"}
+{"_id":"610fba183aaf3b5d357fe1b1","state":"Bihar","city":"Nawada","area":"Nawada","am_location_id":"BGS","state_id":5,"city_id":"447"}
+{"_id":"610fba183aaf3b5d357fe1b2","state":"Tamil Nadu","city":"Pollachi","area":"Pollachi","am_location_id":"SAC","state_id":31,"city_id":"448"}
+{"_id":"610fba183aaf3b5d357fe1b3","state":"Haryana","city":"Narnaul","area":"Narnaul","am_location_id":"ANY","state_id":13,"city_id":"449"}
+{"_id":"610fba183aaf3b5d357fe1b4","state":"Punjab","city":"Gobindgarh","area":"Gobindgarh","am_location_id":"ASA","state_id":28,"city_id":"450"}
+{"_id":"610fba183aaf3b5d357fe1b5","state":"Rajasthan","city":"Bhiwadi","area":"Bhiwadi","am_location_id":"JPR","state_id":29,"city_id":"451"}
+{"_id":"610fba183aaf3b5d357fe1b6","state":"Uttarakhand","city":"Rudrapur","area":"Rudrapur","am_location_id":"SYM","state_id":35,"city_id":"452"}
+{"_id":"610fba183aaf3b5d357fe1b7","state":"Maharashtra","city":"Beed","area":"Beed","am_location_id":"ARB","state_id":21,"city_id":"453"}
+{"_id":"610fba183aaf3b5d357fe1b8","state":"Orissa","city":"Barbil","area":"Barbil","am_location_id":"CTK","state_id":26,"city_id":"454"}
+{"_id":"610fba183aaf3b5d357fe1b9","state":"Andhra Pradesh","city":"Tirupati","area":"Tirupati","am_location_id":"TPA","state_id":2,"city_id":"455"}
+{"_id":"610fba183aaf3b5d357fe1ba","state":"Chhattisgarh","city":"Charoda","area":"Charoda","am_location_id":"RAP","state_id":7,"city_id":"456"}
+{"_id":"610fba183aaf3b5d357fe1bb","state":"Madhya Pradesh","city":"Begamganj","area":"Begamganj","am_location_id":"IAM","state_id":20,"city_id":"458"}
+{"_id":"610fba183aaf3b5d357fe1bc","state":"Madhya Pradesh","city":"Guna","area":"Guna","am_location_id":"GAR","state_id":20,"city_id":"460"}
+{"_id":"610fba183aaf3b5d357fe1bd","state":"Madhya Pradesh","city":"Beena","area":"Beena","am_location_id":"IAM","state_id":20,"city_id":"462"}
+{"_id":"610fba183aaf3b5d357fe1be","state":"Madhya Pradesh","city":"Umranala","area":"Umranala","am_location_id":"IAM","state_id":20,"city_id":"463"}
+{"_id":"610fba183aaf3b5d357fe1bf","state":"Madhya Pradesh","city":"Amarwara","area":"Amarwara","am_location_id":"IAM","state_id":20,"city_id":"464"}
+{"_id":"610fba183aaf3b5d357fe1c0","state":"Madhya Pradesh","city":"Parasia","area":"Parasia","am_location_id":"IAM","state_id":20,"city_id":"465"}
+{"_id":"610fba183aaf3b5d357fe1c1","state":"Madhya Pradesh","city":"Jamai","area":"Jamai","am_location_id":"IAM","state_id":20,"city_id":"466"}
+{"_id":"610fba183aaf3b5d357fe1c2","state":"Rajasthan","city":"Jhalawar","area":"Jhalawar","am_location_id":"KTA","state_id":29,"city_id":"468"}
+{"_id":"610fba183aaf3b5d357fe1c3","state":"Maharashtra","city":"Gondia","area":"Gondia","am_location_id":"CPR","state_id":21,"city_id":"469"}
+{"_id":"610fba183aaf3b5d357fe1c4","state":"Chhattisgarh","city":"Raigarh","area":"Raigarh","am_location_id":"RAP","state_id":7,"city_id":"470"}
+{"_id":"610fba183aaf3b5d357fe1c5","state":"Himachal Pradesh","city":"Chamba","area":"Chamba","am_location_id":"JMY","state_id":14,"city_id":"471"}
+{"_id":"610fba183aaf3b5d357fe1c6","state":"Assam","city":"Tinsukia","area":"Tinsukia","am_location_id":"GAL","state_id":4,"city_id":"472"}
+{"_id":"610fba183aaf3b5d357fe1c7","state":"Karnataka","city":"Ilkal","area":"Ilkal","am_location_id":"HBM","state_id":17,"city_id":"473"}
+{"_id":"610fba183aaf3b5d357fe1c8","state":"Karnataka","city":"Jamkhandi","area":"Jamkhandi","am_location_id":"BAL","state_id":17,"city_id":"474"}
+{"_id":"610fba183aaf3b5d357fe1c9","state":"Karnataka","city":"Kushtagi","area":"Kushtagi","am_location_id":"HOP","state_id":17,"city_id":"475"}
+{"_id":"610fba183aaf3b5d357fe1ca","state":"Karnataka","city":"Madikeri","area":"Madikeri","am_location_id":"MYR","state_id":17,"city_id":"476"}
+{"_id":"610fba183aaf3b5d357fe1cb","state":"Karnataka","city":"Karkala","area":"Karkala","am_location_id":"MAN","state_id":17,"city_id":"479"}
+{"_id":"610fba183aaf3b5d357fe1cc","state":"Gujarat","city":"Himatnagar","area":"Himatnagar","am_location_id":"SBR","state_id":12,"city_id":"478"}
+{"_id":"610fba183aaf3b5d357fe1cd","state":"Orissa","city":"Angul","area":"Angul","am_location_id":"CTK","state_id":26,"city_id":"480"}
+{"_id":"610fba183aaf3b5d357fe1ce","state":"Bihar","city":"Muzaffarpur","area":"Muzaffarpur","am_location_id":"BGS","state_id":5,"city_id":"481"}
+{"_id":"610fba183aaf3b5d357fe1cf","state":"Bihar","city":"Purnea","area":"Purnea","am_location_id":"BGS","state_id":5,"city_id":"482"}
+{"_id":"610fba183aaf3b5d357fe1d0","state":"Bihar","city":"Begusarai","area":"Begusarai","am_location_id":"BGS","state_id":5,"city_id":"483"}
+{"_id":"610fba183aaf3b5d357fe1d1","state":"Jharkhand","city":"Jasidih","area":"Jasidih","am_location_id":"RAL","state_id":16,"city_id":"484"}
+{"_id":"610fba183aaf3b5d357fe1d2","state":"Jharkhand","city":"Dumka","area":"Dumka","am_location_id":"BGS","state_id":16,"city_id":"485"}
+{"_id":"610fba183aaf3b5d357fe1d3","state":"Jharkhand","city":"Daltonganj","area":"Daltonganj","am_location_id":"RAL","state_id":16,"city_id":"486"}
+{"_id":"610fba183aaf3b5d357fe1d4","state":"Orissa","city":"Bargarh","area":"Bargarh","am_location_id":"CTK","state_id":26,"city_id":"487"}
+{"_id":"610fba183aaf3b5d357fe1d5","state":"Orissa","city":"Lahunipara","area":"Lahunipara","am_location_id":"CTK","state_id":26,"city_id":"488"}
+{"_id":"610fba183aaf3b5d357fe1d6","state":"Orissa","city":"Panikoili","area":"Panikoili","am_location_id":"CTK","state_id":26,"city_id":"489"}
+{"_id":"610fba183aaf3b5d357fe1d7","state":"West Bengal","city":"Medinipur","area":"Medinipur","am_location_id":"HGY","state_id":36,"city_id":"490"}
+{"_id":"610fba183aaf3b5d357fe1d8","state":"West Bengal","city":"Asansol","area":"Asansol","am_location_id":"HGY","state_id":36,"city_id":"491"}
+{"_id":"610fba183aaf3b5d357fe1d9","state":"Assam","city":"Goalpara","area":"Goalpara","am_location_id":"GAL","state_id":4,"city_id":"492"}
+{"_id":"610fba183aaf3b5d357fe1da","state":"Assam","city":"Barpeta","area":"Barpeta","am_location_id":"GAL","state_id":4,"city_id":"494"}
+{"_id":"610fba183aaf3b5d357fe1db","state":"Assam","city":"Banderdewa","area":"Banderdewa","am_location_id":"GAL","state_id":4,"city_id":"495"}
+{"_id":"610fba183aaf3b5d357fe1dc","state":"Jharkhand","city":"Garhwa","area":"Garhwa","am_location_id":"RAL","state_id":16,"city_id":"496"}
+{"_id":"610fba183aaf3b5d357fe1dd","state":"Andhra Pradesh","city":"Dhone","area":"Dhone","am_location_id":"KAM","state_id":2,"city_id":"497"}
+{"_id":"610fba183aaf3b5d357fe1de","state":"Jharkhand","city":"Pakur","area":"Pakur","am_location_id":"RAL","state_id":16,"city_id":"498"}
+{"_id":"610fba183aaf3b5d357fe1df","state":"Maharashtra","city":"Akluj","area":"Akluj","am_location_id":"PUL","state_id":21,"city_id":"499"}
+{"_id":"610fba183aaf3b5d357fe1e0","state":"Maharashtra","city":"Parbhani","area":"Parbhani","am_location_id":"ARB","state_id":21,"city_id":"500"}
+{"_id":"610fba183aaf3b5d357fe1e1","state":"Andhra Pradesh","city":"Hindupur","area":"Hindupur","am_location_id":"ANT","state_id":2,"city_id":"501"}
+{"_id":"610fba183aaf3b5d357fe1e2","state":"Orissa","city":"Jharsuguda","area":"Jharsuguda","am_location_id":"CTK","state_id":26,"city_id":"502"}
+{"_id":"610fba183aaf3b5d357fe1e3","state":"Maharashtra","city":"Ratnagiri","area":"Ratnagiri","am_location_id":"RTA","state_id":21,"city_id":"503"}
+{"_id":"610fba183aaf3b5d357fe1e4","state":"Uttarakhand","city":"Rishikesh","area":"Rishikesh","am_location_id":"SYM","state_id":35,"city_id":"504"}
+{"_id":"610fba183aaf3b5d357fe1e5","state":"Tamil Nadu","city":"Hosur","area":"Hosur","am_location_id":"HOA","state_id":31,"city_id":"505"}
+{"_id":"610fba183aaf3b5d357fe1e6","state":"Orissa","city":"Belpahar","area":"Belpahar","am_location_id":"CTK","state_id":26,"city_id":"506"}
+{"_id":"610fba183aaf3b5d357fe1e7","state":"Maharashtra","city":"Khopoli","area":"Khopoli","am_location_id":"RTA","state_id":21,"city_id":"507"}
+{"_id":"610fba183aaf3b5d357fe1e8","state":"Haryana","city":"Palwal","area":"Palwal","am_location_id":"FRD","state_id":13,"city_id":"508"}
+{"_id":"610fba183aaf3b5d357fe1e9","state":"Uttar Pradesh","city":"Fatehpur","area":"Fatehpur","am_location_id":"AKY","state_id":34,"city_id":"509"}
+{"_id":"610fba183aaf3b5d357fe1ea","state":"Maharashtra","city":"Solapur","area":"Solapur","am_location_id":"SLP","state_id":21,"city_id":"510"}
+{"_id":"610fba183aaf3b5d357fe1eb","state":"Maharashtra","city":"Karad","area":"Karad","am_location_id":"PUL","state_id":21,"city_id":"511"}
+{"_id":"610fba183aaf3b5d357fe1ec","state":"Goa","city":"Margaon","area":"Margaon","am_location_id":"RTA","state_id":11,"city_id":"512"}
+{"_id":"610fba183aaf3b5d357fe1ed","state":"Tamil Nadu","city":"Mettupalayam","area":"Mettupalayam","am_location_id":"SAC","state_id":31,"city_id":"513"}
+{"_id":"610fba183aaf3b5d357fe1ee","state":"Rajasthan","city":"Jhunjhunu","area":"Jhunjhunu","am_location_id":"JPR","state_id":29,"city_id":"514"}
+{"_id":"610fba183aaf3b5d357fe1ef","state":"Chhattisgarh","city":"Janjgir","area":"Janjgir","am_location_id":"RAP","state_id":7,"city_id":"515"}
+{"_id":"610fba183aaf3b5d357fe1f0","state":"Jharkhand","city":"Koderma","area":"Koderma","am_location_id":"RAL","state_id":16,"city_id":"516"}
+{"_id":"610fba183aaf3b5d357fe1f1","state":"Maharashtra","city":"OSMANABAD","area":"OSMANABAD","am_location_id":"SLP","state_id":21,"city_id":"517"}
+{"_id":"610fba183aaf3b5d357fe1f2","state":"Tamil Nadu","city":"Ooty","area":"Ooty","am_location_id":"SAC","state_id":31,"city_id":"518"}
+{"_id":"610fba183aaf3b5d357fe1f3","state":"Punjab","city":"Mohali","area":"Mohali","am_location_id":"BIL","state_id":28,"city_id":"519"}
+{"_id":"610fba183aaf3b5d357fe1f4","state":"Orissa","city":"Ganjam","area":"Ganjam","am_location_id":"CTK","state_id":26,"city_id":"520"}
+{"_id":"610fba183aaf3b5d357fe1f5","state":"West Bengal","city":"Nadia","area":"Nadia","am_location_id":"HGY","state_id":36,"city_id":"522"}
+{"_id":"610fba183aaf3b5d357fe1f6","state":"Tamil Nadu","city":"Harur","area":"Harur","am_location_id":"SEM","state_id":31,"city_id":"523"}
+{"_id":"610fba183aaf3b5d357fe1f7","state":"Madhya Pradesh","city":"Sanawad","area":"Sanawad","am_location_id":"IAM","state_id":20,"city_id":"524"}
+{"_id":"610fba183aaf3b5d357fe1f8","state":"Madhya Pradesh","city":"Khurai","area":"Khurai","am_location_id":"IAM","state_id":20,"city_id":"525"}
+{"_id":"610fba183aaf3b5d357fe1f9","state":"Madhya Pradesh","city":"Udaipura","area":"Udaipura","am_location_id":"IAM","state_id":20,"city_id":"526"}
+{"_id":"610fba183aaf3b5d357fe1fa","state":"Madhya Pradesh","city":"Bina","area":"Bina","am_location_id":"BHP","state_id":20,"city_id":"527"}
+{"_id":"610fba183aaf3b5d357fe1fb","state":"Madhya Pradesh","city":"Biaora","area":"Biaora","am_location_id":"IAM","state_id":20,"city_id":"528"}
+{"_id":"610fba183aaf3b5d357fe1fc","state":"Madhya Pradesh","city":"Jatara","area":"Jatara","am_location_id":"IAM","state_id":20,"city_id":"529"}
+{"_id":"610fba183aaf3b5d357fe1fd","state":"Orissa","city":"Chandikhol","area":"Chandikhol","am_location_id":"CTK","state_id":26,"city_id":"530"}
+{"_id":"610fba183aaf3b5d357fe1fe","state":"Orissa","city":"Kendrapara","area":"Kendrapara","am_location_id":"CTK","state_id":26,"city_id":"531"}
+{"_id":"610fba183aaf3b5d357fe1ff","state":"Orissa","city":"Bolangir","area":"Bolangir","am_location_id":"CTK","state_id":26,"city_id":"532"}
+{"_id":"610fba183aaf3b5d357fe200","state":"Telangana","city":"Nagole","area":"Nagole","am_location_id":"AWN","state_id":32,"city_id":"533"}
+{"_id":"610fba183aaf3b5d357fe201","state":"Telangana","city":"Armoor","area":"Armoor","am_location_id":"MHB","state_id":32,"city_id":"534"}
+{"_id":"610fba183aaf3b5d357fe202","state":"Telangana","city":"Bodhan","area":"Bodhan","am_location_id":"NZA","state_id":32,"city_id":"535"}
+{"_id":"610fba183aaf3b5d357fe203","state":"Telangana","city":"Narayankhed","area":"Narayankhed","am_location_id":"MHB","state_id":32,"city_id":"536"}
+{"_id":"610fba183aaf3b5d357fe204","state":"Himachal Pradesh","city":"Baddi","area":"Baddi","am_location_id":"BIL","state_id":14,"city_id":"537"}
+{"_id":"610fba183aaf3b5d357fe205","state":"Karnataka","city":"Ranebennur","area":"Ranebennur","am_location_id":"HBM","state_id":17,"city_id":"538"}
+{"_id":"610fba183aaf3b5d357fe206","state":"Jharkhand","city":"Deoghar","area":"Deoghar","am_location_id":"RAL","state_id":16,"city_id":"539"}
+{"_id":"610fba183aaf3b5d357fe207","state":"Maharashtra","city":"Buldhana","area":"Buldhana","am_location_id":"AKL","state_id":21,"city_id":"540"}
+{"_id":"610fba183aaf3b5d357fe208","state":"West Bengal","city":"Howrah","area":"Howrah","am_location_id":"HGY","state_id":36,"city_id":"541"}
+{"_id":"610fba183aaf3b5d357fe209","state":"Andhra Pradesh","city":"Bhimavaram","area":"Bhimavaram","am_location_id":"RJM","state_id":2,"city_id":"542"}
+{"_id":"610fba183aaf3b5d357fe20a","state":"Andhra Pradesh","city":"Eluru","area":"Eluru","am_location_id":"RJM","state_id":2,"city_id":"543"}
+{"_id":"610fba183aaf3b5d357fe20b","state":"Punjab","city":"Abohar","area":"Abohar","am_location_id":"LDY","state_id":28,"city_id":"636"}
+{"_id":"610fba183aaf3b5d357fe20c","state":"Andhra Pradesh","city":"Jangareddigudem","area":"Jangareddigudem","am_location_id":"KDA","state_id":2,"city_id":"544"}
+{"_id":"610fba183aaf3b5d357fe20d","state":"Andhra Pradesh","city":"Gudivada","area":"Gudivada","am_location_id":"VIY","state_id":2,"city_id":"545"}
+{"_id":"610fba183aaf3b5d357fe20e","state":"Andhra Pradesh","city":"Piduguralla","area":"Piduguralla","am_location_id":"GNT","state_id":2,"city_id":"546"}
+{"_id":"610fba183aaf3b5d357fe20f","state":"Andhra Pradesh","city":"Vinukonda","area":"Vinukonda","am_location_id":"AWN","state_id":2,"city_id":"547"}
+{"_id":"610fba183aaf3b5d357fe210","state":"Andhra Pradesh","city":"Ongole","area":"Ongole","am_location_id":"ONL","state_id":2,"city_id":"548"}
+{"_id":"610fba183aaf3b5d357fe211","state":"Telangana","city":"Kodad","area":"Kodad","am_location_id":"MHB","state_id":32,"city_id":"549"}
+{"_id":"610fba183aaf3b5d357fe212","state":"Andhra Pradesh","city":"Markapur","area":"Markapur","am_location_id":"KDA","state_id":2,"city_id":"550"}
+{"_id":"610fba183aaf3b5d357fe213","state":"Telangana","city":"Sathupally","area":"Sathupally","am_location_id":"KMM","state_id":32,"city_id":"551"}
+{"_id":"610fba183aaf3b5d357fe214","state":"Telangana","city":"Bhadrachalam","area":"Bhadrachalam","am_location_id":"MHB","state_id":32,"city_id":"552"}
+{"_id":"610fba183aaf3b5d357fe215","state":"Telangana","city":"Siddipet","area":"Siddipet","am_location_id":"PAL","state_id":32,"city_id":"553"}
+{"_id":"610fba183aaf3b5d357fe216","state":"Andhra Pradesh","city":"Bodasakurru","area":"Bodasakurru","am_location_id":"KDA","state_id":2,"city_id":"554"}
+{"_id":"610fba183aaf3b5d357fe217","state":"Telangana","city":"Jogipet","area":"Jogipet","am_location_id":"MHB","state_id":32,"city_id":"555"}
+{"_id":"610fba183aaf3b5d357fe218","state":"Telangana","city":"Parigi","area":"Parigi","am_location_id":"AWN","state_id":32,"city_id":"556"}
+{"_id":"610fba183aaf3b5d357fe219","state":"Telangana","city":"Tandur","area":"Tandur","am_location_id":"AWN","state_id":32,"city_id":"557"}
+{"_id":"610fba183aaf3b5d357fe21a","state":"Telangana","city":"Sadasivpet","area":"Sadasivpet","am_location_id":"MHB","state_id":32,"city_id":"558"}
+{"_id":"610fba183aaf3b5d357fe21b","state":"Telangana","city":"Erragadda","area":"Erragadda","am_location_id":"MHB","state_id":32,"city_id":"559"}
+{"_id":"610fba183aaf3b5d357fe21c","state":"Andhra Pradesh","city":"Burugupalli","area":"Burugupalli","am_location_id":"KDA","state_id":2,"city_id":"560"}
+{"_id":"610fba183aaf3b5d357fe21d","state":"Telangana","city":"Hanamkonda","area":"Hanamkonda","am_location_id":"AWY","state_id":32,"city_id":"561"}
+{"_id":"610fba183aaf3b5d357fe21e","state":"Telangana","city":"Jagtial","area":"Jagityal","am_location_id":"AWY","state_id":32,"city_id":"562"}
+{"_id":"610fba183aaf3b5d357fe21f","state":"Telangana","city":"Patancheru","area":"Patancheru","am_location_id":"PAL","state_id":32,"city_id":"563"}
+{"_id":"610fba183aaf3b5d357fe220","state":"Chhattisgarh","city":"Danthewada","area":"Danthewada","am_location_id":"RAP","state_id":7,"city_id":"564"}
+{"_id":"610fba183aaf3b5d357fe221","state":"Kerala","city":"Kanhangad","area":"Kanhangad","am_location_id":"KLA","state_id":18,"city_id":"566"}
+{"_id":"610fba183aaf3b5d357fe222","state":"Tamil Nadu","city":"Nagercoil","area":"Nagercoil","am_location_id":"TRN","state_id":31,"city_id":"567"}
+{"_id":"610fba183aaf3b5d357fe223","state":"Madhya Pradesh","city":"Waidhan","area":"Waidhan","am_location_id":"CHI","state_id":20,"city_id":"569"}
+{"_id":"610fba183aaf3b5d357fe224","state":"West Bengal","city":"Bankura","area":"Bankura","am_location_id":"HGY","state_id":36,"city_id":"570"}
+{"_id":"610fba183aaf3b5d357fe225","state":"West Bengal","city":"Uttar Dinajpur","area":"Uttar Dinajpur","am_location_id":"HGY","state_id":36,"city_id":"571"}
+{"_id":"610fba183aaf3b5d357fe226","state":"Bihar","city":"Raxaul","area":"Raxaul","am_location_id":"BGS","state_id":5,"city_id":"572"}
+{"_id":"610fba183aaf3b5d357fe227","state":"Bihar","city":"Sheikhpura","area":"Sheikhpura","am_location_id":"BGS","state_id":5,"city_id":"573"}
+{"_id":"610fba183aaf3b5d357fe228","state":"Bihar","city":"Sasaram","area":"Sasaram","am_location_id":"BGS","state_id":5,"city_id":"574"}
+{"_id":"610fba183aaf3b5d357fe229","state":"Bihar","city":"Hajipur","area":"Hajipur","am_location_id":"BGS","state_id":5,"city_id":"575"}
+{"_id":"610fba183aaf3b5d357fe22a","state":"Uttar Pradesh","city":"Bhimnagar","area":"Bhimnagar","am_location_id":"ALY","state_id":34,"city_id":"577"}
+{"_id":"610fba183aaf3b5d357fe22b","state":"Karnataka","city":"Sirsi","area":"Sirsi","am_location_id":"DVN","state_id":17,"city_id":"578"}
+{"_id":"610fba183aaf3b5d357fe22c","state":"Maharashtra","city":"Shrirampur","area":"Shrirampur","am_location_id":"NSH","state_id":21,"city_id":"579"}
+{"_id":"610fba183aaf3b5d357fe22d","state":"Telangana","city":"Laxminagar","area":"Laxminagar","am_location_id":"MHB","state_id":32,"city_id":"580"}
+{"_id":"610fba183aaf3b5d357fe22e","state":"Telangana","city":"Jangaon","area":"Jangaon","am_location_id":"AWY","state_id":32,"city_id":"581"}
+{"_id":"610fba183aaf3b5d357fe22f","state":"Telangana","city":"Zaheerabad","area":"Zaheerabad","am_location_id":"AWN","state_id":32,"city_id":"582"}
+{"_id":"610fba183aaf3b5d357fe230","state":"Telangana","city":"Mominpet","area":"Mominpet","am_location_id":"MHB","state_id":32,"city_id":"583"}
+{"_id":"610fba183aaf3b5d357fe231","state":"Telangana","city":"Narayanpet","area":"Narayanpet","am_location_id":"MHB","state_id":32,"city_id":"584"}
+{"_id":"610fba183aaf3b5d357fe232","state":"Gujarat","city":"Patan","area":"Patan","am_location_id":"AHD","state_id":12,"city_id":"586"}
+{"_id":"610fba183aaf3b5d357fe233","state":"Uttar Pradesh","city":"Ghazipur","area":"Ghazipur","am_location_id":"ALY","state_id":34,"city_id":"587"}
+{"_id":"610fba183aaf3b5d357fe234","state":"Haryana","city":"Mewat","area":"Mewat","am_location_id":"DEL","state_id":13,"city_id":"588"}
+{"_id":"610fba183aaf3b5d357fe235","state":"Andhra Pradesh","city":"Chirala","area":"Chirala","am_location_id":"ONL","state_id":2,"city_id":"589"}
+{"_id":"610fba183aaf3b5d357fe236","state":"Telangana","city":"Suryapet","area":"Suryapet","am_location_id":"KMM","state_id":32,"city_id":"590"}
+{"_id":"610fba183aaf3b5d357fe237","state":"Andhra Pradesh","city":"Narsapur","area":"Narsapur","am_location_id":"KDA","state_id":2,"city_id":"591"}
+{"_id":"610fba183aaf3b5d357fe238","state":"Jharkhand","city":"Ramgarh","area":"Ramgarh","am_location_id":"RAL","state_id":16,"city_id":"592"}
+{"_id":"610fba183aaf3b5d357fe239","state":"Jharkhand","city":"Gumla","area":"Gumla","am_location_id":"RAL","state_id":16,"city_id":"593"}
+{"_id":"610fba183aaf3b5d357fe23a","state":"West Bengal","city":"Barasat","area":"Barasat","am_location_id":"HGY","state_id":36,"city_id":"594"}
+{"_id":"610fba183aaf3b5d357fe23b","state":"West Bengal","city":"Berhampore","area":"Berhampore","am_location_id":"HGY","state_id":36,"city_id":"595"}
+{"_id":"610fba183aaf3b5d357fe23c","state":"Chhattisgarh","city":"Dhamtari","area":"Dhamtari","am_location_id":"RAP","state_id":7,"city_id":"596"}
+{"_id":"610fba183aaf3b5d357fe23d","state":"Himachal Pradesh","city":"Una","area":"Una","am_location_id":"BIL","state_id":14,"city_id":"597"}
+{"_id":"610fba183aaf3b5d357fe23e","state":"Rajasthan","city":"Nagaur","area":"Nagaur","am_location_id":"JAS","state_id":29,"city_id":"598"}
+{"_id":"610fba183aaf3b5d357fe23f","state":"Haryana","city":"Jagadhri","area":"Jagadhri","am_location_id":"KAY","state_id":13,"city_id":"599"}
+{"_id":"610fba183aaf3b5d357fe240","state":"Himachal Pradesh","city":"Palampur","area":"Palampur","am_location_id":"BIL","state_id":14,"city_id":"600"}
+{"_id":"610fba183aaf3b5d357fe241","state":"Punjab","city":"Fazilka","area":"Fazilka","am_location_id":"LDY","state_id":28,"city_id":"601"}
+{"_id":"610fba183aaf3b5d357fe242","state":"Orissa","city":"Bhadrak","area":"Bhadrak","am_location_id":"CTK","state_id":26,"city_id":"602"}
+{"_id":"610fba183aaf3b5d357fe243","state":"Orissa","city":"Orissa","area":"Orissa","am_location_id":"CTK","state_id":26,"city_id":"603"}
+{"_id":"610fba183aaf3b5d357fe244","state":"Orissa","city":"Puri","area":"Puri","am_location_id":"CTK","state_id":26,"city_id":"604"}
+{"_id":"610fba183aaf3b5d357fe245","state":"Rajasthan","city":"Banswara","area":"Banswara","am_location_id":"UDI","state_id":29,"city_id":"605"}
+{"_id":"610fba183aaf3b5d357fe246","state":"Rajasthan","city":"Baran","area":"Baran","am_location_id":"UDI","state_id":29,"city_id":"606"}
+{"_id":"610fba183aaf3b5d357fe247","state":"Rajasthan","city":"Dungarpur","area":"Dungarpur","am_location_id":"UDI","state_id":29,"city_id":"607"}
+{"_id":"610fba183aaf3b5d357fe248","state":"Rajasthan","city":"Rajsamand","area":"Rajsamand","am_location_id":"UDI","state_id":29,"city_id":"608"}
+{"_id":"610fba183aaf3b5d357fe249","state":"Rajasthan","city":"Sawai Madhopur","area":"Sawai Madhopur","am_location_id":"JPR","state_id":29,"city_id":"609"}
+{"_id":"610fba183aaf3b5d357fe24a","state":"Rajasthan","city":"Pali","area":"Pali","am_location_id":"JAS","state_id":29,"city_id":"610"}
+{"_id":"610fba183aaf3b5d357fe24b","state":"Bihar","city":"Saharsa","area":"Saharsa","am_location_id":"BGS","state_id":5,"city_id":"611"}
+{"_id":"610fba183aaf3b5d357fe24c","state":"Gujarat","city":"Kutch","area":"Kutch","am_location_id":"SBR","state_id":12,"city_id":"612"}
+{"_id":"610fba183aaf3b5d357fe24d","state":"Andhra Pradesh","city":"Ravulpalem","area":"Ravulpalem","am_location_id":"KDA","state_id":2,"city_id":"613"}
+{"_id":"610fba183aaf3b5d357fe24e","state":"Uttar Pradesh","city":"Hapur","area":"Hapur","am_location_id":"HAP","state_id":34,"city_id":"614"}
+{"_id":"610fba183aaf3b5d357fe24f","state":"Assam","city":"Bongaigaon","area":"Bongaigaon","am_location_id":"GAL","state_id":4,"city_id":"615"}
+{"_id":"610fba183aaf3b5d357fe250","state":"Uttar Pradesh","city":"Sitapur","area":"Sitapur","am_location_id":"ALY","state_id":34,"city_id":"616"}
+{"_id":"610fba183aaf3b5d357fe251","state":"Haryana","city":"Ganaur","area":"Ganaur","am_location_id":"KAY","state_id":13,"city_id":"617"}
+{"_id":"610fba183aaf3b5d357fe252","state":"Chhattisgarh","city":"Mahasamund","area":"Mahasamund","am_location_id":"RAP","state_id":7,"city_id":"618"}
+{"_id":"610fba183aaf3b5d357fe253","state":"Karnataka","city":"Honavar","area":"Honavar","am_location_id":"HBM","state_id":17,"city_id":"619"}
+{"_id":"610fba183aaf3b5d357fe254","state":"Karnataka","city":"Murudeshwara","area":"Murudeshwara","am_location_id":"HBM","state_id":17,"city_id":"620"}
+{"_id":"610fba183aaf3b5d357fe255","state":"Uttar Pradesh","city":"Ballia","area":"Ballia","am_location_id":"ALY","state_id":34,"city_id":"621"}
+{"_id":"610fba183aaf3b5d357fe256","state":"Bihar","city":"Dehri","area":"Dehri","am_location_id":"BGS","state_id":5,"city_id":"622"}
+{"_id":"610fba183aaf3b5d357fe257","state":"Uttar Pradesh","city":"Pilibhit","area":"Pilibhit","am_location_id":"ALY","state_id":34,"city_id":"623"}
+{"_id":"610fba183aaf3b5d357fe258","state":"West Bengal","city":"Bagdogra","area":"Bagdogra","am_location_id":"HGY","state_id":36,"city_id":"624"}
+{"_id":"610fba183aaf3b5d357fe259","state":"Bihar","city":"Darbhanga","area":"Darbhanga","am_location_id":"BGS","state_id":5,"city_id":"625"}
+{"_id":"610fba183aaf3b5d357fe25a","state":"Andhra Pradesh","city":"Madanapalle","area":"Madanapalle","am_location_id":"KDA","state_id":2,"city_id":"626"}
+{"_id":"610fba183aaf3b5d357fe25b","state":"Rajasthan","city":"Hindaun","area":"Hindaun","am_location_id":"JPR","state_id":29,"city_id":"627"}
+{"_id":"610fba183aaf3b5d357fe25c","state":"Rajasthan","city":"Tonk","area":"Tonk","am_location_id":"JPR","state_id":29,"city_id":"628"}
+{"_id":"610fba183aaf3b5d357fe25d","state":"Karnataka","city":"Gangawati","area":"Gangawati","am_location_id":"HBM","state_id":17,"city_id":"629"}
+{"_id":"610fba183aaf3b5d357fe25e","state":"Karnataka","city":"Tiptur","area":"Tiptur","am_location_id":"BGR","state_id":17,"city_id":"630"}
+{"_id":"610fba183aaf3b5d357fe25f","state":"Karnataka","city":"Karwar","area":"Karwar","am_location_id":"HBM","state_id":17,"city_id":"631"}
+{"_id":"610fba183aaf3b5d357fe260","state":"Karnataka","city":"Sindhanur","area":"Sindhanur","am_location_id":"HOP","state_id":17,"city_id":"632"}
+{"_id":"610fba183aaf3b5d357fe261","state":"Tamil Nadu","city":"Sivakasi","area":"Sivakasi","am_location_id":"MDA","state_id":31,"city_id":"633"}
+{"_id":"610fba183aaf3b5d357fe262","state":"Telangana","city":"Wanaparthy","area":"Wanaparthy","am_location_id":"MHB","state_id":32,"city_id":"634"}
+{"_id":"610fba183aaf3b5d357fe263","state":"Himachal Pradesh","city":"Sirmaur","area":"Sirmaur","am_location_id":"BIL","state_id":14,"city_id":"637"}
+{"_id":"610fba183aaf3b5d357fe264","state":"Orissa","city":"Kandhamal","area":"Kandhamal","am_location_id":"CTK","state_id":26,"city_id":"639"}
+{"_id":"610fba183aaf3b5d357fe265","state":"Tamil Nadu","city":"Karaikal","area":"Karaikal","am_location_id":"PON","state_id":31,"city_id":"640"}
+{"_id":"610fba183aaf3b5d357fe266","state":"Rajasthan","city":"Dausa","area":"Dausa","am_location_id":"JPR","state_id":29,"city_id":"641"}
+{"_id":"610fba183aaf3b5d357fe267","state":"Orissa","city":"Naupada","area":"Naupada","am_location_id":"CTK","state_id":26,"city_id":"642"}
+{"_id":"610fba183aaf3b5d357fe268","state":"Gujarat","city":"Dahod","area":"Dahod","am_location_id":"SBR","state_id":12,"city_id":"643"}
+{"_id":"610fba183aaf3b5d357fe269","state":"West Bengal","city":"Rajganj","area":"Rajganj","am_location_id":"DUR","state_id":36,"city_id":"644"}
+{"_id":"610fba183aaf3b5d357fe26a","state":"Andhra Pradesh","city":"Tenali","area":"Tenali","am_location_id":"GNT","state_id":2,"city_id":"645"}
+{"_id":"610fba183aaf3b5d357fe26b","state":"Andhra Pradesh","city":"Tanuku","area":"Tanuku","am_location_id":"RJM","state_id":2,"city_id":"646"}
+{"_id":"610fba183aaf3b5d357fe26c","state":"Andhra Pradesh","city":"Palakollu","area":"Palakollu","am_location_id":"RJM","state_id":2,"city_id":"647"}
+{"_id":"610fba183aaf3b5d357fe26d","state":"Bihar","city":" Aurangabad","area":" Aurangabad","am_location_id":"ARB","state_id":5,"city_id":"648"}
+{"_id":"610fba183aaf3b5d357fe26e","state":"Tamil Nadu","city":"Tiruchirapalli","area":"Tiruchirapalli","am_location_id":"ATW","state_id":31,"city_id":"649"}
+{"_id":"610fba183aaf3b5d357fe26f","state":"Orissa","city":"Jajpur","area":"Jajpur","am_location_id":"CTK","state_id":26,"city_id":"650"}
+{"_id":"610fba183aaf3b5d357fe270","state":"Andhra Pradesh","city":"RC Puram","area":"RC Puram","am_location_id":"KDA","state_id":2,"city_id":"651"}
+{"_id":"610fba183aaf3b5d357fe271","state":"Bihar","city":"Jamui","area":"Jamui","am_location_id":"BGS","state_id":5,"city_id":"652"}
+{"_id":"610fba183aaf3b5d357fe272","state":"Uttar Pradesh","city":"Chitrakoot","area":"Chitrakoot","am_location_id":"AKY","state_id":34,"city_id":"653"}
+{"_id":"610fba183aaf3b5d357fe273","state":"Uttar Pradesh","city":"Orai","area":"Orai","am_location_id":"AKY","state_id":34,"city_id":"654"}
+{"_id":"610fba183aaf3b5d357fe274","state":"Chhattisgarh","city":"Rajnandgaon","area":"Rajnandgaon","am_location_id":"RAP","state_id":7,"city_id":"655"}
+{"_id":"610fba183aaf3b5d357fe275","state":"Uttar Pradesh","city":"Lalitpur","area":"Lalitpur","am_location_id":"AKY","state_id":34,"city_id":"656"}
+{"_id":"610fba183aaf3b5d357fe276","state":"Himachal Pradesh","city":"Kinnaur","area":"Kinnaur","am_location_id":"BIL","state_id":14,"city_id":"657"}
+{"_id":"610fba183aaf3b5d357fe277","state":"Gujarat","city":"Junagadh","area":"Junagadh","am_location_id":"AHD","state_id":12,"city_id":"659"}
+{"_id":"610fba183aaf3b5d357fe278","state":"Gujarat","city":"Gujarat","area":"Gujarat","am_location_id":"SBR","state_id":12,"city_id":"660"}
+{"_id":"610fba183aaf3b5d357fe279","state":"Gujarat","city":"Godhra","area":"Godhra","am_location_id":"SBR","state_id":12,"city_id":"661"}
+{"_id":"610fba183aaf3b5d357fe27a","state":"Gujarat","city":"Palanpur","area":"Palanpur","am_location_id":"AHD","state_id":12,"city_id":"662"}
+{"_id":"610fba183aaf3b5d357fe27b","state":"Andhra Pradesh","city":"Andhra Pradesh","area":"Andhra Pradesh","am_location_id":"ANT","state_id":2,"city_id":"663"}
+{"_id":"610fba183aaf3b5d357fe27c","state":"Kerala","city":"Kerala","area":"Kerala","am_location_id":"AGM","state_id":18,"city_id":"664"}
+{"_id":"610fba183aaf3b5d357fe27d","state":"Tamil Nadu","city":"Tamil Nadu","area":"Tamil Nadu","am_location_id":"SAC","state_id":31,"city_id":"665"}
+{"_id":"610fba183aaf3b5d357fe27e","state":"Karnataka","city":"Karnataka","area":"Karnataka","am_location_id":"BGR","state_id":17,"city_id":"666"}
+{"_id":"610fba183aaf3b5d357fe27f","state":"Maharashtra","city":"Hingoli","area":"Hingoli","am_location_id":"ARB","state_id":21,"city_id":"667"}
+{"_id":"610fba183aaf3b5d357fe280","state":"Assam","city":"Nagaon","area":"Nagaon","am_location_id":"GAL","state_id":4,"city_id":"668"}
+{"_id":"610fba183aaf3b5d357fe281","state":"Bihar","city":"Samastipur","area":"Samastipur","am_location_id":"BGS","state_id":5,"city_id":"669"}
+{"_id":"610fba183aaf3b5d357fe282","state":"Assam","city":"Golaghat","area":"Golaghat","am_location_id":"GAL","state_id":4,"city_id":"670"}
+{"_id":"610fba183aaf3b5d357fe283","state":"Arunachal Pradesh","city":"West Siang","area":"West Siang","am_location_id":"HGY","state_id":3,"city_id":"671"}
+{"_id":"610fba183aaf3b5d357fe284","state":"Himachal Pradesh","city":"Damtal","area":"Damtal","am_location_id":"BIL","state_id":14,"city_id":"672"}
+{"_id":"610fba183aaf3b5d357fe285","state":"Himachal Pradesh","city":"Hamirpur","area":"Hamirpur","am_location_id":"BIL","state_id":14,"city_id":"673"}
+{"_id":"610fba183aaf3b5d357fe286","state":"Uttar Pradesh","city":"Hathras","area":"Hathras","am_location_id":"AGA","state_id":34,"city_id":"674"}
+{"_id":"610fba183aaf3b5d357fe287","state":"Uttar Pradesh","city":"Gonda","area":"Gonda","am_location_id":"ALY","state_id":34,"city_id":"675"}
+{"_id":"610fba183aaf3b5d357fe288","state":"Bihar","city":"Chapra","area":"Chapra","am_location_id":"BGS","state_id":5,"city_id":"676"}
+{"_id":"610fba183aaf3b5d357fe289","state":"Uttar Pradesh","city":"Auraiya","area":"Auraiya","am_location_id":"AKY","state_id":34,"city_id":"677"}
+{"_id":"610fba183aaf3b5d357fe28a","state":"Rajasthan","city":"Barmer","area":"Barmer","am_location_id":"JAS","state_id":29,"city_id":"678"}
+{"_id":"610fba183aaf3b5d357fe28b","state":"Jammu and Kashmir","city":"Udhampur","area":"Udhampur","am_location_id":"JMY","state_id":15,"city_id":"679"}
+{"_id":"610fba183aaf3b5d357fe28c","state":"Rajasthan","city":"Churu","area":"Churu","am_location_id":"BKY","state_id":29,"city_id":"680"}
+{"_id":"610fba183aaf3b5d357fe28d","state":"Madhya Pradesh","city":"Madhya Pradesh","area":"Madhya Pradesh","am_location_id":"IAM","state_id":20,"city_id":"681"}
+{"_id":"610fba183aaf3b5d357fe28e","state":"Gujarat","city":"Sabarkantha","area":"Sabarkantha","am_location_id":"AHD","state_id":12,"city_id":"682"}
+{"_id":"610fba183aaf3b5d357fe28f","state":"Punjab","city":"Taran","area":"Taran","am_location_id":"ASA","state_id":28,"city_id":"683"}
+{"_id":"610fba183aaf3b5d357fe290","state":"Karnataka","city":"Krishnarajpet","area":"Krishnarajpet","am_location_id":"BGR","state_id":17,"city_id":"684"}
+{"_id":"610fba183aaf3b5d357fe291","state":"Delhi","city":"New Delhi","area":"North West Delhi","am_location_id":"ANY","state_id":10,"city_id":""}
+{"_id":"610fba183aaf3b5d357fe292","state":"Delhi","city":"New Delhi","area":"South West Delhi","am_location_id":"ANY","state_id":10,"city_id":"53"}
+{"_id":"610fba183aaf3b5d357fe293","state":"Kerala","city":"Attingal","area":"Attingal","am_location_id":"KLM","state_id":18,"city_id":"723"}
+{"_id":"610fba183aaf3b5d357fe294","state":"West Bengal","city":"Kolkata","area":"North Kolkata","am_location_id":"HGY","state_id":36,"city_id":"360"}
+{"_id":"610fba183aaf3b5d357fe295","state":"West Bengal","city":"Kolkata","area":"South Kolkata","am_location_id":"HGY","state_id":36,"city_id":"360"}
+{"_id":"610fba183aaf3b5d357fe296","state":"West Bengal","city":"Kolkata","area":"Central Kolkata","am_location_id":"HGY","state_id":36,"city_id":"360"}
+{"_id":"610fba183aaf3b5d357fe297","state":"West Bengal","city":"Kolkata","area":"East Kolkata","am_location_id":"HGY","state_id":36,"city_id":"360"}
+{"_id":"610fba183aaf3b5d357fe298","state":"Karnataka","city":"Bangalore","area":"Bangalore North & East","am_location_id":"BGR","state_id":17,"city_id":"118"}
+{"_id":"610fba183aaf3b5d357fe299","state":"Karnataka","city":"Bangalore","area":"Bangalore West","am_location_id":"BGR","state_id":17,"city_id":"118"}
+{"_id":"610fba183aaf3b5d357fe29a","state":"Karnataka","city":"Bangalore","area":"Bangalore South West","am_location_id":"BGR","state_id":17,"city_id":"118"}
+{"_id":"610fba183aaf3b5d357fe29b","state":"Karnataka","city":"Bangalore","area":"Bangalore South","am_location_id":"BGR","state_id":17,"city_id":"118"}
+{"_id":"610fba183aaf3b5d357fe29c","state":"West Bengal","city":"Kolkata","area":"Hooghly","am_location_id":"HGY","state_id":36,"city_id":"360"}
+{"_id":"610fba183aaf3b5d357fe29d","state":"Maharashtra","city":"Pune","area":"North Pune","am_location_id":"PUL","state_id":21,"city_id":"209"}
+{"_id":"610fba183aaf3b5d357fe29e","state":"Maharashtra","city":"Pune","area":"South Pune","am_location_id":"PUL","state_id":21,"city_id":"209"}
+{"_id":"610fba183aaf3b5d357fe29f","state":"Maharashtra","city":"Pune","area":"East Pune","am_location_id":"PUL","state_id":21,"city_id":"209"}
+{"_id":"610fba183aaf3b5d357fe2a0","state":"Maharashtra","city":"Pune","area":"West Pune","am_location_id":"PUL","state_id":21,"city_id":"209"}
+{"_id":"610fba183aaf3b5d357fe2a1","state":"Maharashtra","city":"Pune","area":"Central Pune","am_location_id":"PUL","state_id":21,"city_id":"209"}
+{"_id":"610fba183aaf3b5d357fe2a2","state":"Gujarat","city":"Visnagar","area":"Visnagar","am_location_id":"SBR","state_id":12,"city_id":"728"}
+{"_id":"610fba183aaf3b5d357fe2a3","state":"Maharashtra","city":"Mumbai","area":"Borivali and Beyond","am_location_id":"RTA","state_id":21,"city_id":"203"}
+{"_id":"610fba183aaf3b5d357fe2a4","state":"Maharashtra","city":"Thane","area":"Dombivli and Beyond","am_location_id":"RTA","state_id":21,"city_id":"200"}
+{"_id":"610fba183aaf3b5d357fe2a5","state":"Uttar Pradesh","city":"Raebareli","area":"Raebareli","am_location_id":"AGA","state_id":34,"city_id":"729"}
+{"_id":"610fba183aaf3b5d357fe2a6","state":"Assam","city":"Dibrugarh","area":"Dibrugarh","am_location_id":"GAL","state_id":4,"city_id":"730"}
+{"_id":"610fba183aaf3b5d357fe2a7","state":"Rajasthan","city":"Sri Ganganagar","area":"Sri Ganganagar","am_location_id":"BKY","state_id":29,"city_id":"731"}
+{"_id":"610fba183aaf3b5d357fe2a8","state":"Kerala","city":"Thiruvalla","area":"Thiruvalla","am_location_id":"KLA","state_id":18,"city_id":"732"}
+{"_id":"610fba183aaf3b5d357fe2a9","state":"Haryana","city":"Manesar","area":"Manesar","am_location_id":"DEL","state_id":13,"city_id":"733"}
+{"_id":"610fba183aaf3b5d357fe2aa","state":"Uttar Pradesh","city":"Shamli","area":"Shamli","am_location_id":"AGA","state_id":34,"city_id":"734"}
+{"_id":"610fba183aaf3b5d357fe2ab","state":"Uttar Pradesh","city":"Powayan","area":"Powayan","am_location_id":"ALY","state_id":34,"city_id":"735"}
+{"_id":"610fba183aaf3b5d357fe2ac","state":"Uttar Pradesh","city":"Tilhar","area":"Tilhar","am_location_id":"ALY","state_id":34,"city_id":"736"}
+{"_id":"610fba183aaf3b5d357fe2ad","state":"West Bengal","city":"Jalpaiguri","area":"Jalpaiguri","am_location_id":"HGY","state_id":36,"city_id":"687"}
+{"_id":"610fba183aaf3b5d357fe2ae","state":"West Bengal","city":"Cooch Behar","area":"Cooch Behar","am_location_id":"HGY","state_id":36,"city_id":"685"}
+{"_id":"610fba183aaf3b5d357fe2af","state":"Punjab","city":"Lalru","area":"Lalru","am_location_id":"ASA","state_id":28,"city_id":"688"}
+{"_id":"610fba183aaf3b5d357fe2b0","state":"Uttar Pradesh","city":"Halduchaur","area":"Halduchaur","am_location_id":"ALY","state_id":34,"city_id":"689"}
+{"_id":"610fba183aaf3b5d357fe2b1","state":"Uttar Pradesh","city":"Mau","area":"Mau","am_location_id":"ALY","state_id":34,"city_id":"690"}
+{"_id":"610fba183aaf3b5d357fe2b2","state":"Uttar Pradesh","city":"Anpara","area":"Anpara","am_location_id":"ALY","state_id":34,"city_id":"691"}
+{"_id":"610fba183aaf3b5d357fe2b3","state":"Uttarakhand","city":"Kotdwara","area":"Kotdwara","am_location_id":"SYM","state_id":35,"city_id":"692"}
+{"_id":"610fba183aaf3b5d357fe2b4","state":"Uttar Pradesh","city":"Banda","area":"Banda","am_location_id":"AKY","state_id":34,"city_id":"693"}
+{"_id":"610fba183aaf3b5d357fe2b5","state":"Uttar Pradesh","city":"Bijnor","area":"Bijnor","am_location_id":"SYM","state_id":34,"city_id":"694"}
+{"_id":"610fba183aaf3b5d357fe2b6","state":"Rajasthan","city":"Bundi","area":"Bundi","am_location_id":"KTA","state_id":29,"city_id":"695"}
+{"_id":"610fba183aaf3b5d357fe2b7","state":"Jharkhand","city":"Chatra","area":"Chatra","am_location_id":"RAL","state_id":16,"city_id":"696"}
+{"_id":"610fba183aaf3b5d357fe2b8","state":"Bihar","city":"Supaul","area":"Supaul","am_location_id":"BGS","state_id":5,"city_id":"697"}
+{"_id":"610fba183aaf3b5d357fe2b9","state":"Gujarat","city":"Kheda","area":"Kheda","am_location_id":"AHD","state_id":12,"city_id":"698"}
+{"_id":"610fba183aaf3b5d357fe2ba","state":"Bihar","city":"Buxar","area":"Buxar","am_location_id":"BGS","state_id":5,"city_id":"699"}
+{"_id":"610fba183aaf3b5d357fe2bb","state":"Maharashtra","city":"Nandurbar","area":"Nandurbar","am_location_id":"ARB","state_id":21,"city_id":"700"}
+{"_id":"610fba183aaf3b5d357fe2bc","state":"Rajasthan","city":"Jalore","area":"Jalore","am_location_id":"JAS","state_id":29,"city_id":"701"}
+{"_id":"610fba183aaf3b5d357fe2bd","state":"Jharkhand","city":"Lohardaga","area":"Lohardaga","am_location_id":"RAL","state_id":16,"city_id":"702"}
+{"_id":"610fba183aaf3b5d357fe2be","state":"Punjab","city":"Mukstar","area":"Mukstar","am_location_id":"ASA","state_id":28,"city_id":"703"}
+{"_id":"610fba183aaf3b5d357fe2bf","state":"Bihar","city":"Khagaria","area":"Khagaria","am_location_id":"BGS","state_id":5,"city_id":"704"}
+{"_id":"610fba183aaf3b5d357fe2c0","state":"Assam","city":"Hailakandi","area":"Hailakandi","am_location_id":"GAL","state_id":4,"city_id":"705"}
+{"_id":"610fba183aaf3b5d357fe2c1","state":"Goa","city":"Calangute","area":"Calangute","am_location_id":"RTA","state_id":11,"city_id":"706"}
+{"_id":"610fba183aaf3b5d357fe2c2","state":"Bihar","city":"Madhepura","area":"Madhepura","am_location_id":"BGS","state_id":5,"city_id":"707"}
+{"_id":"610fba183aaf3b5d357fe2c3","state":"Chhattisgarh","city":"Kanker","area":"Kanker","am_location_id":"RAP","state_id":7,"city_id":"708"}
+{"_id":"610fba183aaf3b5d357fe2c4","state":"Gujarat","city":"Modasa","area":"Modasa","am_location_id":"AHD","state_id":12,"city_id":"709"}
+{"_id":"610fba183aaf3b5d357fe2c5","state":"Bihar","city":"Lakhisarai","area":"Lakhisarai","am_location_id":"BGS","state_id":5,"city_id":"710"}
+{"_id":"610fba183aaf3b5d357fe2c6","state":"Assam","city":"Kokrajhar","area":"Kokrajhar","am_location_id":"GAL","state_id":4,"city_id":"711"}
+{"_id":"610fba183aaf3b5d357fe2c7","state":"Goa","city":"Panaji","area":"Panaji","am_location_id":"RTA","state_id":11,"city_id":"712"}
+{"_id":"610fba183aaf3b5d357fe2c8","state":"Maharashtra","city":"Kankavli","area":"Kankavli","am_location_id":"RTA","state_id":21,"city_id":"713"}
+{"_id":"610fba183aaf3b5d357fe2c9","state":"Uttar Pradesh","city":"Sultanpur","area":"Sultanpur","am_location_id":"ALY","state_id":34,"city_id":"714"}
+{"_id":"610fba183aaf3b5d357fe2ca","state":"Bihar","city":"Karmanasha","area":"Karmanasha","am_location_id":"BGS","state_id":5,"city_id":"715"}
+{"_id":"610fba183aaf3b5d357fe2cb","state":"Sikkim","city":"Namchi","area":"Namchi","am_location_id":"HGY","state_id":30,"city_id":"716"}
+{"_id":"610fba183aaf3b5d357fe2cc","state":"Rajasthan","city":"Karauli","area":"Karauli","am_location_id":"JPR","state_id":29,"city_id":"717"}
+{"_id":"610fba183aaf3b5d357fe2cd","state":"Rajasthan","city":"Jaisalmer","area":"Jaisalmer","am_location_id":"JAS","state_id":29,"city_id":"718"}
+{"_id":"610fba183aaf3b5d357fe2ce","state":"Assam","city":"Mangaldoi","area":"Mangaldoi","am_location_id":"GAL","state_id":4,"city_id":"719"}
+{"_id":"610fba183aaf3b5d357fe2cf","state":"Bihar","city":"Siwan","area":"Siwan","am_location_id":"BGS","state_id":5,"city_id":"720"}
+{"_id":"610fba183aaf3b5d357fe2d0","state":"Maharashtra","city":"Sindhudurg","area":"Sindhudurg","am_location_id":"RTA","state_id":21,"city_id":"721"}
+{"_id":"610fba183aaf3b5d357fe2d1","state":"Uttar Pradesh","city":"Mahoba","area":"Mahoba","am_location_id":"AGA","state_id":34,"city_id":"722"}
+{"_id":"610fba183aaf3b5d357fe2d2","state":"Uttar Pradesh","city":"Basti","area":"Basti","am_location_id":"ALY","state_id":34,"city_id":"724"}
+{"_id":"610fba183aaf3b5d357fe2d3","state":"Bihar","city":"Arrah","area":"Arrah","am_location_id":"BGS","state_id":5,"city_id":"725"}
+{"_id":"610fba183aaf3b5d357fe2d4","state":"Uttar Pradesh","city":"Rampur","area":"Rampur","am_location_id":"AGA","state_id":34,"city_id":"726"}
+{"_id":"610fba183aaf3b5d357fe2d5","state":"Jharkhand","city":"Jagarnathpur","area":"Jagarnathpur","am_location_id":"RAL","state_id":16,"city_id":"727"}
+{"_id":"610fba183aaf3b5d357fe2d6","state":"Punjab","city":"Jagraon","area":"Jagraon","am_location_id":"LDY","state_id":28,"city_id":"739"}
+{"_id":"610fba183aaf3b5d357fe2d7","state":"Punjab","city":"Machhiwara","area":"Machhiwara","am_location_id":"ASA","state_id":28,"city_id":"740"}
+{"_id":"610fba183aaf3b5d357fe2d8","state":"Punjab","city":"Raikot","area":"Raikot","am_location_id":"ASA","state_id":28,"city_id":"741"}
+{"_id":"610fba183aaf3b5d357fe2d9","state":"Punjab","city":"Samrala","area":"Samrala","am_location_id":"ASA","state_id":28,"city_id":"742"}
+{"_id":"610fba183aaf3b5d357fe2da","state":"Punjab","city":"Morinda","area":"Morinda","am_location_id":"ASA","state_id":28,"city_id":"743"}
+{"_id":"610fba183aaf3b5d357fe2db","state":"Punjab","city":"Jhanjeri","area":"Jhanjeri","am_location_id":"ASA","state_id":28,"city_id":"744"}
+{"_id":"610fba183aaf3b5d357fe2dc","state":"Punjab","city":"Mandi Gobindgarh","area":"Mandi Gobindgarh","am_location_id":"LDY","state_id":28,"city_id":"745"}
+{"_id":"610fba183aaf3b5d357fe2dd","state":"Uttar Pradesh","city":"Firozabad","area":"Firozabad","am_location_id":"AGA","state_id":34,"city_id":"746"}
+{"_id":"610fba183aaf3b5d357fe2de","state":"Chhattisgarh","city":"Durg","area":"Durg","am_location_id":"RAP","state_id":7,"city_id":"747"}
+{"_id":"610fba183aaf3b5d357fe2df","state":"Andhra Pradesh","city":"Amalapuram","area":"Amalapuram","am_location_id":"RJM","state_id":2,"city_id":"748"}
+{"_id":"610fba183aaf3b5d357fe2e0","state":"Tamil Nadu","city":"Chidambaram","area":"Chidambaram","am_location_id":"CBM","state_id":31,"city_id":"749"}
+{"_id":"610fba183aaf3b5d357fe2e1","state":"Maharashtra","city":"Pimpri-Chinchwad","area":"Pimpri-Chinchwad","am_location_id":"ARB","state_id":21,"city_id":"750"}
+{"_id":"610fba183aaf3b5d357fe2e2","state":"Tamil Nadu","city":"Udumalpet","area":"Udumalpet","am_location_id":"SAC","state_id":31,"city_id":"751"}
+{"_id":"610fba183aaf3b5d357fe2e3","state":"Kerala","city":"Wayanad","area":"Wayanad","am_location_id":"KLA","state_id":18,"city_id":"752"}
+{"_id":"610fba183aaf3b5d357fe2e4","state":"Madhya Pradesh","city":"Gairatganj","area":"Gairatganj","am_location_id":"IAM","state_id":20,"city_id":"753"}
+{"_id":"610fba183aaf3b5d357fe2e5","state":"Gujarat","city":"Deesa","area":"Deesa","am_location_id":"SBR","state_id":12,"city_id":"754"}
+{"_id":"610fba183aaf3b5d357fe2e6","state":"Rajasthan","city":"Beawar","area":"Beawar","am_location_id":"JPR","state_id":29,"city_id":"757"}
+{"_id":"610fba183aaf3b5d357fe2e7","state":"Uttar Pradesh","city":"Bhadohi","area":"Bhadohi","am_location_id":"AKY","state_id":34,"city_id":"758"}
+{"_id":"610fba183aaf3b5d357fe2e8","state":"Telangana","city":"Hyderabad","area":"New Hyderabad","am_location_id":"AWN","state_id":32,"city_id":"10"}
+{"_id":"610fba183aaf3b5d357fe2e9","state":"Telangana","city":"Hyderabad","area":"Rangareddy","am_location_id":"AWN","state_id":32,"city_id":"10"}
+{"_id":"610fba183aaf3b5d357fe2ea","state":"Telangana","city":"Hyderabad","area":"Serilingampalli","am_location_id":"AWN","state_id":32,"city_id":"10"}
+{"_id":"610fba183aaf3b5d357fe2eb","state":"Maharashtra","city":"Pune","area":"Rural Pune","am_location_id":"PUL","state_id":21,"city_id":"209"}
+{"_id":"610fba183aaf3b5d357fe2ec","state":"Maharashtra","city":"Thane","area":"Borivali and Beyond","am_location_id":"RTA","state_id":21,"city_id":"200"}
+{"_id":"610fba183aaf3b5d357fe2ed","state":"Bihar","city":"Durgawati","area":"Durgawati","am_location_id":"BGS","state_id":5,"city_id":"765"}
+{"_id":"610fba183aaf3b5d357fe2ee","state":"Bihar","city":"Gopalganj","area":"Gopalganj","am_location_id":"BGS","state_id":5,"city_id":"766"}
+{"_id":"610fba183aaf3b5d357fe2ef","state":"Uttar Pradesh","city":"sambhal","area":"sambhal","am_location_id":"AGA","state_id":34,"city_id":"767"}
+{"_id":"610fba183aaf3b5d357fe2f0","state":"Uttar Pradesh","city":"Budaun","area":"Budaun","am_location_id":"ALY","state_id":34,"city_id":"768"}
+{"_id":"610fba183aaf3b5d357fe2f1","state":"Orissa","city":"Ratnagiri-Odisha","area":"Ratnagiri-Odisha","am_location_id":"CTK","state_id":26,"city_id":"772"}
+{"_id":"610fba183aaf3b5d357fe2f2","state":"Maharashtra","city":"Aurangabad","area":"Aurangabad","am_location_id":"ARB","state_id":21,"city_id":"779"}
+{"_id":"610fba183aaf3b5d357fe2f3","state":"Madhya Pradesh","city":"Itarsi","area":"ITARSI","am_location_id":"BHP","state_id":20,"city_id":"778"}
+{"_id":"610fba183aaf3b5d357fe2f4","state":"Maharashtra","city":"Shirdi","area":"Shirdi","am_location_id":"ARB","state_id":21,"city_id":"777"}
+{"_id":"610fba183aaf3b5d357fe2f5","state":"Bihar","city":"Aurangabad (Bihar)","area":"Aurangabad (Bihar)","am_location_id":"PAT","state_id":5,"city_id":"780"}
+{"_id":"610fba183aaf3b5d357fe2f6","state":"Maharashtra","city":"Bhandara","area":"Bhandara","am_location_id":"SPL","state_id":21,"city_id":"782"}
+{"_id":"610fba183aaf3b5d357fe2f7","state":"Maharashtra","city":"Gadchiroli","area":"Gadchiroli","am_location_id":"NAM","state_id":21,"city_id":"783"}
+{"_id":"610fba183aaf3b5d357fe2f8","state":"Haryana","city":"Ballabgarh","area":"Mathura Road","am_location_id":"FRD","state_id":13,"city_id":"784"}
+{"_id":"610fba183aaf3b5d357fe2f9","state":"Punjab","city":"Phagwara","area":"New Patel Nagar","am_location_id":"LDY","state_id":28,"city_id":"785"}
+{"_id":"610fba183aaf3b5d357fe2fa","state":"Maharashtra","city":"Sangamner","area":"Sukewadi","am_location_id":"PUL","state_id":21,"city_id":"786"}
+{"_id":"610fba183aaf3b5d357fe2fb","state":"Maharashtra","city":"Malegaon","area":"Chandanpuri","am_location_id":"NSH","state_id":21,"city_id":"787"}
+{"_id":"610fba183aaf3b5d357fe2fc","state":"Maharashtra","city":"Malegaon","area":"Malegaon","am_location_id":"NSH","state_id":21,"city_id":"787"}
+{"_id":"610fba183aaf3b5d357fe2fd","state":"Maharashtra","city":"Sangamner","area":"Mangalapur","am_location_id":"PUL","state_id":21,"city_id":"786"}
+{"_id":"610fba183aaf3b5d357fe2fe","state":"Uttar Pradesh","city":"Deoria","area":"Deoria H.O","am_location_id":"ALY","state_id":34,"city_id":"789"}
+{"_id":"610fba183aaf3b5d357fe2ff","state":"Uttar Pradesh","city":"Azamgarh","area":"Azamgarh H O","am_location_id":"FBD","state_id":34,"city_id":"790"}
+{"_id":"610fba183aaf3b5d357fe300","state":"Uttar Pradesh","city":"Jaunpur","area":"G.P.O","am_location_id":"FBD","state_id":34,"city_id":"791"}
+{"_id":"610fba183aaf3b5d357fe301","state":"Uttarakhand","city":"Haridwar","area":"Bhel","am_location_id":"SYM","state_id":35,"city_id":"357"}
+{"_id":"610fba183aaf3b5d357fe302","state":"Uttarakhand","city":"Haridwar","area":"Jwalapur","am_location_id":"SYM","state_id":35,"city_id":"357"}
+{"_id":"610fba183aaf3b5d357fe303","state":"Uttarakhand","city":"Haridwar","area":"Arya Nagar","am_location_id":"SYM","state_id":35,"city_id":"357"}
+{"_id":"610fba183aaf3b5d357fe304","state":"Uttarakhand","city":"Haridwar","area":"Sharda Nagar","am_location_id":"SYM","state_id":35,"city_id":"357"}
+{"_id":"610fba183aaf3b5d357fe305","state":"Uttarakhand","city":"Haridwar","area":"Sultanpur","am_location_id":"SYM","state_id":35,"city_id":"357"}
+{"_id":"610fba183aaf3b5d357fe306","state":"Uttarakhand","city":"Haridwar","area":"BHEL Township","am_location_id":"SYM","state_id":35,"city_id":"357"}
+{"_id":"610fba183aaf3b5d357fe307","state":"Uttarakhand","city":"Haridwar","area":"Bahadarabad","am_location_id":"SYM","state_id":35,"city_id":"357"}
+{"_id":"610fba183aaf3b5d357fe308","state":"Uttarakhand","city":"Haridwar","area":"Naya Gaon","am_location_id":"SYM","state_id":35,"city_id":"357"}
+{"_id":"610fba183aaf3b5d357fe309","state":"Uttarakhand","city":"Haridwar","area":"Jagjeetpur","am_location_id":"SYM","state_id":35,"city_id":"357"}
+{"_id":"610fba183aaf3b5d357fe30a","state":"Uttarakhand","city":"Haridwar","area":"Salempur","am_location_id":"SYM","state_id":35,"city_id":"357"}
+{"_id":"610fba183aaf3b5d357fe30b","state":"Uttarakhand","city":"Haridwar","area":"Shivalik Nagar","am_location_id":"SYM","state_id":35,"city_id":"357"}
+{"_id":"610fba183aaf3b5d357fe30c","state":"Uttarakhand","city":"Haridwar","area":"Shivlok Colony","am_location_id":"SYM","state_id":35,"city_id":"357"}
+{"_id":"610fba183aaf3b5d357fe30d","state":"Uttarakhand","city":"Haridwar","area":"Kankhal","am_location_id":"SYM","state_id":35,"city_id":"357"}
+{"_id":"610fba183aaf3b5d357fe30e","state":"Uttarakhand","city":"Haridwar","area":"Ranipur","am_location_id":"SYM","state_id":35,"city_id":"357"}
+{"_id":"610fba183aaf3b5d357fe30f","state":"Uttarakhand","city":"Haridwar","area":"Bhoopatwala","am_location_id":"SYM","state_id":35,"city_id":"357"}
+{"_id":"610fba183aaf3b5d357fe310","state":"Uttarakhand","city":"Haridwar","area":"Motichur","am_location_id":"SYM","state_id":35,"city_id":"357"}
+{"_id":"610fba183aaf3b5d357fe311","state":"Uttarakhand","city":"Haridwar","area":"Vishwakalyan","am_location_id":"SYM","state_id":35,"city_id":"357"}
+{"_id":"610fba183aaf3b5d357fe312","state":"Uttarakhand","city":"Haridwar","area":"Laksar","am_location_id":"SYM","state_id":35,"city_id":"357"}
+{"_id":"610fba183aaf3b5d357fe313","state":"Uttarakhand","city":"Haridwar","area":"Aneki Hetmapur","am_location_id":"SYM","state_id":35,"city_id":"357"}
+{"_id":"610fba183aaf3b5d357fe314","state":"Uttarakhand","city":"Haridwar","area":"Subhash Nagar","am_location_id":"SYM","state_id":35,"city_id":"357"}
+{"_id":"610fba183aaf3b5d357fe315","state":"Uttarakhand","city":"Haridwar","area":"Bilkeshwar Colony","am_location_id":"SYM","state_id":35,"city_id":"357"}
+{"_id":"610fba183aaf3b5d357fe316","state":"Uttarakhand","city":"Haridwar","area":"Devpura","am_location_id":"SYM","state_id":35,"city_id":"357"}
+{"_id":"610fba183aaf3b5d357fe317","state":"Uttarakhand","city":"Haridwar","area":"Haripur","am_location_id":"SYM","state_id":35,"city_id":"357"}
+{"_id":"610fba183aaf3b5d357fe318","state":"Uttarakhand","city":"Haridwar","area":"Kharkhari","am_location_id":"SYM","state_id":35,"city_id":"357"}
+{"_id":"610fba183aaf3b5d357fe319","state":"Uttarakhand","city":"Haridwar","area":"Roshanabad","am_location_id":"SYM","state_id":35,"city_id":"357"}
+{"_id":"610fba183aaf3b5d357fe31a","state":"Uttarakhand","city":"Haridwar","area":"Sitapur","am_location_id":"SYM","state_id":35,"city_id":"357"}
+{"_id":"610fba183aaf3b5d357fe31b","state":"Uttarakhand","city":"Haridwar","area":"RK Puram Colony","am_location_id":"SYM","state_id":35,"city_id":"357"}
+{"_id":"610fba183aaf3b5d357fe31c","state":"Uttarakhand","city":"Haridwar","area":"Jamalpur Kalan","am_location_id":"SYM","state_id":35,"city_id":"357"}
+{"_id":"610fba183aaf3b5d357fe31d","state":"Uttarakhand","city":"Haridwar","area":"Panchayanpur","am_location_id":"SYM","state_id":35,"city_id":"357"}
+{"_id":"610fba183aaf3b5d357fe31e","state":"Telangana","city":"Secunderabad","area":"Trimulgherry","am_location_id":"PED","state_id":32,"city_id":"792"}

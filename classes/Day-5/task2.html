@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JSON</title>
+</head>
+<body>
+    <div id="json" >
+ 
+    </div>
+    <div>
+        <input type="text" id="name" />
+        <input type="number" id="age" />
+    </div>
+    <button id="add-btn" >add</button>
+    <script>
+        const json=document.getElementById('json');
+        const addBtn=document.getElementById('add-btn');
+        const name=document.getElementById('name');
+        const age=document.getElementById('age');
+        addBtn.addEventListener('click',()=>{
+            if(mode === 'add'){
+                const value={
+                name:name.value,
+                age:age.value
+            };
+            arr.push(value);
+            console.log(arr);
+            } else{
+                arr[editId]['name']=name.value;
+                arr[editId]['age']=age.value;
+                mode='add';
+                editId=null;
+            }
+            loadarr();
+        })
+        const arr=[{
+            name:"datta",
+            age:20
+        },{
+            name:"sai",
+            age:21
+        }]
+ 
+        function deleteData(index){
+            arr.splice(index,1);
+            loadarr();
+        }
+ 
+        let mode='add';
+        let editId=null;
+ 
+        function editData(index){
+            name.value=arr[index]['name'];
+            age.value=arr[index]['age'];
+            mode='edit';
+            editId=index;
+        }
+ 
+        function loadarr(){
+            json.innerHTML='';
+            for(let i=0;i<arr.length;i++){
+            const ptag=document.createElement("p");
+            ptag.innerHTML='name is ' +arr[i]['name']+" age is "+arr[i]['age'] + " <button onClick='deleteData("+i+")' >delete</button>  <button onClick='editData("+i+")' >edit </button>  " ;
+            json.append(ptag)
+ 
+            // let str='<p> name is ' +arr[i]['name']+" age is "+arr[i]['age'] + "</p>";
+            // json.innerHTML += str;
+           }
+ 
+        }
+        loadarr();
+    </script>
+</body>
+</html>

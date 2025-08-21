@@ -1,0 +1,317 @@
+<head>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+  <!-- <link rel="stylesheet" href="./task.css"> -->
+   <style>
+      #employes_list_div{
+    /* background-color: rgb(13, 110, 253); */
+    /* color: rgb(255, 255, 255); */
+    border-radius: 12px;
+    padding-top: 1%;
+    padding-bottom: 1%;
+    font-size: large;
+    font-weight:400;
+    }
+   </style>
+</head>
+<div class="d-flex gap-5 bg.btn-primary center ms-5 " style="padding-left: 20%;">
+        <div>
+            <nav class="navbar navbar-expand-lg bg.navbar-light">
+            <!-- <h4 class="navbar-brand ms-5">LOGO</h4> -->
+             <img src="https://www.cartradetech.com/images/logo.png" alt="">
+        </div>
+        <div >
+            <ul class="navbar-nav d-flex">
+                <div class="d-flex gap-5">
+                    <li class="nav-item"><a href="" class="nav-link fs-5">HOME</a></li>
+            <li class="nav-item "><a href="" class="nav-link  fs-5">EMPLOYEES</a></li>
+            <li class="nav-item"><a href="" class="nav-link  fs-5">CONTACT US</a></li>
+                </div>
+            
+            </ul>
+        </div>
+        <div class="d-flex gap-5 ">
+            <button class="ms-5 btn btn-primary">sign in</button>
+            <button class=" btn btn-primary">sign up</button>
+        </div>
+    </nav>
+    </div>
+<div class="modal fade" id="addCityModal" tabindex="-1" aria-labelledby="addCityModalLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title" id="addCityModalLabel">Add EMPLOYEE DETAILS</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        <form id="addEmpForm">
+          <div class="mb-3">
+            EMPLOYEE NAME:<input type="text" class="form-control" id="e_name" placeholder="add employee name" required>
+          </div>
+          <div class="mb-3">
+            EMPLOYEE NUMBER:<input type="number" class="form-control" id="e_no" placeholder="add employee name" required>
+          </div>
+          <div class="mb-3">
+            DESIGNATION:<input type="text" class="form-control" id="designation" placeholder="Add designation" required>
+          </div>
+          <div class="mb-3">
+            HIRE-DATE:<input type="date" class="form-control" id="h_date" placeholder="Add date" required>
+          </div>
+          <div class="mb-3">
+            EMAIL:<input type="email" class="form-control" id="email" placeholder="Add email" required>
+          </div>
+          <div class="mb-3">
+            <label class="form-label d-block">EXPERIENCE:</label>
+            <div class="form-check form-check-inline">
+                <input type="radio" class="form-check-input" name="experience" id="exp1" value="0-1 years" required>
+                <label class="form-check-label" for="exp1">0-1 years </label>
+            </div>
+            <div class="form-check form-check-inline">
+                <input type="radio" class="form-check-input" name="experience" id="exp2" value="2-5 years">
+                <label class="form-check-label" for="exp2">2-5 years</label>
+            </div>
+            <div class="form-check form-check-inline">
+                <input type="radio" class="form-check-input" name="experience" id="exp3" value="6+ years">
+                <label class="form-check-label" for="exp3">6+ years</label>
+            </div>
+          </div>
+        <div class="mb-3">
+            <label class="form-label d-block">SKILLS:</label>
+            <div class="form-check form-check-inline">
+                <input type="checkbox" class="form-check-input" name="skills" value="html" id="skill_html">
+                <label class="form-check-label" for="skill_html">HTML</label>
+            </div>
+            <div class="form-check form-check-inline">
+                <input type="checkbox" class="form-check-input" name="skills" value="css" id="skill_css">
+                <label class="form-check-label" for="skill_css">CSS</label>
+            </div>
+            <div class="form-check form-check-inline">
+                <input type="checkbox" class="form-check-input" name="skills" value="js" id="skill_js">
+                <label class="form-check-label" for="skill_js">JavaScript</label>
+            </div>
+            <div class="form-check form-check-inline">
+                <input type="checkbox" class="form-check-input" name="skills" value="php" id="skill_php">
+                <label class="form-check-label" for="skill_php">PHP</label>
+            </div>
+            <div class="form-check form-check-inline">
+                <input type="checkbox" class="form-check-input" name="skills" value="sql" id="skill_sql">
+                <label class="form-check-label" for="skill_sql">SQL</label>
+            </div>
+        </div>
+          <div class="mb-3">
+            State: <select id="state_dropdown" >
+              <option value="">--Select City--</option>
+              <option value="kakinada">kakinada</option>
+              <option value="los-angeles">Los Angeles</option>
+              <option value="mumbai">mumbai</option>
+              <option value="houston">Houston</option>
+            </select>
+          </div>
+        </form>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary "  data-bs-dismiss="modal">Cancel</button>
+        <button type="button" class="btn btn-primary" onclick="add_emp()">Save Employee details</button>
+      </div>
+    </div>
+  </div>
+</div>
+<div id="employes_list_div" class="mb-3"></div>
+
+<button type="button" class="btn btn-primary " style="width: 80%; margin:0% 9%; border-radius: 20px;" data-bs-toggle="modal" data-bs-target="#addCityModal">
+  Add Employee Details
+</button>
+ 
+<script>
+var EMP_DETAILS = [
+    {
+    "ename":"NAME",
+    "emp_no": "EMP NO.",
+    "designation": "DESIGNATION",
+    "hire_date":"HIRE-DATR",
+    "email":"EMAIL",
+    "experience":"EXPERIENCE",
+    "skills":"SKILLS",
+    "city": "CITY"
+  },
+  {
+    "ename":"likith",
+    "emp_no": 1001,
+    "designation": "developer",
+    "hire_date":"07/10/2025",
+    "email":"likith4444@gmail.com",
+    "experience":"0-1 years",
+    "skills":["html","js","php"],
+    "city":"kakinada",
+  },
+  {
+    "ename":"vishnu",
+    "emp_no": 1002,
+    "designation": "game developer",
+    "hire_date":"07/30/2024",
+    "email":"vishnu4444@gmail.com",
+    "experience":"2-5 years",
+    "skills":["css","js","php","sql"], 
+    "city":"mumbai",
+  },
+  {
+    "ename":"Satish",
+    "emp_no": 1003,
+    "designation": "manager",
+    "hire_date":"07/10/2010",
+    "email":"satish4444@gmail.com",
+    "experience":"15+ years experience",
+    "skills":["html","js","php","Ai","mySql","mongoDB"], 
+    "city":"kakinada",
+  }
+];
+function generate_list(){
+ 
+    document.getElementById("employes_list_div").innerHTML = "";
+
+    for( var i=0;i<EMP_DETAILS.length;i++){
+        var el = document.createElement('div');
+        el.style.display = 'flex ';
+        el.style.gap = '2%';
+        el.style.margin="1%"
+        el.style.alignItems = 'center';
+        // el.style.backgroundColor="rgb(13, 110, 253)"
+        var els1 = document.createElement("div");
+        els1.innerHTML = EMP_DETAILS[i]['ename'];
+        els1.style.width='10%';
+        var els2 = document.createElement("div");
+        els2.innerHTML = EMP_DETAILS[i]['emp_no'];
+        els2.style.width='10%';
+        var els3 = document.createElement("div");
+        els3.innerHTML = EMP_DETAILS[i]['designation'];
+        els3.style.width='10%';
+        var els4 = document.createElement("div");
+        els4.innerHTML = EMP_DETAILS[i]['hire_date'];
+        els4.style.width='10%';
+        var els5 = document.createElement("div");
+        els5.innerHTML = EMP_DETAILS[i]['email'];
+        els5.style.width='15%';
+        var els6 = document.createElement("div");
+        els6.innerHTML = EMP_DETAILS[i]['experience'];
+        els6.style.width='10%';
+        var els7 = document.createElement("div");
+        els7.innerHTML = EMP_DETAILS[i]['skills'];
+        els7.style.width='20%';
+        var els9 = document.createElement("div");
+        els9.innerHTML = EMP_DETAILS[i]['city'];
+        els9.style.width='5%';
+        var els8 = document.createElement("div");
+         els8.style.width='10%';
+         els8.innerHTML =` <input  class="btn btn-sm btn-warning me-1"  type="button" value="Edit" onclick="edit_emp(`+i+`)">
+            <input  class="btn btn-sm btn-danger"  type="button" value="delete" onclick="delete_emp(`+i+`)">`;
+        el.appendChild(els1);
+        el.appendChild(els2);
+        el.appendChild(els3);
+        el.appendChild(els4);
+        el.appendChild(els5);
+        el.appendChild(els6);
+        el.appendChild(els7);
+        el.appendChild(els9);
+        el.appendChild(els8);
+
+        document.getElementById("employes_list_div").appendChild( el );
+    }
+}
+
+
+function delete_emp(city_index){
+  EMP_DETAILS.splice(city_index,1);
+  generate_list();
+}
+ 
+function edit_emp(index) {
+
+  const employee = EMP_DETAILS[index];
+
+  const new_ename = prompt("Enter new employee name:", employee.ename);
+  const new_emp_no = prompt("Enter new employee number:", employee.emp_no);
+  const new_designation = prompt("Enter new designation:", employee.designation);
+  const new_hire_date = prompt("Enter new hire date (YYYY-MM-DD):", employee.hire_date);
+  const new_email = prompt("Enter new email:", employee.email);
+  if (new_email === null || !/^\S+@\S+\.\S+$/.test(new_email)) {
+    alert("Invalid email.");
+    return;
+  }
+  const new_experience = prompt("Enter experience (e.g. '0-1 years'):", employee.experience);
+  const new_skills = prompt("Enter comma-separated skills:", employee.skills.join(", "));
+  const new_city = prompt("Enter new email:", employee.city);
+
+  if (
+    new_ename &&
+    new_emp_no &&
+    new_designation &&
+    new_hire_date &&
+    new_email &&
+    new_experience &&
+    new_skills && new_city
+  ) {
+    EMP_DETAILS[index] = {
+      ename: new_ename,
+      emp_no: parseInt(new_emp_no),
+      designation: new_designation,
+      hire_date: new_hire_date,
+      email: new_email,
+      experience: new_experience,
+      skills: new_skills.split(",").map(skill => skill.trim()),
+      city: new_city
+    };
+
+    generate_list();
+  } else {
+    alert("Update cancelled or invalid input.");
+  }
+}
+
+ 
+function add_emp() {
+  const ename = document.getElementById("e_name").value.trim();
+  const emp_no = parseInt(document.getElementById("e_no").value.trim());
+  const designation = document.getElementById("designation").value.trim();
+  const hire_date = document.getElementById("h_date").value;
+  const email = document.getElementById("email").value.trim();
+  
+
+  // const experience = document.querySelector('input[name="experience"]:checked')?.value;
+  const city= document.getElementById("state_dropdown").value;
+
+
+  //Collect selected skills
+  const skillCheckboxes = document.querySelectorAll('input[name="skills"]:checked');
+  const skills = Array.from(skillCheckboxes).map(cb => cb.value);
+
+  if (!ename || !emp_no || !designation || !hire_date || !email || !experience) {
+    alert("Please fill all required fields.");
+    return;
+  }
+
+  EMP_DETAILS.push({
+    ename,
+    emp_no,
+    designation,
+    hire_date,
+    email,
+    experience,
+    skills,// Now contains selected checkbox values
+    city
+  });
+
+  // Reset form
+  document.getElementById("addEmpForm").reset();
+
+  // Hide modal
+  const modalEl = document.getElementById('addCityModal');
+  const modal = bootstrap.Modal.getInstance(modalEl);
+  modal.hide();
+
+  generate_list();
+}
+generate_list();
+</script>
+ 
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>

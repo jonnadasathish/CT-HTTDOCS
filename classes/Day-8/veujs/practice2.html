@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div id="app">{{name}}</div>
+    <div>
+        <ul>
+             <li v-for="state,statei in companies" style="list-style-type: none;">
+                <div class="d-flex">
+                    <div style="width: 180px;" ><h5>{{ statei  }}&nbsp;:&nbsp;{{ state.name }}</h5></div>
+                    <div><input type="button" value="X" v-on:click="delete_state(statei)" class="btn btn-danger"></div>
+                    <br><br>
+                </div>
+            </li>
+        </ul>
+    </div>
+    <script src="./vue.global.prod.js"></script>
+    <script>
+        var app = Vue.createApp({
+                data: function(){
+                    return {
+                        name: "cars list",
+                        companies: [
+                            {
+                                "name": "Tata",
+                                cars: {
+                                    Ev_cars:
+                                    ["Alto", "Swift"," Dzire"],
+                                    "petrol":
+                                    ["Baleno", "Brezza", "Ertiga"],
+                                },
+                                
+                            },
+                            {
+                                "name": "toyato",
+                                "cars": {
+                                    "Ev cars":
+                                    ["Innova", "Fortuner", "Glanza"],
+                                    "petrol":
+                                    [ "Urban", "Cruiser", "Hyryder"],
+                                },      
+                            }
+                        ]
+                        
+                    }
+                }
+        }).mount("#app");
+    </script>
+</body>
+</html>

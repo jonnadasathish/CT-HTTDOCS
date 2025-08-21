@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div id="cities_list_div" ></div>
+<div><input type="text" id="new_city" placeholder="Add new city" >
+    <input type="button" value="Add" onclick="add_city()" ></div>
+<script>
+    
+    var cities = ["Kakianda", "Rajahmundry"];
+    
+    function generate_list(){
+    
+        document.getElementById("cities_list_div").innerHTML = "";
+        for( var i=0;i<cities.length;i++){
+            var el = document.createElement("div");
+            el.style.display = 'flex';
+            var els1 = document.createElement("div");
+            els1.innerHTML = cities[i];
+            els1.style.width='200px';
+            var els2 = document.createElement("div");
+            els2.innerHTML = `<input type="button" value="E" onclick="edit_city(`+i+`)">
+            <input type="button" value="X" onclick="delete_city(`+i+`)">`;
+            el.appendChild(els1);
+            el.appendChild(els2);
+            document.getElementById("cities_list_div").appendChild( el );
+        }
+    }
+    function delete_city( city_index ){
+        cities.splice(city_index,1);
+        generate_list();
+    }
+    function edit_city( city_index ){
+        var new_city = prompt("Enter new city");
+        if( new_city ){
+            cities[ city_index ] = new_city;
+        }
+        generate_list();
+    }
+    //name = "Satish";
+    //dialogue = "He Said \"I am good\"";
+    
+    function add_city(){
+        var nc = document.getElementById("new_city").value;
+        cities.push( nc );
+        generate_list();
+    }
+    
+    generate_list();
+</script>
+</body>
+</html>

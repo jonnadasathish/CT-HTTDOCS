@@ -1,0 +1,48 @@
+<div>State: <select id="state_dropdown" onchange="fill_cities()" >
+   
+</select></div>
+ 
+<div>Cities: <select id="city_dropdown" >
+   
+</select></div>
+ 
+ 
+<script>
+ 
+states = [
+    "Andhra", "Tamil", "Kerala"
+];
+cities = {
+    "Andhra": [
+        "kakinada", "rajahmundry", "vizag"
+    ],
+    "Tamil": [
+        "chennai", "ramdeswaram", "arunachalam", "vellore"
+    ],
+    "Kerala": [
+        "cochi", "trivandrum", "guruvayur"
+    ]
+}
+  
+function fill_states(){
+    var el = document.getElementById("state_dropdown");
+    for( var i=0;i<states.length;i++ ){
+        el.options.length = i+1;
+        el.options[i].value = states[i];
+        el.options[i].label = states[i];
+    }
+}
+ 
+function fill_cities(){
+    var selected_state = document.getElementById("state_dropdown").value;
+    var el = document.getElementById("city_dropdown");
+    for( var i=0;i<cities[ selected_state ].length;i++ ){
+        el.options.length = i+1;
+        el.options[i].value = cities[ selected_state ][i];
+        el.options[i].label = cities[ selected_state ][i];
+    }
+}
+ 
+fill_states();
+ 
+</script>

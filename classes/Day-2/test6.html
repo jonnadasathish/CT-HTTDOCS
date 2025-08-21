@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!DOCTYPE html>
+    <html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Document</title>
+    </head>
+    <body>
+        <div id="cities_list_div" ></div>
+ 
+<div style="border:1px solid #ccc; width:300px;" >
+    <div style="padding:5px; background-color: #eee; border-bottom: 1px solid #ccc;">Add City</div>
+    <div style="padding:5px;">
+        <table>
+            <tr>
+                <td>City</td>
+                <td><input type="text" id="new_city" placeholder="Add new city" ></td>
+            </tr>
+            <tr>
+                <td>Population</td>
+                <td><input type="text" id="new_pop" placeholder="Population" ></td>
+            </tr>
+            <tr>
+                <td>MLA</td>
+                <td>
+                    <input type="text" id="new_mla" value="" placeholder="MLA" >
+                </td>
+            </tr>
+            <tr>
+                <td></td>
+                <td><input type="button" value="Add City" onclick="add_city()" ></td>
+            </tr>
+        </table>
+    </div>
+</div>
+<script>
+ 
+var cities = [
+    {
+        "city":"Kakianda",
+        "population": 3333,
+        "mla": "kaki",  
+    },
+    {
+        "city":"Rajahmundry",
+        "population": 4444,
+        "mla": "raju",
+    },
+    {
+        "city":"Pitapuram",
+        "population": 6666,
+        "mla": "Pavan"
+    }
+];
+ 
+function generate_list(){
+ 
+    document.getElementById("cities_list_div").innerHTML = "";
+    for( var i=0;i<cities.length;i++){
+        var el = document.createElement("div");
+        el.style.display = 'flex';
+        var els1 = document.createElement("div");
+        els1.innerHTML = cities[i]['city'];
+        els1.style.width='100px';
+        var els2 = document.createElement("div");
+        els2.innerHTML = cities[i]['population'];
+        els2.style.width='100px';
+        var els3 = document.createElement("div");
+        els3.innerHTML = cities[i]['mla'];
+        els3.style.width='200px';
+        var els4 = document.createElement("div");
+        els4.innerHTML = `<input type="button" value="E" onclick="edit_city(`+i+`)">
+        <input type="button" value="X" onclick="delete_city(`+i+`)">`;
+        el.appendChild(els1);
+        el.appendChild(els2);
+        el.appendChild(els3);
+        el.appendChild(els4);
+        document.getElementById("cities_list_div").appendChild( el );
+    }
+}
+function delete_city( city_index ){
+    cities.splice(city_index,1);
+    generate_list();
+}
+function edit_city( city_index ){
+    var new_city = prompt("Enter new city");
+    if( new_city ){
+        cities[ city_index ] = new_city;
+    }
+    generate_list();
+}
+//name = "Satish";
+//dialogue = "He Said \"I am good\"";
+ 
+function add_city(){
+    var nc = document.getElementById("new_city").value;
+    var np = document.getElementById("new_pop").value;
+    var nm = document.getElementById("new_mla").value;
+    cities.push({
+        "city": nc, "population": np, "mla": nm
+    });
+    generate_list();
+}
+ 
+generate_list();
+</script>
+    </body>
+    </html>
+</body>
+</html>
