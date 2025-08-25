@@ -22,7 +22,7 @@
         <table>
             <tr>
                 <td>City</td>
-                <td><input type="text" id="new_city" placeholder="Add new city" ></td>
+                <td><input type="text" id="new_city" placeholder="Add new city"></td>
             </tr>
             <tr>
                 <td>Population</td>
@@ -93,7 +93,7 @@ function delete_city( city_index ){
 function edit_city( city_index ){
     var new_city = prompt("Enter new city");
     if( new_city ){
-        cities[ city_index ] = new_city;
+        cities[ city_index ]["city"]= new_city;
     }
     generate_list();
 }

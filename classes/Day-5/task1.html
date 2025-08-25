@@ -376,7 +376,20 @@
                     document.getElementById("edit_gender_female_id").checked=true;  
                 }
                 document.getElementById("edit_city_id").value=data[index]["city"];
-
+                const edit_skill_list = document.getElementsByName("edit_skills");
+                // Reset all checkboxes first
+                for (let i = 0; i < edit_skill_list.length; i++) {
+                    edit_skill_list[i].checked = false;
+                }
+                // Check the boxes that match the skills in data[index]["skills"]
+                for (let i = 0; i < data[index]["skills"].length; i++) {
+                    const skill = data[index]["skills"][i];
+                    for (let j = 0; j < edit_skill_list.length; j++) {
+                        if (edit_skill_list[j].value === skill) {
+                            edit_skill_list[j].checked = true;
+                        }
+                    }
+                }
         }
        
 
